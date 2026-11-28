@@ -13,8 +13,8 @@ Version 3 introduces a number of breaking changes. This article describes how to
 ## GridPaginationState Rename
 
 The type `GridPaginationState` type is type of the `pagination` prop that is passed to the `Grid` or `GridPro` component
-to enable [pagination](/docs/table/pagination). It has been renamed to `PaginationModel`. If any of your existing code is
-explicitly referring to this type by name, simply rename each occurrence to `PaginationModel`.
+to enable [pagination](/docs/table/pagination). It has been renamed to `PaginationModel`. If any of your existing code
+is explicitly referring to this type by name, simply rename each occurrence to `PaginationModel`.
 
 ## Filtering and Toolbar Changes
 
@@ -52,9 +52,8 @@ prop.
 
 ### Submit and Cancel Buttons
 
-For both the [filtering](/docs/overview/filtering) and [export](/docs/overview/export) UIs, the *Submit* button now closes
-the interface.
-Previously, the button left the interface open.
+For both the [filtering](/docs/overview/filtering) and [export](/docs/overview/export) UIs, the *Submit* button now
+closes the interface. Previously, the button left the interface open.
 
 Both interfaces now also have a *Cancel* button that closes the interface without making any changes.
 
@@ -75,8 +74,8 @@ developer passed the `responsive` prop to the `Grid` or `GridPro` component. The
 
 Now, the containing `div` always exists and tables are responsive by default.
 
-To disable responsive behavior for a table, it is necessary to use the [styling customization](/docs/table/styling) feature
-to remove the `table-responsive` class from the `div` that contains the main table. Setting the value of the
+To disable responsive behavior for a table, it is necessary to use the [styling customization](/docs/table/styling)
+feature to remove the `table-responsive` class from the `div` that contains the main table. Setting the value of the
 `additionalComponentsStyleModel.tableDiv` property of the `styleModel` prop to `[]` will bring back the original
 behavior. There is a difference that in version 2.x, the containing `div` didn't exist at all if the `responsive` prop
 was set to `false` or not set.
@@ -92,7 +91,7 @@ instructions above.
 ### Baseline Bootstrap Classes
 
 Previously, there were certain "baseline" Bootstrap classes that were preserved even if one were to pass in a property
-to the [style model](/docs/table/styling#stylemodel) for that element. These classes were:
+to the [style model](/docs/ref/style-model) for that element. These classes were:
 
 - `table` for the main table
 - `btn` for buttons
@@ -132,7 +131,7 @@ For a list of all affected properties, see the _Properties Affected_ section bel
 ### Empty Array vs Falsy Values
 
 Previously, the grid did not differentiate between empty arrays (`[]`) and `undefined` when passed as the value for a
-[style model](/docs/table/styling##stylemodel) property.
+[style model](/docs/ref/style-model) property.
 
 For style model properties of type `string[]`, if an empty array `[]` were specified, the grid would use the default
 styles.
@@ -194,7 +193,7 @@ Below is a complete list of existing properties of the `styleModel` prop that ar
 
 ## New and Removed Style Model Properties
 
-All changes to the [Style Model](/docs/table/styling#stylemodel) occur in the `additionalComponentsStyleModel` property.
+All changes to the [StyleModel](/docs/ref/style-model) occur in the `additionalComponentsStyleModel` property.
 
 ### Removed Properties
 

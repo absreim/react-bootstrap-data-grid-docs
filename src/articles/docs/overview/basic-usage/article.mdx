@@ -22,8 +22,8 @@ documentation will refer to each component by those names moving forward.
 
 ## Column Definition
 
-Columns are defined using the [ColDef](/docs/col-def) interface. To render a [Table](/docs/ref/table) or
-[Grid](/docs/ref/grid) component, an array of [ColDef](/docs/col-def)
+Columns are defined using the [ColDef](/docs/ref/col-def) interface. To render a [Table](/docs/ref/table) or
+[Grid](/docs/ref/grid) component, an array of [ColDef](/docs/ref/col-def)
 objects, one for each column in grid, are passed in via the [cols](/docs/ref/main-component-shared-props) prop.
 
 ### Data Types
@@ -43,7 +43,7 @@ formatting.
 ### Formatting
 
 A formatter function that takes in a value of the corresponding type for a column (`string`, `number`, or `Date`) and
-returns a string may be optionally specified for each [ColDef](/docs/col-def). When specified, this function will be
+returns a string may be optionally specified for each [ColDef](/docs/ref/col-def). When specified, this function will be
 used when displaying data for that column in the grid.
 
 When not specified, the default displayed string for each column is as follows:

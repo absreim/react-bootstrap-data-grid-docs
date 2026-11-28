@@ -183,8 +183,8 @@ result in editing or deleting the wrong row, assuming that `id`s are stable.
 ### Styling Feature Changes
 
 Several members of the `TableStyleModel` are callback functions that now refer to rows by `id` rather than the original
-index. Consider the code sample involving color variants in the [Styling](/styling) section of this documentation. The
-original version of the code affected by changes in version 2 is as follows:
+index. Consider the code sample involving color variants in the [Styling](/docs/table/styling) section of this
+documentation. The original version of the code affected by changes in version 2 is as follows:
 
 ```tsx
 const getRows: (partialRows: PartialRow[], colors: string[]) => RowDef[] = (
@@ -248,8 +248,8 @@ const tableStyleModel: TableStyleModel = {
 ### Selection Feature Changes
 
 Both the `SingleSelectModel` and `MultiSelectModel` now refer to rows by id rather than by index. You can refer to the
-external interaction example in the [Selection](/selection) section of this documentation for example of how to adapt
-to existing `SelectModel`s to version 2.
+external interaction example in the [Selection](/docs/overview/selection) section of this documentation for example of
+how to adapt to existing `SelectModel`s to version 2.
 
 The affected sections of code were implemented as follows in version 1:
 

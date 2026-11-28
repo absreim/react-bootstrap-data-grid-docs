@@ -1,4 +1,5 @@
 export interface Reference {
+  type: "reference";
   text: string;
   href: string;
 }
@@ -8,7 +9,11 @@ export interface CodeSpan {
   text: string;
 }
 
-export type Token = string | Reference | CodeSpan;
+export interface SoftBreak {
+  type: "softBreak";
+}
+
+export type Token = string | Reference | CodeSpan | SoftBreak;
 
 export interface TypeParam {
   name: string;
