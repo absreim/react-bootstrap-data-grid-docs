@@ -501,6 +501,48 @@
     ]
   },
   {
+    "type": "typeAlias",
+    "name": "BodyRowVariantFn",
+    "comment": [
+      {
+        "title": "Summary",
+        "content": [
+          [
+            "The type of the function used to specify color variants on a grid body on a",
+            " ",
+            "per-row level of granularity.",
+            " ",
+            " "
+          ]
+        ]
+      },
+      {
+        "title": "@returns",
+        "content": [
+          [
+            " - a string that is name of the color variant or null for no color",
+            " ",
+            "variant",
+            " ",
+            " ",
+            " "
+          ]
+        ]
+      }
+    ],
+    "typeParams": [],
+    "definition": [
+      "export type BodyRowVariantFn = ",
+      "(row: ",
+      {
+        "text": "FormattedRow",
+        "href": "formatted-row"
+      },
+      ", displayIndex: number) => string | null",
+      ";"
+    ]
+  },
+  {
     "type": "interface",
     "name": "CellData",
     "definition": [
@@ -2682,12 +2724,10 @@
         "name": "bodyRowVariant",
         "isOptional": true,
         "definition": [
-          "(row: ",
           {
-            "text": "FormattedRow",
-            "href": "formatted-row"
+            "text": "BodyRowVariantFn",
+            "href": "body-row-variant-fn"
           },
-          ", displayIndex: number) => string | null",
           ";"
         ],
         "comment": [
@@ -2696,6 +2736,84 @@
             "content": [
               [
                 "Function to set the color variant of body rows",
+                " ",
+                " "
+              ]
+            ]
+          },
+          {
+            "title": "@defaultValue",
+            "content": [
+              [
+                " ",
+                {
+                  "type": "codeSpan",
+                  "text": "undefined"
+                },
+                " - no variant will be specified.",
+                " "
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bodySelectionCellFocusVariant",
+        "isOptional": true,
+        "definition": [
+          {
+            "text": "BodyRowVariantFn",
+            "href": "body-row-variant-fn"
+          },
+          ";"
+        ],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "The variant of the focus rings of the cells in the grid body that contain",
+                " ",
+                "the checkboxes or radio buttons to toggle the selection of a row.",
+                " ",
+                " "
+              ]
+            ]
+          },
+          {
+            "title": "@defaultValue",
+            "content": [
+              [
+                " ",
+                {
+                  "type": "codeSpan",
+                  "text": "undefined"
+                },
+                " - no variant will be specified.",
+                " "
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bodySelectionCellVariant",
+        "isOptional": true,
+        "definition": [
+          {
+            "text": "BodyRowVariantFn",
+            "href": "body-row-variant-fn"
+          },
+          ";"
+        ],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "The variant of the cells in the grid body that contain the checkboxes or",
+                " ",
+                "radio buttons to toggle the selection of a row.",
                 " ",
                 " "
               ]
@@ -2913,6 +3031,78 @@
             "content": [
               [
                 "Sets the color variant of the header row",
+                " ",
+                " "
+              ]
+            ]
+          },
+          {
+            "title": "@defaultValue",
+            "content": [
+              [
+                " ",
+                {
+                  "type": "codeSpan",
+                  "text": "undefined"
+                },
+                " - no variant will be specified.",
+                " "
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "headerSelectionCellFocusVariant",
+        "isOptional": true,
+        "definition": [
+          "string",
+          ";"
+        ],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "The variant of the focus ring of the cell in the grid header row that",
+                " ",
+                "contains the checkbox to toggle the selection of the entire grid",
+                " ",
+                " "
+              ]
+            ]
+          },
+          {
+            "title": "@defaultValue",
+            "content": [
+              [
+                " ",
+                {
+                  "type": "codeSpan",
+                  "text": "undefined"
+                },
+                " - no variant will be specified.",
+                " "
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "headerSelectionCellVariant",
+        "isOptional": true,
+        "definition": [
+          "string",
+          ";"
+        ],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "The variant of the cell in the grid header row that contains the checkbox",
+                " ",
+                "to toggle the selection of the entire grid",
                 " ",
                 " "
               ]
@@ -3511,6 +3701,30 @@
             "content": [
               [
                 "The rows of data to be displayed by the table or grid.",
+                " "
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "selectModel",
+        "isOptional": true,
+        "definition": [
+          {
+            "text": "SelectModel",
+            "href": "select-model"
+          },
+          ";"
+        ],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "The select model of the table. Passing a truthy value enables the",
+                " ",
+                "selection feature of the component.",
                 " "
               ]
             ]
@@ -5221,6 +5435,26 @@
                 " "
               ]
             ]
+          },
+          {
+            "title": "@deprecated",
+            "content": [
+              [
+                " ",
+                " ",
+                "explicitly specifying the group name seems to serve no real",
+                " ",
+                "purpose. This field may be removed in a future major release to rely on",
+                " ",
+                {
+                  "text": "useId",
+                  "href": "https://react.dev/reference/react/useId"
+                },
+                " instead.",
+                " ",
+                " "
+              ]
+            ]
           }
         ]
       },
@@ -6073,30 +6307,6 @@
                 "The pagination model of the table. Passing a truthy value enables",
                 " ",
                 "the pagination feature of the component.",
-                " "
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "name": "selectModel",
-        "isOptional": true,
-        "definition": [
-          {
-            "text": "SelectModel",
-            "href": "select-model"
-          },
-          ";"
-        ],
-        "comment": [
-          {
-            "title": "Summary",
-            "content": [
-              [
-                "The select model of the table. Passing a truthy value enables the",
-                " ",
-                "selection feature of the component.",
                 " "
               ]
             ]

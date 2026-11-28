@@ -40,6 +40,9 @@ import { kebabCase } from "change-case";
 import path from "path";
 import fs from "node:fs";
 
+// TODO: look into implementing bulleted lists
+// see the SelectMode comments as an example
+
 // Trying to import this value from a .ts file results in a warning due to
 // module vs CommonJS mismatch, so I duplicated this value here.
 const COMMENT_SUMMARY_SECTION_NAME = "Summary";

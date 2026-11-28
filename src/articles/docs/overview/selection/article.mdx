@@ -1,8 +1,9 @@
 ---
 navLabel: Selection
-order: 5
+order: 7
 ---
 
+import Link from "next/link";
 import ExternalInteractionExample from "./ExternalInteractionExample";
 import SampleMultiSelectTableContainer from "./SampleMultiSelectTableContainer";
 import SampleSingleSelectTableContainer from "./SampleSingleSelectTableContainer";
@@ -11,25 +12,79 @@ import ExternalInteractionButton from "./ExternalInteractionButton";
 # Selection
 
 react-bootstrap-data-grid provides functionality for the user to select and deselect rows in a [Table](/docs/ref/table)
+or [Grid](/docs/ref/grid) component.
+
+The purpose of allowing the user to select rows in a table or grid component is generally to allow the user to interact
+with the web application in a way that is _external to the component_. For example, the web application may allow the
+user to delete the selected rows or include data in the selected rows when submitting a form.
+
+In the future, row selection may interact with features of react-bootstrap-data-grid itself. For example, the
+[export](/docs/overview/export) feature may be reworked allow the user to export only rows that are selected.
+
+<div className="alert alert-info">
+    Rows may be selected even if they are not visible due to <Link href="/docs/overview/filtering">filtering</Link> or
+    <Link href="/docs/grid/pagination">pagination</Link>.
+
+    Consider implementing a visual indicator on your web application that indicates whether rows are selected and/or
+    the number that are selected. Such a visual indicator may be built into react-bootstrap-data-grid in a future
+    release.
+</div>
+
+## Configuration
+
+Selection is disabled by default. Enable selection by passing a [SelectModel](/docs/ref/select-model) to the
+[selectModel prop](/docs/ref/main-component-shared-props) to the [Table](/docs/ref/table) or [Grid](/docs/ref/grid)
 component.
 
-A [Table](/docs/ref/table) can be configured to allow or disallow selection. If allowed, it can be configured to either
-allow selection
-of one row at a time or multiple rows at a time.
+### Single vs Multi
 
-In addition, after configuring whether to allow single or multiple selection, it can be configured to allow selection
-in different ways. These ways are clicking on a row, clicking on a radio or checkbox for each row, or both. Radio
-buttons are for _single_ selection mode while checkboxes are for _multi_ selection mode.
+The grid or table component can be configured to allow selection of only up to one row at a time (single) or an
+unlimited number of rows (multi).
 
-If radio or checkbox selection is enabled (including the "both" option), the header cell for the column that contains
-radio or checkbox selection inputs will be clickable. Clicking on it will deselect any existing selected rows if there
-is currently one or more rows selected.
+Configure a component for _single_ or _multi_ selection by passing in an object containing the properties of
+[SingleSelectModel](/docs/ref/single-select-model) or [MultiSelectModel](/docs/ref/multi-select-model), respectively.
 
-If no rows are selected, clicking on the header cell selects all rows if
-multiple selection is enabled.
+### Interaction Modes
 
-If single selection is enabled while no existing row is selected, clicking on the header
-cell does nothing.
+Grid and table components have three interaction modes: _row_, _column_, or _both_. When enabling selection, the
+developer must decide on which of these three modes to configure. The way each mode works is as follows:
+
+- __row__ -- The user select or deselects a row by clicking on any cell in the row. Additionally, for grid components,
+the user may interact with the <kbd>Space</kbd> key to select or deselect the row that is currently being
+[focused](/docs/grid/focus).
+- __column__ -- The grid or table components add a special column to the left hand side of the component that contains
+inputs for selecting the associated column. The inputs are radios for _single_ selection type or checkboxes for _multi_
+selection type. The user selects or deselects rows by clicking on these inputs. For the grid, the user may also
+[focus](/docs/grid/focus) on a cell containing an input and press <kbd>Space</kbd> to select/deselect the row.
+- __both__ -- Both _row_ and _column_ UI elements are presented to the user for row selection.
+
+### Select All Control
+
+The Select All control toggles selection of the grid or table on a wider scale. If the grid or table is in _column_ or
+_both_ mode, the status of the control is indicated by cell on the left hand side of the header row.
+
+For a _single_ selection table or grid, the control can be used to deselect the one row that is selected, if any. Trying
+to activate the control when there is no row selected does nothing.
+
+For a _multi_ selection table or grid, the control deselects all rows if there are any rows selected. Activating the
+control where there are no controls selected selects _all_ rows in the grid or table.
+
+#### Interacting
+
+The Select All control can be activated by clicking the checkbox on the left hand side of the header row when the table
+or grid is in _column_ or _both_ mode. This is the only way to interact with the control with the table component.
+
+For the grid, one can additionally interact with the control by [focusing](/docs/grid/focus) any cell in the header row
+and pressing <kbd>Space</kbd>. This includes the cell that contains the checkbox.
+
+<div className="alert alert-info">
+    When using <Link href="/docs/grid/sorting">sorting</Link> and selection for the same grid component, pressing
+    <kbd>Space</kbd> with a sortable header cell focused will not only toggle sorting on the column but also activate
+    the Select All control.
+
+    If this behavior is not desirable, set the selection mode to <i>column</i> or instruct the user to use the
+    <kbd>Enter</kbd> key instead to interact with the header cells of sortable rows.
+</div>
 
 ## Examples
 
