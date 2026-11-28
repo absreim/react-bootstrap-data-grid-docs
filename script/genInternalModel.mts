@@ -40,9 +40,6 @@ import { kebabCase } from "change-case";
 import path from "path";
 import fs from "node:fs";
 
-// TODO: look into implementing bulleted lists
-// see the SelectMode comments as an example
-
 // Trying to import this value from a .ts file results in a warning due to
 // module vs CommonJS mismatch, so I duplicated this value here.
 const COMMENT_SUMMARY_SECTION_NAME = "Summary";
@@ -90,6 +87,7 @@ entryPoint.members.forEach(({ displayName }) => {
   }
 
   references.set(displayName, {
+    type: "reference",
     text: displayName,
     href: kebabName,
   });
@@ -105,6 +103,7 @@ proEntryPoint.members.forEach(({ displayName }) => {
     const kebabName = kebabCase(displayName);
 
     references.set(displayName, {
+      type: "reference",
       text: displayName,
       href: kebabName,
     });
@@ -183,7 +182,7 @@ function convertDocSection(section: DocSection): Token[][] {
       );
       return trimmedParagraphNodes.map((node) => {
         if (node instanceof DocSoftBreak) {
-          return " ";
+          return { type: "softBreak" };
         }
 
         if (node instanceof DocPlainText) {
@@ -199,6 +198,7 @@ function convertDocSection(section: DocSection): Token[][] {
 
         if (node.linkText && node.urlDestination) {
           return {
+            type: "reference",
             text: node.linkText,
             href: node.urlDestination,
           };
@@ -206,6 +206,7 @@ function convertDocSection(section: DocSection): Token[][] {
 
         if (!node.linkText && node.urlDestination) {
           return {
+            type: "reference",
             text: node.urlDestination,
             href: node.urlDestination,
           };

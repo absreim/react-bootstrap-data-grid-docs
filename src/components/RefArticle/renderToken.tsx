@@ -7,7 +7,11 @@ export function renderToken(token: Token, key?: Key): ReactNode {
     return token;
   }
 
-  if (Object.hasOwn(token, "type")) {
+  if (token.type === "softBreak") {
+    return <br key={key} />
+  }
+
+  if (token.type === "codeSpan") {
     return <code key={key}>{(token as CodeSpan).text}</code>
   }
 
