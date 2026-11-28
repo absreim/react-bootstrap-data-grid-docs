@@ -5971,7 +5971,7 @@
         {
           "kind": "TypeAlias",
           "canonicalReference": "@absreim/react-bootstrap-data-grid!SelectMode:type",
-          "docComment": "/**\n * Specifies whether the user can select rows by clicking on a control in a\n * special column, by clicking on the row, or via either method.\n *\n * * column -- can only select by clicking on radio or checkbox input in special\n * column\n * * row -- selection column is hidden and selection can be done by clicking\n * anywhere in a row\n * * both -- selection can be done by either clicking on the input or row\n *\n * @public\n */\n",
+          "docComment": "/**\n * Specifies whether the user can select rows by clicking on a control in a\n * special column, by clicking on the row, or via either method.\n *\n * - column -- can only select by clicking on radio or checkbox input in special\n * column\n * - row -- selection column is hidden and selection can be done by clicking\n * anywhere in a row\n * - both -- selection can be done by either clicking on the input or row\n *\n * @public\n */\n",
           "excerptTokens": [
             {
               "kind": "Content",

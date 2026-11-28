@@ -6275,7 +6275,7 @@
             }
           ],
           [
-            "* column -- can only select by clicking on radio or checkbox input in special",
+            "- column -- can only select by clicking on radio or checkbox input in special",
             {
               "type": "softBreak"
             },
@@ -6283,7 +6283,7 @@
             {
               "type": "softBreak"
             },
-            "* row -- selection column is hidden and selection can be done by clicking",
+            "- row -- selection column is hidden and selection can be done by clicking",
             {
               "type": "softBreak"
             },
@@ -6291,7 +6291,7 @@
             {
               "type": "softBreak"
             },
-            "* both -- selection can be done by either clicking on the input or row",
+            "- both -- selection can be done by either clicking on the input or row",
             {
               "type": "softBreak"
             },
