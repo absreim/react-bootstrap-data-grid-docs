@@ -15,36 +15,115 @@ between the two.
 ## Configuration
 
 Editing is disabled by default. To enable the feature, pass an [EditModel](/docs/ref/edit-model) object to the
-[editModel](docs/ref/main-component-shared-props) prop for a [Table](/docs/ref/table) and
+`editModel` prop for a [Table](/docs/ref/table) or
 [Grid](/docs/ref/Grid) component.
+
+### Grid
+
+The `editModel` prop for the [Grid](/docs/ref/Grid) component takes only a single property: a function that generates
+callback functions that get called when an edit on a row occurs. Typically, the callback function simply updates the
+original array of rows with the edited row.
+
+See the below code snippet for an example of a [Grid](/docs/ref/Grid) component with editing enabled. The snippet also
+includes an example of how this callback function generator may be written.
+
+```tsx
+const GridEditExample: FC = () => {
+    const [rows, setRows] = useState<RowDef[]>(initRows.slice());
+    const getUpdateCallback: UpdateCallbackGenerator = useCallback(
+        (id) => (rowData) => {
+            const newRows = rows.slice();
+            const index = rows.findIndex((row) => row.id === id);
+            if (index === undefined) {
+                throw new Error("Unexpectedly unable to find row with id");
+            }
+
+            newRows[index] = {
+                id,
+                data: rowData,
+            };
+            setRows(newRows);
+        },
+        [rows],
+    );
+
+    const editModel: EditModel = useMemo(
+        () => ({
+            getUpdateCallback,
+        }),
+        [getUpdateCallback],
+    );
+
+    return <Grid rows={rows} cols={cols} editModel={editModel} />;
+};
+```
+
+### Table
+
+Compared to the [Grid](/docs/ref/Grid) component, the `editModel` prop for [Table](/docs/ref/table) component contains an additional optional
+property that enables deletion of rows. This property is a function that generates a function to respond to deletion
+actions in the UI. Omitting this optional property removes the deletion feature from the UI, allowing only editing of
+rows to occur.
+
+Typically, this property simply removes the row to be deleted from the original array of rows and updates component
+state to contain the new array of rows.
+
+See the code snippet below for an example of editing being configured for a [Table](/docs/ref/table) component.
+
+```tsx
+const TableEditExample: FC = () => {
+    const [rows, setRows] = useState<RowDef[]>(initRows.slice());
+    const getUpdateCallback: UpdateCallbackGenerator = (id) => (rowData) => {
+        const newRows = rows.slice();
+        const index = rows.findIndex((row) => row.id === id);
+        if (index === undefined) {
+            return;
+        }
+
+        newRows[index] = {
+            id,
+            data: rowData,
+        };
+        setRows(newRows);
+    };
+    const getDeleteCallback: (id: RowId) => () => void = (id) => () => {
+        const index = rows.findIndex((row) => row.id === id);
+        if (index === undefined) {
+            return;
+        }
+
+        setRows(rows.toSpliced(index, 1));
+    };
+
+    return (
+        <Table
+            rows={rows}
+            cols={cols}
+            editModel={{ getUpdateCallback, getDeleteCallback }}
+        />
+    );
+}
+```
+
+## Usage
+
+### Grid
+
+<!-- TODO: flesh out this section -->
+
+### Table
 
 When enabled, controls to start editing, cancel editing, save changes, and delete rows are provided in a special _Edit
 Controls_ table column.
 
-When the user starts editing a row by pushing the Edit button, the contents of the cells for that row turn into form
+When the user starts editing a row by pushing the _Edit_ button, the contents of the cells for that row turn into form
 inputs.
 
-Editing is enabled by passing an [editModel](/docs/ref/table-specific-props) prop to the [Table](/docs/ref/table)
-component. One can additionally
-enable deletion by
-passing an optional [getDeleteCallback](/docs/ref/edit-model) member inside the
-[editModel](/docs/ref/table-specific-props) prop.
-
-It is the responsibility of the parent component that contains the [Table](/docs/ref/table) to provide callback
-functions that actually
-act upon user interactions with the UI to edit or delete a row. In addition, it is the responsibility of the parent
-component to provide some kind of safeguard against accidental deletions (such as a confirmation dialog.)
-
-Since `null` values are not supported by react-bootstrap-data-grid for now, for a row to be updated successfully,
-there should be a valid value for `number`, `date`, and `datetime` fields. For these three column types, the
-table
-will invoke a form validation error (using the form validation feature of the browser) when trying to use a blank
-string to update a field of one of these types.
-
-However, since a blank string (`""`) is a valid string, the table will accept blank strings as input for `string`
-columns.
+<!-- TODO: flesh out this section -->
 
 ## Example
+
+<!-- TODO: adapt code sample to work with grid as well -->
 
 ### Code
 
