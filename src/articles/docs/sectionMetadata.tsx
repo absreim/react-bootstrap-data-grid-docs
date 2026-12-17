@@ -3,6 +3,7 @@ import Grid from "@/assets/icons/Grid";
 import Book from "@/assets/icons/Book";
 import Table from "@/assets/icons/Table";
 import Git from "@/assets/icons/Git";
+import Tools from "@/assets/icons/Tools";
 
 const sectionMetadata: Record<string, SectionMetadata> = {
   overview: {
@@ -20,9 +21,14 @@ const sectionMetadata: Record<string, SectionMetadata> = {
     order: 3,
     icon: <Table />,
   },
+  features: {
+    name: "Features",
+    order: 4,
+    icon: <Tools />
+  },
   versions: {
     name: "Versions",
-    order: 4,
+    order: 5,
     icon: <Git />,
   },
 };

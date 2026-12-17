@@ -1,0 +1,404 @@
+---
+navLabel: Editing
+order: 1
+---
+
+import Link from "next/link";
+import TrashFill from "../../../../assets/icons/TrashFill";
+import XCircleFill from "../../../../assets/icons/XCircleFill";
+import Floppy2Fill from "../../../../assets/icons/Floppy2Fill";
+import PencilSquare from "../../../../assets/icons/PencilSquare";
+import SampleEditableTableContainer from "./SampleEditableTableContainer";
+import SampleEditableTableButton from "./SampleEditableTableButton";
+
+# Editing
+
+react-bootstrap-data-grid provides an interface to edit a row of cells at a time. The editing feature is available for
+both the [Table](/docs/ref/table) and [Grid](/docs/ref/Grid) component, though the interface differs significantly
+between the two.
+
+## Configuration
+
+Editing is disabled by default. To enable the feature, pass an [EditModel](/docs/ref/edit-model) object to the
+`editModel` prop for a [Table](/docs/ref/table) or
+[Grid](/docs/ref/Grid) component.
+
+### Grid
+
+The `editModel` prop for the [Grid](/docs/ref/Grid) component takes only a single property: a function that generates
+callback functions that get called when an edit on a row occurs. Typically, the callback function simply updates the
+original array of rows with the edited row.
+
+See the below code snippet for an example of a [Grid](/docs/ref/Grid) component with editing enabled. The snippet also
+includes an example of how this callback function generator may be written.
+
+```tsx
+const GridEditExample: FC = () => {
+    const [rows, setRows] = useState<RowDef[]>(initRows.slice());
+    const getUpdateCallback: UpdateCallbackGenerator = useCallback(
+        (id) => (rowData) => {
+            const newRows = rows.slice();
+            const index = rows.findIndex((row) => row.id === id);
+            if (index === undefined) {
+                throw new Error("Unexpectedly unable to find row with id");
+            }
+
+            newRows[index] = {
+                id,
+                data: rowData,
+            };
+            setRows(newRows);
+        },
+        [rows],
+    );
+
+    const editModel: EditModel = useMemo(
+        () => ({
+            getUpdateCallback,
+        }),
+        [getUpdateCallback],
+    );
+
+    return <Grid rows={rows} cols={cols} editModel={editModel} />;
+};
+```
+
+### Table
+
+Compared to the [Grid](/docs/ref/Grid) component, the `editModel` prop for [Table](/docs/ref/table) component contains an additional optional
+property that enables deletion of rows. This property is a function that generates a function to respond to deletion
+actions in the UI.
+
+Omitting this optional property removes the deletion feature from the UI, allowing only editing of
+rows to occur.
+
+Typically, this property simply removes the row to be deleted from the original array of rows and updates component
+state to contain the new array of rows. See the code snippet below for an example of editing being configured for a
+[Table](/docs/ref/table) component.
+
+```tsx
+const TableEditExample: FC = () => {
+    const [rows, setRows] = useState<RowDef[]>(initRows.slice());
+    const getUpdateCallback: UpdateCallbackGenerator = (id) => (rowData) => {
+        const newRows = rows.slice();
+        const index = rows.findIndex((row) => row.id === id);
+        if (index === undefined) {
+            return;
+        }
+
+        newRows[index] = {
+            id,
+            data: rowData,
+        };
+        setRows(newRows);
+    };
+    const getDeleteCallback: (id: RowId) => () => void = (id) => () => {
+        const index = rows.findIndex((row) => row.id === id);
+        if (index === undefined) {
+            return;
+        }
+
+        setRows(rows.toSpliced(index, 1));
+    };
+
+    return (
+        <Table
+            rows={rows}
+            cols={cols}
+            editModel={{ getUpdateCallback, getDeleteCallback }}
+        />
+    );
+}
+```
+
+## Usage
+
+### Grid
+
+The user can edit rows in a grid by starting editing on a per-cell basis. To start editing a cell, the user can either:
+
+- double-click on the cell
+- [focus](docs/grid/focus) on the cell and then press <kbd>Enter</kbd>
+
+<figure>
+    <img src="/edit_grid_1.png" alt="Focused cell that will soon be edited" />
+    <figcaption>Focused cell that will soon be edited</figcaption>
+</figure>
+
+The contents of a cell being edited will turn into a form input.
+
+<figure>
+    <img src="/edit_grid_2.png" alt="A cell that is being edited" />
+    <figcaption>A cell that is being edited</figcaption>
+</figure>
+
+While focused on the form input of a cell being edited, the user can:
+
+- edit the contents of the input
+- press <kbd>Escape</kbd> to stop editing the cell and revert to the unedited value
+- press <kbd>Enter</kbd> to stop editing the cell and save the edited value
+
+<figure>
+    <img src="/edit_grid_3.png" alt="A cell after an edit takes place" />
+    <figcaption>A cell after an edit takes place</figcaption>
+</figure>
+
+<div className="alert alert-info" role="alert">
+    If row-based <Link href="/docs/features/selection">selection</Link> is enabled on the same grid that editing is
+    enabled, selection via clicking on the row will be disabled to prevent a poor user experience from selection being
+    repeatedly toggled when double-clicking.
+</div>
+
+### Table
+
+When enabled, controls to start editing, cancel editing, save changes, and delete rows are provided in a special _Edit
+Controls_ table column. The user can start editing a row by pushing the _Edit_ button (<PencilSquare />) for that row.
+
+<figure>
+    <img src="/edit_table_1.png" alt="Editable rows with mouse hovering over Edit button" />
+    <figcaption>Editable rows with mouse hovering over Edit button</figcaption>
+</figure>
+
+After the user starts editing a row by pushing the _Edit_ button, the contents of the cells for that row turn into form
+inputs.
+
+<figure>
+    <img src="/edit_table_2.png" alt="Row being edited with form inputs being shown" />
+    <figcaption>Row being edited with form inputs being shown</figcaption>
+</figure>
+
+The user can edit the contents of each cell by using those form inputs. After making the desired changes, the
+user can push the _Save_ button (<Floppy2Fill />) to save the changes.
+
+<figure>
+    <img src="/edit_table_3.png" alt="Row with edited cell with mouse over Save button" />
+    <figcaption>Row with edited cell with mouse over Save button</figcaption>
+</figure>
+
+Alternatively, the user can push the _Cancel_ button (<XCircleFill />) to stop editing the cell without saving changes.
+
+If enabled, the user can also use the interface to delete cells by clicking on the _Delete_ button (<TrashFill />).
+
+<figure>
+    <img src="/edit_table_4.png" alt="Row with edited cell with mouse over Delete button" />
+    <figcaption>Row with edited cell with mouse over Delete button</figcaption>
+</figure>
+
+## Example
+
+### Code
+
+```tsx
+"use client";
+
+import Table, {
+    ColDef,
+    UpdateCallbackGenerator,
+    RowDef,
+    RowId,
+} from "@absreim/react-bootstrap-data-grid/table";
+import { FC, useState } from "react";
+import Form from "react-bootstrap/Form";
+import Grid from "@absreim/react-bootstrap-data-grid/grid";
+
+const cols: ColDef[] = [
+    {
+        name: "name",
+        type: "string",
+        label: "Name",
+        width: 150,
+    },
+    {
+        name: "class",
+        type: "string",
+        label: "Class",
+
+    },
+    {
+        name: "selectionPriority",
+        type: "number",
+        label: "Selection Priority",
+        width: 175,
+    },
+    {
+        name: "recruitmentDate",
+        type: "date",
+        label: "Recruitment Date",
+        width: 175,
+    },
+];
+
+interface Data {
+    name: string;
+    class: string;
+    selectionPriority: number;
+    recruitmentDate: Date;
+}
+
+const initRows: RowDef<Data>[] = [
+    {
+        id: 0,
+        data: {
+            name: "Astarion",
+            class: "Rogue",
+            selectionPriority: 1,
+            recruitmentDate: new Date("2023-10-02"),
+        },
+    },
+    {
+        id: 1,
+        data: {
+            name: "Lae'zel",
+            class: "Fighter",
+            selectionPriority: 4,
+            recruitmentDate: new Date("2023-09-30"),
+        },
+    },
+    {
+        id: 2,
+        data: {
+            name: "Shadowheart",
+            class: "Cleric",
+            selectionPriority: 2,
+            recruitmentDate: new Date("2023-10-01"),
+        },
+    },
+    {
+        id: 3,
+        data: {
+            name: "Dark Urge",
+            class: "Sorcerer",
+            selectionPriority: 5,
+            recruitmentDate: new Date("2023-09-29"),
+        },
+    },
+    {
+        id: 4,
+        data: {
+            name: "Gale",
+            class: "Wizard",
+            selectionPriority: 3,
+            recruitmentDate: new Date("2023-10-03"),
+        },
+    },
+    {
+        id: 5,
+        data: {
+            name: "Wyll",
+            class: "Warlock",
+            selectionPriority: 5,
+            recruitmentDate: new Date("2023-10-04"),
+        },
+    },
+    {
+        id: 6,
+        data: {
+            name: "Karlach",
+            class: "Barbarian",
+            selectionPriority: 4,
+            recruitmentDate: new Date("2023-10-05"),
+        },
+    },
+    {
+        id: 7,
+        data: {
+            name: "Minthara",
+            class: "Paladin",
+            selectionPriority: 5,
+            recruitmentDate: new Date("2023-10-06"),
+        },
+    },
+    {
+        id: 8,
+        data: {
+            name: "Halsin",
+            class: "Druid",
+            selectionPriority: 4,
+            recruitmentDate: new Date("2023-10-07"),
+        },
+    },
+    {
+        id: 9,
+        data: {
+            name: "Jaheira",
+            class: "Druid",
+            selectionPriority: 4,
+            recruitmentDate: new Date("2023-10-08"),
+        },
+    },
+    {
+        id: 10,
+        data: {
+            name: "Minsc",
+            class: "Ranger",
+            selectionPriority: 2,
+            recruitmentDate: new Date("2023-10-09"),
+        },
+    },
+];
+
+const SampleEditableTableContainer: FC = () => {
+    const [useGrid, setUseGrid] = useState<boolean>(false);
+    const [rows, setRows] = useState<RowDef[]>(initRows.slice());
+    const getUpdateCallback: UpdateCallbackGenerator = (id) => (rowData) => {
+        const newRows = rows.slice();
+        const index = rows.findIndex((row) => row.id === id);
+        if (index === undefined) {
+            return;
+        }
+
+        newRows[index] = {
+            id,
+            data: rowData,
+        };
+        setRows(newRows);
+    };
+    const getDeleteCallback: (id: RowId) => () => void = (id) => () => {
+        if (window.confirm("Are you sure you want to delete this row?")) {
+            const index = rows.findIndex((row) => row.id === id);
+            if (index === undefined) {
+                return;
+            }
+
+            setRows(rows.toSpliced(index, 1));
+        }
+    };
+
+    return (
+        <div className="w-100">
+            <Form>
+                <Form.Check
+                    type="switch"
+                    id="useGridToggle"
+                    label="Use Grid"
+                    checked={useGrid}
+                    onChange={({ target }) => setUseGrid(target.checked)}
+                />
+            </Form>
+            {useGrid ? (
+                <Grid
+                    rows={rows}
+                    cols={cols}
+                    editModel={{ getUpdateCallback }}
+                    width="parent"
+                />
+            ) : (
+                <Table
+                    rows={rows}
+                    cols={cols}
+                    editModel={{ getUpdateCallback, getDeleteCallback }}
+                    caption={"Plan out your party for your BG3 adventure"}
+                />
+            )}
+        </div>
+    );
+};
+
+export default SampleEditableTableContainer;
+```
+
+<SampleEditableTableButton />
+
+### Live Demo
+
+<SampleEditableTableContainer />

@@ -2940,6 +2940,72 @@
   },
   {
     "type": "typeAlias",
+    "name": "GridEditModel",
+    "comment": [
+      {
+        "title": "Summary",
+        "content": [
+          [
+            "Enables editing for the ",
+            {
+              "type": "reference",
+              "text": "Grid",
+              "href": "grid"
+            },
+            " component.",
+            {
+              "type": "softBreak"
+            },
+            {
+              "type": "softBreak"
+            }
+          ],
+          [
+            "Omits properties in ",
+            {
+              "type": "reference",
+              "text": "EditModel",
+              "href": "edit-model"
+            },
+            " that are only relevant to the",
+            {
+              "type": "softBreak"
+            },
+            {
+              "type": "reference",
+              "text": "Table",
+              "href": "table"
+            },
+            ".",
+            {
+              "type": "softBreak"
+            },
+            {
+              "type": "softBreak"
+            },
+            {
+              "type": "softBreak"
+            }
+          ]
+        ]
+      }
+    ],
+    "typeParams": [],
+    "definition": [
+      "export type GridEditModel = ",
+      "Pick",
+      "<",
+      {
+        "type": "reference",
+        "text": "EditModel",
+        "href": "edit-model"
+      },
+      ", \"getUpdateCallback\">",
+      ";"
+    ]
+  },
+  {
+    "type": "typeAlias",
     "name": "GridHeightSetting",
     "comment": [
       {
@@ -3583,6 +3649,50 @@
         ]
       },
       {
+        "name": "editModel",
+        "isOptional": true,
+        "definition": [
+          {
+            "type": "reference",
+            "text": "GridEditModel",
+            "href": "grid-edit-model"
+          },
+          ";"
+        ],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "Enables and configures editing.",
+                {
+                  "type": "softBreak"
+                },
+                {
+                  "type": "softBreak"
+                }
+              ]
+            ]
+          },
+          {
+            "title": "@defaultValue",
+            "content": [
+              [
+                " ",
+                {
+                  "type": "codeSpan",
+                  "text": "undefined"
+                },
+                " - editing will be disabled.",
+                {
+                  "type": "softBreak"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
         "name": "headerCellFocusVariant",
         "isOptional": true,
         "definition": [
@@ -3901,7 +4011,7 @@
             "title": "Summary",
             "content": [
               [
-                "Enables and configures pagination for the grid",
+                "Enables and configures pagination for the grid.",
                 {
                   "type": "softBreak"
                 },
@@ -7452,12 +7562,17 @@
                 {
                   "type": "softBreak"
                 },
+                {
+                  "type": "softBreak"
+                }
+              ],
+              [
                 "Valid values depend on Bootstrap ",
                 {
                   "type": "codeSpan",
                   "text": "$spacers"
                 },
-                " Sass map. Be default, the valid",
+                " Sass map. By default, the valid",
                 {
                   "type": "softBreak"
                 },

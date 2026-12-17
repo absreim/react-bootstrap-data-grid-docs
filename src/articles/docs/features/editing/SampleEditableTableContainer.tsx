@@ -1,46 +1,3 @@
----
-navLabel: Editing
-order: 6
----
-
-import SampleEditableTableContainer from "./SampleEditableTableContainer";
-import SampleEditableTableButton from "./SampleEditableTableButton";
-
-# Editing
-
-react-bootstrap-data-grid provides an opinionated interface to edit entire rows of cells at a time.
-
-When enabled, controls to start editing, cancel editing, save changes, and delete rows are provided in a special _Edit
-Controls_ table column.
-
-When the user starts editing a row by pushing the Edit button, the contents of the cells for that row turn into form
-inputs.
-
-Editing is enabled by passing an [editModel](/docs/ref/table-specific-props) prop to the [Table](/docs/ref/table)
-component. One can additionally
-enable deletion by
-passing an optional [getDeleteCallback](/docs/ref/edit-model) member inside the
-[editModel](/docs/ref/table-specific-props) prop.
-
-It is the responsibility of the parent component that contains the [Table](/docs/ref/table) to provide callback
-functions that actually
-act upon user interactions with the UI to edit or delete a row. In addition, it is the responsibility of the parent
-component to provide some kind of safeguard against accidental deletions (such as a confirmation dialog.)
-
-Since `null` values are not supported by react-bootstrap-data-grid for now, for a row to be updated successfully,
-there should be a valid value for `number`, `date`, and `datetime` fields. For these three column types, the
-table
-will invoke a form validation error (using the form validation feature of the browser) when trying to use a blank
-string to update a field of one of these types.
-
-However, since a blank string (`""`) is a valid string, the table will accept blank strings as input for `string`
-columns.
-
-## Example
-
-### Code
-
-```tsx
 "use client";
 
 import Table, {
@@ -50,27 +7,33 @@ import Table, {
   RowId,
 } from "@absreim/react-bootstrap-data-grid/table";
 import { FC, useState } from "react";
+import Form from "react-bootstrap/Form";
+import Grid from "@absreim/react-bootstrap-data-grid/grid";
 
 const cols: ColDef[] = [
   {
     name: "name",
     type: "string",
     label: "Name",
+    width: 150,
   },
   {
     name: "class",
     type: "string",
     label: "Class",
+
   },
   {
     name: "selectionPriority",
     type: "number",
     label: "Selection Priority",
+    width: 175,
   },
   {
     name: "recruitmentDate",
     type: "date",
     label: "Recruitment Date",
+    width: 175,
   },
 ];
 
@@ -184,6 +147,7 @@ const initRows: RowDef<Data>[] = [
 ];
 
 const SampleEditableTableContainer: FC = () => {
+  const [useGrid, setUseGrid] = useState<boolean>(false);
   const [rows, setRows] = useState<RowDef[]>(initRows.slice());
   const getUpdateCallback: UpdateCallbackGenerator = (id) => (rowData) => {
     const newRows = rows.slice();
@@ -210,20 +174,33 @@ const SampleEditableTableContainer: FC = () => {
   };
 
   return (
-    <Table
-      rows={rows}
-      cols={cols}
-      editModel={{ getUpdateCallback, getDeleteCallback }}
-      caption={"Plan out your party for your BG3 adventure"}
-    />
+    <div className="w-100">
+      <Form>
+        <Form.Check
+          type="switch"
+          id="useGridToggle"
+          label="Use Grid"
+          checked={useGrid}
+          onChange={({ target }) => setUseGrid(target.checked)}
+        />
+      </Form>
+      {useGrid ? (
+        <Grid
+          rows={rows}
+          cols={cols}
+          editModel={{ getUpdateCallback }}
+          width="parent"
+        />
+      ) : (
+        <Table
+          rows={rows}
+          cols={cols}
+          editModel={{ getUpdateCallback, getDeleteCallback }}
+          caption={"Plan out your party for your BG3 adventure"}
+        />
+      )}
+    </div>
   );
 };
 
 export default SampleEditableTableContainer;
-```
-
-<SampleEditableTableButton />
-
-### Live Demo
-
-<SampleEditableTableContainer />

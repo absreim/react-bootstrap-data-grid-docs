@@ -11,11 +11,22 @@ the minor version number, and backwards-compatible bug fixes should increment th
 
 ## Change Log
 
+### Versrion 4.8.0
+
+December 18, 2026
+
+- Implemented [editing](/docs/features/editing) feature for the grid component
+- Fixed various bugs with the [selection](/docs/features/selection) feature for the grid component
+- Updated all keyboard-based functionality for both the grid and table to be based the value of the key being pressed
+rather than the location of the key. See documentation on the `KeyboardEvent`
+[key property](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) and the
+[code property](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code) for details on the difference.
+
 ### Version 4.7.0
 
 November 29, 2026
 
-Implemented [row selection](/docs/overview/selection) for the [grid component](/docs/ref/grid).
+Implemented [row selection](/docs/features/selection) for the [grid component](/docs/ref/grid).
 
 ### Version 4.6.1
 
@@ -28,7 +39,7 @@ pages other than the first page were affected.
 
 November 16, 2026
 
-Added the [filtering](/docs/overview/filtering) and [export](/docs/overview/export) feature to the grid component.
+Added the [filtering](/docs/features/filtering) and [export](/docs/features/export) feature to the grid component.
 
 ### Version 4.5.0
 
@@ -97,15 +108,15 @@ This major release introduces a number of breaking changes but adds no new featu
 
 - The `GridPaginationState` type has been renamed to `PaginationModel` to better align with naming used by other parts
 of the project.
-- The [filtering](/docs/overview/filtering) interface is now accessible only via the [toolbar](/docs/overview/toolbar).
+- The [filtering](/docs/features/filtering) interface is now accessible only via the [toolbar](/docs/features/toolbar).
 - [Style model](/docs/table/styling) properties for modifying the styles of the original elements used for accessing the
 filtering interface have been removed.
-- The [toolbar](/docs/overview/toolbar) now is automatically displayed if at least one feature is enabled that uses it.
+- The [toolbar](/docs/features/toolbar) now is automatically displayed if at least one feature is enabled that uses it.
 The `useToolbar` prop, previously used to enable the toolbar, has been removed.
-- Enabling the [export](/docs/overview/export) feature now requires the `allowExport` prop.
-- *Submit* buttons for the [export](/docs/overview/export) and [filtering](/docs/overview/filtering) interfaces now
+- Enabling the [export](/docs/features/export) feature now requires the `allowExport` prop.
+- *Submit* buttons for the [export](/docs/features/export) and [filtering](/docs/features/filtering) interfaces now
 close the respective interface when clicked.
-- The [export](/docs/overview/export) and [filtering](/docs/overview/filtering) interfaces now include a *Cancel* button
+- The [export](/docs/features/export) and [filtering](/docs/features/filtering) interfaces now include a *Cancel* button
 to close the respective interface without making any changes.
 - The main table is now [responsive](https://getbootstrap.com/docs/5.3/content/tables/#responsive-tables) by default.
 The `responsive` prop, previously used to enable responsive tables, has been removed.
@@ -121,7 +132,7 @@ For more details on these changes and how to migrate from version 2.x, see the
 May 30, 2026
 
 - Added [keyboard navigation](/docs/table/reorder#keyboard-navigation) feature for row reordering.
-- Added `tabindex` attributes to `input` elements used for selection in [column or both mode](/docs/overview/selection).
+- Added `tabindex` attributes to `input` elements used for selection in [column or both mode](/docs/features/selection).
 This change allows for users to focus on those inputs with a keyboard when using Safari browsers.
 
 ### Version 2.6.1
@@ -146,7 +157,7 @@ May 21, 2026
 
 April 28, 2026
 
-Implemented accessible keyboard behavior for the [toolbar](/docs/overview/toolbar).
+Implemented accessible keyboard behavior for the [toolbar](/docs/features/toolbar).
 
 ### Version 2.4.1
 
@@ -187,7 +198,7 @@ for a full example of making filter options table responsive.
 March 16, 2026
 
 Added a toolbar component that contains buttons for accessing the filtering interface and a [newly implemented interface
-for exporting data](/docs/overview/export) in JSON and CSV formats. This toolbar is _opt out by default_ for the sake of
+for exporting data](/docs/features/export) in JSON and CSV formats. This toolbar is _opt out by default_ for the sake of
 backwards compatibility.
 
 Note that **the toolbar is only supported for Bootstrap version 5.3**. I recommend upgrading Bootstrap to 5.3 in
@@ -200,7 +211,7 @@ The toolbar can be enabled by passing a `true` value to the `useToolbar` prop on
 March 10, 2026
 
 Added _uncontrolled_ modes for [pagination](/docs/table/pagination), [sorting](/docs/table/sorting), and
-[filtering](/docs/overview/filtering) features. Compared to _controlled_ mode, which was
+[filtering](/docs/features/filtering) features. Compared to _controlled_ mode, which was
 previously the only mode available, _uncontrolled_ mode causes the `Grid` component rather than the parent component
 to keep track of states, such as page number or the column currently being sorted.
 
