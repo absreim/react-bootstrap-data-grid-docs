@@ -1,6 +1,6 @@
 ---
 navLabel: Editing
-order: 6
+order: 1
 ---
 
 import SampleEditableTableContainer from "./SampleEditableTableContainer";
@@ -8,7 +8,15 @@ import SampleEditableTableButton from "./SampleEditableTableButton";
 
 # Editing
 
-react-bootstrap-data-grid provides an opinionated interface to edit entire rows of cells at a time.
+react-bootstrap-data-grid provides an interface to edit a row of cells at a time. The editing feature is available for
+both the [Table](/docs/ref/table) and [Grid](/docs/ref/Grid) component, though the interface differs significantly
+between the two.
+
+## Configuration
+
+Editing is disabled by default. To enable the feature, pass an [EditModel](/docs/ref/edit-model) object to the
+[editModel](docs/ref/main-component-shared-props) prop for a [Table](/docs/ref/table) and
+[Grid](/docs/ref/Grid) component.
 
 When enabled, controls to start editing, cancel editing, save changes, and delete rows are provided in a special _Edit
 Controls_ table column.
