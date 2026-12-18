@@ -3,6 +3,10 @@ navLabel: Editing
 order: 1
 ---
 
+import TrashFill from "../../../../assets/icons/TrashFill";
+import XCircleFill from "../../../../assets/icons/XCircleFill";
+import Floppy2Fill from "../../../../assets/icons/Floppy2Fill";
+import PencilSquare from "../../../../assets/icons/PencilSquare";
 import SampleEditableTableContainer from "./SampleEditableTableContainer";
 import SampleEditableTableButton from "./SampleEditableTableButton";
 
@@ -62,13 +66,14 @@ const GridEditExample: FC = () => {
 
 Compared to the [Grid](/docs/ref/Grid) component, the `editModel` prop for [Table](/docs/ref/table) component contains an additional optional
 property that enables deletion of rows. This property is a function that generates a function to respond to deletion
-actions in the UI. Omitting this optional property removes the deletion feature from the UI, allowing only editing of
+actions in the UI.
+
+Omitting this optional property removes the deletion feature from the UI, allowing only editing of
 rows to occur.
 
 Typically, this property simply removes the row to be deleted from the original array of rows and updates component
-state to contain the new array of rows.
-
-See the code snippet below for an example of editing being configured for a [Table](/docs/ref/table) component.
+state to contain the new array of rows. See the code snippet below for an example of editing being configured for a
+[Table](/docs/ref/table) component.
 
 ```tsx
 const TableEditExample: FC = () => {
@@ -109,21 +114,44 @@ const TableEditExample: FC = () => {
 
 ### Grid
 
-<!-- TODO: flesh out this section -->
+
 
 ### Table
 
 When enabled, controls to start editing, cancel editing, save changes, and delete rows are provided in a special _Edit
-Controls_ table column.
+Controls_ table column. The user can start editing a row by pushing the _Edit_ button (<PencilSquare />) for that row.
 
-When the user starts editing a row by pushing the _Edit_ button, the contents of the cells for that row turn into form
+<figure>
+    <img src="/edit_table_1.png" alt="Editable rows with mouse hovering over Edit button" />
+    <figcaption>Editable rows with mouse hovering over Edit button</figcaption>
+</figure>
+
+After the user starts editing a row by pushing the _Edit_ button, the contents of the cells for that row turn into form
 inputs.
 
-<!-- TODO: flesh out this section -->
+<figure>
+    <img src="/edit_table_2.png" alt="Row being edited with form inputs being shown" />
+    <figcaption>Row being edited with form inputs being shown</figcaption>
+</figure>
+
+The user can edit the contents of each cell by using those form inputs. After making the desired changes, the
+user can push the _Save_ button (<Floppy2Fill />) to save the changes.
+
+<figure>
+    <img src="/edit_table_3.png" alt="Row with edited cell with mouse over Save button" />
+    <figcaption>Row with edited cell with mouse over Save button</figcaption>
+</figure>
+
+Alternatively, the user can push the _Cancel_ button (<XCircleFill />) to stop editing the cell without saving changes.
+
+If enabled, the user can also use the interface to delete cells by clicking on the _Delete_ button (<TrashFill />).
+
+<figure>
+    <img src="/edit_table_4.png" alt="Row with edited cell with mouse over Delete button" />
+    <figcaption>Row with edited cell with mouse over Delete button</figcaption>
+</figure>
 
 ## Example
-
-<!-- TODO: adapt code sample to work with grid as well -->
 
 ### Code
 
