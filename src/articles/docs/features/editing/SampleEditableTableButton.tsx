@@ -10,6 +10,7 @@ const params = await getCodeSampleParams(
     "SampleEditableTableContainer.tsx",
   ),
   false,
+  true,
 );
 
 const SampleEditableTableButton: FC = () => <CsbOpenButton params={params} />;
