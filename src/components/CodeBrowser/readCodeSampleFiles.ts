@@ -8,9 +8,18 @@ export interface CodeSampleFile {
   content: string;
 }
 
+const ENTRY_POINT = "index.tsx";
+
+const compareFilenames: (a: string, b: string) => number = (a, b) => {
+  if (a === ENTRY_POINT) return -1;
+  if (b === ENTRY_POINT) return 1;
+  return a.localeCompare(b);
+};
+
 /**
  * Reads every file directly inside a code sample directory and returns
- * their names and text contents, sorted by name.
+ * their names and text contents. Files are sorted by name, except that index.tsx
+ * comes first because it is the entry point of the sample.
  *
  * Intended to run at build time on the server (it uses the Node fs module),
  * in the same way as getCodeSampleParams. Subdirectories are skipped, and
@@ -23,7 +32,7 @@ const readCodeSampleFiles: (
   const filenames = entries
     .filter((entry) => entry.isFile())
     .map((entry) => entry.name)
-    .sort((a, b) => a.localeCompare(b));
+    .sort(compareFilenames);
 
   return Promise.all(
     filenames.map(async (name) => ({
