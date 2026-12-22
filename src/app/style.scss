@@ -81,8 +81,12 @@ pre > code[data-theme*=" "] {
 
 // --- Styles specific to this project ---
 
-// The line under the tabs already serves as the top border of the code block
 .rbdg-code-browser-file > pre.shiki {
+  // Long files scroll inside the code block. The vh limit leaves room to scroll
+  // the page itself on short screens.
+  max-height: min(37.5rem, 75vh);
+
+  // The line under the tabs already serves as the top border of the code block
   border-top: 0;
   border-top-left-radius: 0;
   border-top-right-radius: 0;
