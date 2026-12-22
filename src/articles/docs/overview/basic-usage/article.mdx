@@ -3,8 +3,9 @@ navLabel: Basic Usage
 order: 2
 ---
 
-import SampleBasicTable from "./SampleBasicTable";
-import SampleBasicGrid from "./SampleBasicGrid";
+import SampleBasicTable from "./BasicTables/SampleBasicTable";
+import SampleBasicGrid from "./BasicTables/SampleBasicGrid";
+import BasicTablesCode from "./BasicTablesCode";
 import Link from "next/link";
 
 # Basic Usage
@@ -202,40 +203,14 @@ These examples consist of `Grid` and `Table` displaying the same data set.
 
 ### Grid
 
-#### Code
-
-```tsx
-"use client";
-
-import Grid from "@absreim/react-bootstrap-data-grid/grid";
-import { FC } from "react";
-import { rows, cols } from "./sampleData";
-
-const SampleBasicGrid: FC = () => <Grid rows={rows} cols={cols} />;
-
-export default SampleBasicGrid;
-```
-
-#### Live Demo
-
 <SampleBasicGrid />
 
 ### Table
 
-#### Code
-
-```tsx
-"use client";
-
-import Table from "@absreim/react-bootstrap-data-grid/table";
-import { FC } from "react";
-import { rows, cols } from "./sampleData";
-
-const SampleBasicTable: FC = () => <Table rows={rows} cols={cols} />;
-
-export default SampleBasicTable;
-```
-
-#### Live Demo
-
 <SampleBasicTable />
+
+### Code
+
+The `cols` and `rows` constants from the examples earlier in this article are in `sampleData.ts`.
+
+<BasicTablesCode />

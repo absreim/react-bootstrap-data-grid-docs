@@ -5,7 +5,7 @@ import CsbOpenButton from "@/components/CsbOpenButton";
 import getContainingDir from "@/static/getContainingDir";
 
 const params = await getCodeSampleParams(
-  path.resolve(getContainingDir(import.meta.url), "SampleExportTable.tsx"),
+  path.resolve(getContainingDir(import.meta.url), "SampleExportTable"),
   false,
   true,
 );

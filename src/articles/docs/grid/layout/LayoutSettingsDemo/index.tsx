@@ -7,8 +7,8 @@ import Grid, {
 } from "@absreim/react-bootstrap-data-grid/grid";
 import { FC, useMemo } from "react";
 import Stack from "react-bootstrap/Stack";
-import { OptionSet } from "@/assets/examples/types";
-import useOptionSelection from "@/assets/examples/useOptionSelection";
+import { OptionSet } from "./types";
+import useOptionSelection from "./useOptionSelection";
 
 // --- Selectable width and height options UI ---
 

@@ -7,10 +7,10 @@ import Grid, {
 } from "@absreim/react-bootstrap-data-grid/grid";
 import { FC } from "react";
 import Stack from "react-bootstrap/Stack";
-import useToggleSwitch from "@/assets/examples/useToggleSwitch";
-import useVariantDropdown from "@/assets/examples/useVariantDropdown";
-import { OptionSet } from "@/assets/examples/types";
-import useOptionSelection from "@/assets/examples/useOptionSelection";
+import useToggleSwitch from "./useToggleSwitch";
+import useVariantDropdown from "./useVariantDropdown";
+import { OptionSet } from "./types";
+import useOptionSelection from "./useOptionSelection";
 
 // --- Sample data ---
 

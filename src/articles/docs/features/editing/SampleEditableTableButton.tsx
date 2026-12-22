@@ -7,7 +7,7 @@ import getContainingDir from "@/static/getContainingDir";
 const params = await getCodeSampleParams(
   path.resolve(
     getContainingDir(import.meta.url),
-    "SampleEditableTableContainer.tsx",
+    "SampleEditableTableContainer",
   ),
   false,
   true,

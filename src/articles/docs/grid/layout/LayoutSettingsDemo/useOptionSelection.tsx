@@ -1,6 +1,6 @@
 import { ReactNode, useState } from "react";
 import Form from "react-bootstrap/Form";
-import { OptionSet } from "@/assets/examples/types";
+import { OptionSet } from "./types";
 
 export interface UseOptionSelectionHook<PropValue> {
   value: PropValue;
