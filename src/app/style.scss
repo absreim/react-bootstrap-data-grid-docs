@@ -40,26 +40,53 @@
 
 // --- Shiki themes ---
 
+// Shiki lists every theme name in data-theme, so a space in the value means that
+// the code was highlighted with both the light and dark themes.
+
 code[data-theme*=" "],
 code[data-theme*=" "] span {
   color: var(--shiki-light);
+}
+
+// For code blocks, the background is on the pre because it is the element that
+// scrolls, so its background always fills the visible area.
+pre:has(> code[data-theme*=" "]),
+:not(pre) > code[data-theme*=" "] {
   background-color: var(--shiki-light-bg);
 }
 
-@mixin shiki-dark-theme {
-  // MDX code blocks
+pre:has(> code[data-theme*=" "]) {
+  border: var(--bs-border-width) solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+}
+
+// Grow with the longest line so that the padding is kept when scrolled
+pre > code[data-theme*=" "] {
+  width: fit-content;
+  min-width: 100%;
+  padding: map.get($spacers, 3);
+}
+
+:root[data-bs-theme="dark"] {
   code[data-theme*=" "],
   code[data-theme*=" "] span {
     color: var(--shiki-dark);
+  }
+
+  pre:has(> code[data-theme*=" "]),
+  :not(pre) > code[data-theme*=" "] {
     background-color: var(--shiki-dark-bg);
   }
 }
 
-:root[data-bs-theme="dark"] {
-  @include shiki-dark-theme;
-}
-
 // --- Styles specific to this project ---
+
+// The line under the tabs already serves as the top border of the code block
+.rbdg-code-browser-file > pre.shiki {
+  border-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
 
 .rbdg-docs-toc {
   width: 14rem;
