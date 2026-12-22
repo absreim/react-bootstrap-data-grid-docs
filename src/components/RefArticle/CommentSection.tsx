@@ -1,8 +1,6 @@
 import { FC, Fragment } from "react";
 import { CommentBlock } from "@/static/api/types";
-import {
-  commentSectionDisplayNames,
-} from "@/components/RefArticle/constants";
+import { commentSectionDisplayNames } from "@/components/RefArticle/constants";
 import TokenBlock from "@/components/RefArticle/TokenBlock";
 import { COMMENT_SUMMARY_SECTION_NAME } from "@/static/constants";
 

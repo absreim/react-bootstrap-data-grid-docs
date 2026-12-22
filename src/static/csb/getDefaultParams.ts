@@ -15,8 +15,7 @@ const getDefaultParams: (
   });
   if (usesReactBootstrap) {
     Object.assign(dependencies, packageJsonBaseline.dependencies, {
-      [`react-bootstrap`]:
-        "latest",
+      [`react-bootstrap`]: "latest",
     });
   }
   const packageJson = Object.assign({}, packageJsonBaseline, { dependencies });

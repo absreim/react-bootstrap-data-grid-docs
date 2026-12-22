@@ -3,11 +3,11 @@ import { LinkMenuContents } from "@/components/types";
 import AppBar from "@/components/MainLayout/AppBar/AppBar";
 
 export interface MainLayoutProps {
-  linkMenuContents?: LinkMenuContents
-  children?: ReactNode
+  linkMenuContents?: LinkMenuContents;
+  children?: ReactNode;
 }
 
-const MainLayout: FC<MainLayoutProps> = ({ linkMenuContents, children  }) => {
+const MainLayout: FC<MainLayoutProps> = ({ linkMenuContents, children }) => {
   return (
     <main className="d-flex flex-column h-100">
       <AppBar linkMenuContents={linkMenuContents} />
@@ -16,6 +16,6 @@ const MainLayout: FC<MainLayoutProps> = ({ linkMenuContents, children  }) => {
       </div>
     </main>
   );
-}
+};
 
 export default MainLayout;

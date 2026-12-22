@@ -156,7 +156,7 @@ pre > code[data-theme*=" "] {
   width: var(--bs-border-width);
   min-height: 1em;
   background-color: currentcolor;
-  opacity: .25;
+  opacity: 0.25;
 }
 
 .rbdg-sectioned-navbar-list {
@@ -221,7 +221,7 @@ pre > code[data-theme*=" "] {
   }
 
   .nav-link {
-    color: rgba($white, .85);
+    color: rgba($white, 0.85);
 
     &:hover,
     &:focus {

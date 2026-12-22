@@ -1,4 +1,4 @@
-import { FC, ReactNode } from 'react';
+import { FC, ReactNode } from "react";
 import { Item } from "@/static/api/types";
 import InterfaceArticle from "@/components/RefArticle/InterfaceArticle";
 import FunctionArticle from "@/components/RefArticle/FunctionArticle";
@@ -24,6 +24,6 @@ const RefArticle: FC<RefArticleProps> = ({ item }) => {
   }
 
   return <div className="h-100 overflow-lg-y-auto">{getArticleNode()}</div>;
-}
+};
 
 export default RefArticle;

@@ -15,7 +15,7 @@ space and are therefore not always displayed. Currently, one can access the inte
 ## Live Demo
 
 In the live demo below, the toolbar is located right above the table. Click on the buttons on the toolbar to access the
-__filtering__ and __exporting__ interfaces. Hover over each button to see the label for the button.
+**filtering** and **exporting** interfaces. Hover over each button to see the label for the button.
 
 To close an open interface, click on the button on the related button
 toolbar again. (For example, if the filtering options interface is open, you can close it by clicking on the
@@ -30,7 +30,7 @@ The toolbar is shown if any toolbar tools are enabled. Tools can be enabled by s
 
 - The export feature, which can enabled by setting the [allowExport](/docs/ref/table-specific-props) prop to `true`.
 - The filtering feature, which can enabled by setting the [filterModel](/docs/ref/table-specific-props) prop to a
-[FilterModel](/docs/ref/filter-model) object
+  [FilterModel](/docs/ref/filter-model) object
 
 ## Features
 
@@ -49,28 +49,30 @@ For the sake of accessibility, react-bootstrap-data-grid implements keyboard nav
 In summary:
 
 - For each toolbar, only one button is accessible via the <kbd>Tab</kbd>
-key at any one time. This behavior is implemented by dynamically setting the
-[tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/tabindex)
-HTML attribute on each button.
+  key at any one time. This behavior is implemented by dynamically setting the
+  [tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/tabindex)
+  HTML attribute on each button.
 - Once the browser is focused on a button within a toolbar, the user can focus on other buttons in the toolbar by
-pressing the <kbd>Right Arrow</kbd> and <kbd>Left Arrow</kbd> keys.
+  pressing the <kbd>Right Arrow</kbd> and <kbd>Left Arrow</kbd> keys.
 
 ### Accessing Features
 
 Once the user is focused on a button within a toolbar, they can use the keyboard key for pressing buttons, usually
+
 <kbd>Space</kbd> or <kbd>Enter</kbd>, to access the interface for that feature.
 
 Once the interface for a feature is displayed, the user can access the form elements of the feature by pressing
-<kbd>Tab</kbd> (or <kbd>Shift + Tab</kbd> to go in the other direction) to cycle-through tab-accessible elements on
-the page.
+
+<kbd>Tab</kbd> (or <kbd>Shift + Tab</kbd> to go in the other direction) to
+cycle-through tab-accessible elements on the page.
 
 To close the feature's interface with the keyboard, the user needs to either:
 
 - Focus on the button related to open interface and press the button again (usually with <kbd>Space</kbd> or
-<kbd>Enter</kbd>).
+  <kbd>Enter</kbd>).
 - Focus on the button related to open interface, use the arrow keys to switch to a different button, and press that
-button. For example, opening up the _export_ interface while the _filtering_ interface is open will close the
-_filtering_ interface.
+  button. For example, opening up the _export_ interface while the _filtering_ interface is open will close the
+  _filtering_ interface.
 
 ### Visual Walkthrough
 
@@ -83,13 +85,13 @@ similar to the left button the below screenshot:
 
 ![screenshot showing focused filtering toolbar button](/focused_filtering_icon.png)
 
-Pressing the <kbd>Right Arrow</kbd> key will move focus to the next button on the right, the __export__ button.
+Pressing the <kbd>Right Arrow</kbd> key will move focus to the next button on the right, the **export** button.
 
 ![screenshot showing focused export toolbar button](/focused_export_icon.png)
 
-Since the __export__ button is the right-most button, pressing the <kbd>Right Arrow</kbd> key will cause the selection
+Since the **export** button is the right-most button, pressing the <kbd>Right Arrow</kbd> key will cause the selection
 to wrap around back to the beginning. Pressing the <kbd>Left Arrow</kbd> will cause the focus to the button to the left.
-In either case, the focus moves back to the __filtering__ button.
+In either case, the focus moves back to the **filtering** button.
 
 ![screenshot showing focused filtering toolbar button](/focused_filtering_icon.png)
 
@@ -114,6 +116,7 @@ the form.
 
 One can cycle through elements with <kbd>Tab</kbd> or <kbd>Shift + Tab</kbd> to make changes. Once one is ready to
 submit changes, one can use the <kbd>Tab</kbd> key to focus the submit button and press <kbd>Space</kbd> or
+
 <kbd>Enter</kbd> to submit the changes.
 
 ![screenshot showing open filtering UI with submit button focused](/submit_button_focused.png)

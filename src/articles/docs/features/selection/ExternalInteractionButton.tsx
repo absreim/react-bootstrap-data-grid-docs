@@ -5,10 +5,7 @@ import CsbOpenButton from "@/components/CsbOpenButton";
 import getContainingDir from "@/static/getContainingDir";
 
 const params = await getCodeSampleParams(
-  path.resolve(
-    getContainingDir(import.meta.url),
-    "ExternalInteractionExample",
-  ),
+  path.resolve(getContainingDir(import.meta.url), "ExternalInteractionExample"),
   false,
   true,
 );

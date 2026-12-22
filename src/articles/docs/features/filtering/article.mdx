@@ -16,9 +16,10 @@ Supplying the [filterModel](/docs/ref/main-component-shared-props) prop will ena
 will disable filtering.
 
 <div className="alert alert-info" role="alert">
-    Currently, it is not possible to configure the feature to allow the user to only filter on specific columns. You can
-    set the initial state of the filter to disable filtering on some or all columns, but the user can re-enable them via
-    the UI.
+  Currently, it is not possible to configure the feature to allow the user to
+  only filter on specific columns. You can set the initial state of the filter
+  to disable filtering on some or all columns, but the user can re-enable them
+  via the UI.
 </div>
 
 ## Accessing the Interface
@@ -29,17 +30,17 @@ on the [toolbar](/docs/features/toolbar). The button has an `aria-label` of `Fil
 
 ## Controlled vs Uncontrolled
 
-Filtering can be enabled in either a __controlled__ or __uncontrolled__ manner, depending on type of
+Filtering can be enabled in either a **controlled** or **uncontrolled** manner, depending on type of
 [FilterModel](/docs/ref/filter-model) passed as
 [filterModel](/docs/ref/main-component-shared-props) prop to the [Table](/docs/ref/table) or [Grid](/docs/ref/grid)
 component. Pass an object of type [ControlledFilterModel](/docs/ref/controlled-filter-model) or
 [UncontrolledFilterModel](/docs/ref/uncontrolled-filter-model)
-to use __controlled__ or __uncontrolled__ mode, respectively.
+to use **controlled** or **uncontrolled** mode, respectively.
 
-__Controlled__ mode allows the parent component full control over the state of filtering in the grid or table, but
+**Controlled** mode allows the parent component full control over the state of filtering in the grid or table, but
 requires more code to set up.
 
-__Uncontrolled__ mode causes the [Table](/docs/ref/table) or [Grid](/docs/ref/grid) component itself to keep track of
+**Uncontrolled** mode causes the [Table](/docs/ref/table) or [Grid](/docs/ref/grid) component itself to keep track of
 the state of filtering and this state is not available to parent component. The parent component may specify a starting
 state. If it does not, the
 [Table](/docs/ref/table) or [Grid](/docs/ref/grid) component
@@ -60,20 +61,20 @@ For example, you may have a formatter on a number column to display commas to se
 look like the following table:
 
 <table className="table">
-    <tbody>
-        <tr>
-            <td>950,000</td>
-        </tr>
-        <tr>
-            <td>1,000,000</td>
-        </tr>
-        <tr>
-            <td>1,100,000</td>
-        </tr>
-        <tr>
-            <td>1,200,000</td>
-        </tr>
-    </tbody>
+  <tbody>
+    <tr>
+      <td>950,000</td>
+    </tr>
+    <tr>
+      <td>1,000,000</td>
+    </tr>
+    <tr>
+      <td>1,100,000</td>
+    </tr>
+    <tr>
+      <td>1,200,000</td>
+    </tr>
+  </tbody>
 </table>
 
 In that case, you may wish display a note to your users that when entering a number to filter on that column, the number
@@ -87,7 +88,7 @@ section.
 
 ### Controlled
 
-<ControlledFilteredTable/>
+<ControlledFilteredTable />
 
 ### Uncontrolled
 
@@ -95,7 +96,7 @@ In this example, the starting filter state was omitted completely, causing the [
 generate a blank
 state. This state has no filters initially applied, but the user can use UI to modify the state to enable filtering.
 
-<UncontrolledFilteredTable/>
+<UncontrolledFilteredTable />
 
 ### Code
 

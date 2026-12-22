@@ -22,7 +22,7 @@ is explicitly referring to this type by name, simply rename each occurrence to `
 
 Previously, there were two ways to access the [filtering](/docs/features/filtering) interface:
 
-- A button labeled *Show Filter Options* that is by default located above the main table.
+- A button labeled _Show Filter Options_ that is by default located above the main table.
 - A button on the [toolbar](/docs/features/toolbar).
 
 Previously, the developer could choose between these two modes by specifying the `useToolbar` prop. Now, the
@@ -52,19 +52,19 @@ prop.
 
 ### Submit and Cancel Buttons
 
-For both the [filtering](/docs/features/filtering) and [export](/docs/features/export) UIs, the *Submit* button now
+For both the [filtering](/docs/features/filtering) and [export](/docs/features/export) UIs, the _Submit_ button now
 closes the interface. Previously, the button left the interface open.
 
-Both interfaces now also have a *Cancel* button that closes the interface without making any changes.
+Both interfaces now also have a _Cancel_ button that closes the interface without making any changes.
 
 ### Migration Steps
 
 - If your app is previously using the old interface to access the filtering UI, instruct your users to use the toolbar
-instead.
+  instead.
 - If your app was setting the `useToolbar` set to `true` to enable the toolbar and exporting, remove the `useToolbar`
-prop and instead set `allowExport` to `true` to continue enabling exporting.
-- You may with to instruct your users about the changes with the *Submit* and *Cancel* buttons, although they are fairly
-straightforward.
+  prop and instead set `allowExport` to `true` to continue enabling exporting.
+- You may with to instruct your users about the changes with the _Submit_ and _Cancel_ buttons, although they are fairly
+  straightforward.
 
 ## Main Table Responsive by Default
 
@@ -84,7 +84,7 @@ was set to `false` or not set.
 
 - If you were using the `responsive` prop before, remove it.
 - If you want to disable responsive behavior for the main table, do so by configuring the `styleModel` prop using the
-instructions above.
+  instructions above.
 
 ## Style Model Behavior Changes
 
@@ -117,13 +117,13 @@ For style model properties that are functions, have the function return the base
 wanted to make form controls small, instead of
 
 ```ts
-() => ["form-control-sm"]
+() => ["form-control-sm"];
 ```
 
 include the baseline `form-control` class in the function's return value:
 
 ```ts
-() => ["form-control", "form-control-sm"]
+() => ["form-control", "form-control-sm"];
 ```
 
 For a list of all affected properties, see the _Properties Affected_ section below.
@@ -166,12 +166,12 @@ the following function for the `mainTableStyleModel.tbodyTdInput` property.
 
 ```ts
 (_, displayRowIndex) => {
-    if (displayRowIndex === 0) {
-        return null;
-    }
+  if (displayRowIndex === 0) {
+    return null;
+  }
 
-    return ["form-control", "form-control-sm"];
-}
+  return ["form-control", "form-control-sm"];
+};
 ```
 
 #### Migration Steps
@@ -181,9 +181,9 @@ having function passed as a `styleModel` property return an empty string array. 
 a `styleModel` prop is a string array or a function.
 
 - For properties that are string arrays, wherever a `styleModel` property was previously passed an empty array, simply
-pass `undefined` or omit the property.
+  pass `undefined` or omit the property.
 - For `styleModel` properties that are functions, modify the function to return `null` where the function was previously
-returning an empty array.
+  returning an empty array.
 
 ### Properties Affected
 

@@ -8,7 +8,9 @@ category: Pro
 import PrereleaseNotice from "@/assets/alerts/PrereleaseNotice";
 import ProBadge from "@/assets/ProBadge";
 
-<h1>Pro Version <ProBadge /></h1>
+<h1>
+  Pro Version <ProBadge />
+</h1>
 
 <PrereleaseNotice />
 
@@ -17,7 +19,7 @@ The Pro version of the react-bootstrap-data-grid table:
 - includes advanced features not found in the Community version.
 - requires a license to use in production, but can be freely used for evaluation purposes.
 - comes in an NPM package that is separate from the Community version. It is named
-`@absreim/react-bootstrap-data-grid-pro`.
+  `@absreim/react-bootstrap-data-grid-pro`.
 
 ## Setup
 
@@ -43,9 +45,9 @@ for details on how to import style sheets for the pro edition.
 
 - the name of the grid component is [TablePro](/docs/ref/table-pro) rather than [Table](/docs/ref/table)
 - the name of the type that represents the props for the [TablePro](/docs/ref/table-pro) component is
-[TableProProps](/docs/ref/table-pro-props) rather than [TableProps](/docs/ref/table-props)
+  [TableProProps](/docs/ref/table-pro-props) rather than [TableProps](/docs/ref/table-props)
 - the name of the column definition type [ProColDef](/docs/ref/pro-col-def) rather than [ColDef](/docs/ref/col-def)
-and contains additional fields
+  and contains additional fields
 
 See more details on each specific point below.
 
@@ -63,13 +65,13 @@ This type contains the props for [TablePro](/docs/ref/table-pro). The props are 
 [TableProProps](/docs/ref/table-pro-props) but with a few differences.
 
 - The column definitions in the [cols](/docs/ref/table-pro-specific-props) prop are of type `ProColDef[]` instead of
-`ColDef[]`.
+  `ColDef[]`.
 - The [styleModel](/docs/ref/table-pro-specific-props) prop is of type [ProStyleModel](/docs/ref/pro-style-model).
-[ProStyleModel](/docs/ref/pro-style-model) contains all the properties of [StyleModel](/docs/ref/style-model) but
-additionally contains [reorderModel](/docs/ref/pro-style-submodels) property for customizing style of the
-[row reordering](/docs/table/reorder) feature.
+  [ProStyleModel](/docs/ref/pro-style-model) contains all the properties of [StyleModel](/docs/ref/style-model) but
+  additionally contains [reorderModel](/docs/ref/pro-style-submodels) property for customizing style of the
+  [row reordering](/docs/table/reorder) feature.
 - [TableProProps](/docs/ref/table-pro-props) contains a [reorderModel](/docs/ref/table-pro-specific-props) prop to
-enable [row reordering](/docs/table/reorder) while [TableProps](/docs/ref/table-props) does not.
+  enable [row reordering](/docs/table/reorder) while [TableProps](/docs/ref/table-props) does not.
 
 ### ProColDef
 

@@ -1,6 +1,10 @@
 "use client";
 
-import Grid, { ColDef, RowDef, Size } from "@absreim/react-bootstrap-data-grid/grid";
+import Grid, {
+  ColDef,
+  RowDef,
+  Size,
+} from "@absreim/react-bootstrap-data-grid/grid";
 import { Trinket } from "./types";
 import trinketData from "./trinkets.json";
 import { FC, ReactNode, useState } from "react";

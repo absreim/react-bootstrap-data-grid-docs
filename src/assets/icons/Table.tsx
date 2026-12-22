@@ -1,4 +1,4 @@
-import { FC } from 'react';
+import { FC } from "react";
 import { IconProps } from "@/assets/icons/types";
 
 const Table: FC<IconProps> = ({ className }) => (

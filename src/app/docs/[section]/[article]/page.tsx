@@ -23,7 +23,7 @@ const Page: FC<{
   const { section, article } = await params;
 
   if (section === REF_URL_SEGMENT) {
-    return <RefArticle item={docContent[article]} />
+    return <RefArticle item={docContent[article]} />;
   }
 
   const { default: Post, toc }: { default: FC; toc: TocItem[] } = await import(

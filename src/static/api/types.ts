@@ -9,11 +9,7 @@ export interface CodeSpan {
   text: string;
 }
 
-export interface SoftBreak {
-  type: "softBreak";
-}
-
-export type Token = string | Reference | CodeSpan | SoftBreak;
+export type Token = string | Reference | CodeSpan;
 
 export interface TypeParam {
   name: string;

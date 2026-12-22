@@ -14,7 +14,9 @@ import BorderHighlights from "./BorderHighlights";
 import Filter from "@/assets/icons/Filter";
 import HorizontalGrip from "@absreim/react-bootstrap-data-grid-pro/table-pro/assets/HorizontalGrip";
 
-<h1>Row Reordering <ProBadge /></h1>
+<h1>
+  Row Reordering <ProBadge />
+</h1>
 
 <PrereleaseNotice />
 
@@ -52,7 +54,7 @@ The below illustration shows the location of highlighted borders as described ab
 ### Drag Marker
 
 When the user is dragging a row, a translucent div appears under the cursor that contains the ID of the row. A common
-term for this div is *drag ghost*.
+term for this div is _drag ghost_.
 
 ### Sorting and Filtering
 
@@ -70,16 +72,16 @@ The reorder drag handle buttons are disabled if either sorting or filtering is _
 To reorder rows with the keyboard:
 
 1. Use the <kbd>Tab</kbd> key to cycle through focus on elements on the page until you get to the resize handle of the
-row that you want to reorder. Those buttons have a horizontal grip icon: <HorizontalGrip />.
+   row that you want to reorder. Those buttons have a horizontal grip icon: <HorizontalGrip />.
 2. Click on the button using a keyboard key. For most browsers, either <kbd>Space</kbd> or <kbd>Enter</kbd> can be used
-to click on a button once it is focused. Note that the button behaves differently when clicking with a pointing device
-or touch screen (i.e. nothing happens).
+   to click on a button once it is focused. Note that the button behaves differently when clicking with a pointing device
+   or touch screen (i.e. nothing happens).
 3. You should see the same visual indications as with a pointing device for the selected row (Bootstrap
-`success`-colored borders by default) and the destination index (Bootstrap `primary`-colored border by default).
+   `success`-colored borders by default) and the destination index (Bootstrap `primary`-colored border by default).
 4. Used the <kbd>Up Arrow</kbd> and <kbd>Down Arrow</kbd> keys to select the index to which you want to move the
-selected row.
+   selected row.
 5. Press <kbd>Enter</kbd> or <kbd>Space</kbd> key to perform the reorder to the selected destination index. To cancel
-the reordering process at any time without reordering anything, press the <kbd>Escape</kbd> key.
+   the reordering process at any time without reordering anything, press the <kbd>Escape</kbd> key.
 
 ## Enabling
 
@@ -108,27 +110,23 @@ One imported, a typical way to use the function to implement a reorder callback 
 
 ```tsx
 const initRows = [
-    // initial rows...
-]
+  // initial rows...
+];
 
 const ReorderableGrid: FC = () => {
-    const [rows, setRows] = useState(initRows);
-    const reorderCallback: ReorderCallback = useCallback(
-        (id, destIndex) => {
-          const newRows = reorderRows(rows, id, destIndex);
-          setRows(newRows);
-        },
-        [rows],
-    );
+  const [rows, setRows] = useState(initRows);
+  const reorderCallback: ReorderCallback = useCallback(
+    (id, destIndex) => {
+      const newRows = reorderRows(rows, id, destIndex);
+      setRows(newRows);
+    },
+    [rows],
+  );
 
-    return (
-        <TablePro
-          rows={rows}
-          cols={cols}
-          reorder={{ callback: reorderCallback }}
-        />
-    );
-}
+  return (
+    <TablePro rows={rows} cols={cols} reorder={{ callback: reorderCallback }} />
+  );
+};
 ```
 
 ## Style Customization

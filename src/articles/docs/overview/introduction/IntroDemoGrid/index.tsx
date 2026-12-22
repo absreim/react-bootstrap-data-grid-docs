@@ -100,13 +100,15 @@ const cols: ColDef[] = [
 ];
 
 const getBodyRowVariant: GridProps["bodyRowVariant"] = (row) => {
-  const categoryCell = row.contents.find(({ fieldName }) => fieldName === "category")!;
+  const categoryCell = row.contents.find(
+    ({ fieldName }) => fieldName === "category",
+  )!;
   if (categoryCell.value === "ground") {
     return "success";
   }
 
   return "info";
-}
+};
 
 const IntroDemoGrid: FC = () => (
   <Grid

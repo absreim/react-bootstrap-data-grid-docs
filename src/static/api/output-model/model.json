@@ -22,13 +22,7 @@
               "text": "DateFilterState",
               "href": "date-filter-state"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       },
@@ -36,26 +30,8 @@
         "title": "@remarks",
         "content": [
           [
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
             "Date and datetime input elements can have a state where there is no input.",
-            {
-              "type": "softBreak"
-            },
-            "Nulls in the date fields correspond to this empty state.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "Nulls in the date fields correspond to this empty state."
           ]
         ]
       }
@@ -83,35 +59,18 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The filter scheme to apply.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The filter scheme to apply."]]
           }
         ]
       },
       {
         "name": "type",
         "isOptional": false,
-        "definition": [
-          "\"date\" | \"datetime\"",
-          ";"
-        ],
+        "definition": ["\"date\" | \"datetime\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -120,28 +79,14 @@
   {
     "type": "interface",
     "name": "AbstractFilterState",
-    "definition": [
-      "export interface AbstractFilterState "
-    ],
+    "definition": ["export interface AbstractFilterState "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "Base interface for various objects that represent the form state for the",
-            {
-              "type": "softBreak"
-            },
-            "filter settings of a single column.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "filter settings of a single column."
           ]
         ]
       }
@@ -152,20 +97,12 @@
       {
         "name": "enabled",
         "isOptional": false,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Indicates whether filtering is enabled on the associated row.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Indicates whether filtering is enabled on the associated row."]
             ]
           }
         ]
@@ -175,24 +112,13 @@
   {
     "type": "interface",
     "name": "AdditionalComponentsStyleModel",
-    "definition": [
-      "export interface AdditionalComponentsStyleModel "
-    ],
+    "definition": ["export interface AdditionalComponentsStyleModel "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
-            "Style model for components that are not included in other categories.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "Style model for components that are not included in other categories."
           ]
         ]
       }
@@ -203,37 +129,25 @@
       {
         "name": "paginationUiDiv",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": []
       },
       {
         "name": "tableAndPaginationDiv",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": []
       },
       {
         "name": "tableDiv",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": []
       },
       {
         "name": "topLevelDiv",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": []
       }
     ]
@@ -252,16 +166,7 @@
               "href": "row-def"
             },
             " object that additionally contains the index of the row in the",
-            {
-              "type": "softBreak"
-            },
-            "original array.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "original array."
           ]
         ]
       }
@@ -287,16 +192,7 @@
               "text": "RowDef",
               "href": "row-def"
             },
-            " object",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            " object"
           ]
         ]
       }
@@ -327,9 +223,7 @@
   {
     "type": "interface",
     "name": "BaseSelectModel",
-    "definition": [
-      "export interface BaseSelectModel "
-    ],
+    "definition": ["export interface BaseSelectModel "],
     "comment": [
       {
         "title": "Summary",
@@ -343,23 +237,11 @@
             },
             " and",
             {
-              "type": "softBreak"
-            },
-            {
               "type": "reference",
               "text": "MultiSelectModel",
               "href": "multi-select-model"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -381,40 +263,21 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The means of selecting rows available to the user.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The means of selecting rows available to the user."]]
           }
         ]
       },
       {
         "name": "selectColWidth",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "The width of the select column. Set via CSS min-width and max-width",
-                {
-                  "type": "softBreak"
-                },
-                "properties. The column is only shown if mode is set to \"column\".",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "properties. The column is only shown if mode is set to \"column\"."
               ]
             ]
           },
@@ -427,10 +290,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no CSS properties will be set",
-                {
-                  "type": "softBreak"
-                }
+                " - no CSS properties will be set"
               ]
             ]
           }
@@ -456,19 +316,7 @@
         "content": [
           [
             "Object that holds the form state for date or datetime column filtered via the",
-            {
-              "type": "softBreak"
-            },
-            "\"between\" scheme.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "\"between\" scheme."
           ]
         ]
       }
@@ -485,65 +333,33 @@
       {
         "name": "endDate",
         "isOptional": false,
-        "definition": [
-          "Date",
-          " | null",
-          ";"
-        ],
+        "definition": ["Date", " | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The end date to filter against.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The end date to filter against."]]
           }
         ]
       },
       {
         "name": "scheme",
         "isOptional": false,
-        "definition": [
-          "\"between\"",
-          ";"
-        ],
+        "definition": ["\"between\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       },
       {
         "name": "startDate",
         "isOptional": false,
-        "definition": [
-          "Date",
-          " | null",
-          ";"
-        ],
+        "definition": ["Date", " | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The start date to filter against.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The start date to filter against."]]
           }
         ]
       }
@@ -558,16 +374,7 @@
         "content": [
           [
             "The type of the function used to specify color variants on a grid body on a",
-            {
-              "type": "softBreak"
-            },
-            "per-cell level of granularity.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "per-cell level of granularity."
           ]
         ]
       },
@@ -576,19 +383,7 @@
         "content": [
           [
             " - a string that is name of the color variant or null for no color",
-            {
-              "type": "softBreak"
-            },
-            "variant",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "variant"
           ]
         ]
       }
@@ -621,16 +416,7 @@
         "content": [
           [
             "The type of the function used to specify color variants on a grid body on a",
-            {
-              "type": "softBreak"
-            },
-            "per-row level of granularity.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "per-row level of granularity."
           ]
         ]
       },
@@ -639,19 +425,7 @@
         "content": [
           [
             " - a string that is name of the color variant or null for no color",
-            {
-              "type": "softBreak"
-            },
-            "variant",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "variant"
           ]
         ]
       }
@@ -672,28 +446,14 @@
   {
     "type": "interface",
     "name": "CellData",
-    "definition": [
-      "export interface CellData "
-    ],
+    "definition": ["export interface CellData "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "Object that describes the contents for a single table or grid cell along",
-            {
-              "type": "softBreak"
-            },
-            "with various metadata.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "with various metadata."
           ]
         ]
       }
@@ -704,20 +464,12 @@
       {
         "name": "ariaColIndex",
         "isOptional": false,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "The ARIA column index of the column that contains the cell.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["The ARIA column index of the column that contains the cell."]
             ]
           }
         ]
@@ -725,10 +477,7 @@
       {
         "name": "fieldName",
         "isOptional": false,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
@@ -741,13 +490,7 @@
                   "href": "row-def"
                 },
                 " \"data\" property that",
-                {
-                  "type": "softBreak"
-                },
-                "contains the value for the cell.",
-                {
-                  "type": "softBreak"
-                }
+                "contains the value for the cell."
               ]
             ]
           }
@@ -756,19 +499,13 @@
       {
         "name": "formattedValue",
         "isOptional": false,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
-                "The value of the cell after the column's formatter function is applied.",
-                {
-                  "type": "softBreak"
-                }
+                "The value of the cell after the column's formatter function is applied."
               ]
             ]
           }
@@ -777,29 +514,20 @@
       {
         "name": "label",
         "isOptional": false,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "The label of the column that the cell is in. Same as the property of the",
-                {
-                  "type": "softBreak"
-                },
                 "same name in the corresponding ",
                 {
                   "type": "reference",
                   "text": "ColDef",
                   "href": "col-def"
                 },
-                " object.",
-                {
-                  "type": "softBreak"
-                }
+                " object."
               ]
             ]
           }
@@ -822,19 +550,13 @@
             "content": [
               [
                 "A string that specifies of the value type of the column for the cell.",
-                {
-                  "type": "softBreak"
-                },
                 "Same as the \"type\" property in corresponding ",
                 {
                   "type": "reference",
                   "text": "ColDef",
                   "href": "col-def"
                 },
-                " object.",
-                {
-                  "type": "softBreak"
-                }
+                " object."
               ]
             ]
           }
@@ -854,43 +576,27 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The raw, unformatted, value of the cell.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The raw, unformatted, value of the cell."]]
           }
         ]
       },
       {
         "name": "width",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "The width of the column that the cell is in. Same as the property of the",
-                {
-                  "type": "softBreak"
-                },
                 "same name in the corresponding ",
                 {
                   "type": "reference",
                   "text": "ColDef",
                   "href": "col-def"
                 },
-                " object.",
-                {
-                  "type": "softBreak"
-                }
+                " object."
               ]
             ]
           }
@@ -904,20 +610,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Union of all possible column data types.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Union of all possible column data types."]]
       }
     ],
     "typeParams": [],
@@ -934,20 +627,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Union of strings that describe the type of a column.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Union of strings that describe the type of a column."]]
       }
     ],
     "typeParams": [],
@@ -965,13 +645,7 @@
         "title": "Summary",
         "content": [
           [
-            "Column definition object for the community edition of the table and grid.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "Column definition object for the community edition of the table and grid."
           ]
         ]
       }
@@ -984,19 +658,7 @@
         "comment": [
           [
             "the type of the value of the column (e.g. string,",
-            {
-              "type": "softBreak"
-            },
-            "number, or Date)",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "number, or Date)"
           ]
         ]
       }
@@ -1022,27 +684,14 @@
   {
     "type": "interface",
     "name": "ColDefBase",
-    "definition": [
-      "export interface ColDefBase<ValueType = ",
-      "any",
-      "> "
-    ],
+    "definition": ["export interface ColDefBase<ValueType = ", "any", "> "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "Properties to a define a column that is shared between community and pro",
-            {
-              "type": "softBreak"
-            },
-            "editions.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "editions."
           ]
         ]
       }
@@ -1056,19 +705,7 @@
         "comment": [
           [
             "the type of the value of the column (e.g. string,",
-            {
-              "type": "softBreak"
-            },
-            "number, or Date)",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "number, or Date)"
           ]
         ]
       }
@@ -1077,40 +714,24 @@
       {
         "name": "formatter",
         "isOptional": true,
-        "definition": [
-          "(value: ValueType) => string",
-          ";"
-        ],
+        "definition": ["(value: ValueType) => string", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The formatter function for the column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The formatter function for the column."]]
           }
         ]
       },
       {
         "name": "label",
         "isOptional": false,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
-                "The display name of the property in places like the column heading.",
-                {
-                  "type": "softBreak"
-                }
+                "The display name of the property in places like the column heading."
               ]
             ]
           }
@@ -1119,10 +740,7 @@
       {
         "name": "name",
         "isOptional": false,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
@@ -1134,10 +752,7 @@
                   "text": "RowDef",
                   "href": "row-def"
                 },
-                " object.",
-                {
-                  "type": "softBreak"
-                }
+                " object."
               ]
             ]
           }
@@ -1146,24 +761,11 @@
       {
         "name": "sortable",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Specifies whether the column is sortable.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Specifies whether the column is sortable."]]
           },
           {
             "title": "@defaultValue",
@@ -1173,9 +775,6 @@
                 {
                   "type": "codeSpan",
                   "text": "false"
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -1196,14 +795,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "String that specifies the data type of the column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["String that specifies the data type of the column."]]
           }
         ]
       }
@@ -1212,28 +804,14 @@
   {
     "type": "interface",
     "name": "CommunitySpecificColProps",
-    "definition": [
-      "export interface CommunitySpecificColProps "
-    ],
+    "definition": ["export interface CommunitySpecificColProps "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "Column definition properties specific to the community edition of the table",
-            {
-              "type": "softBreak"
-            },
-            "and grid.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "and grid."
           ]
         ]
       }
@@ -1244,39 +822,18 @@
       {
         "name": "width",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Sets the min-width and max-width CSS properties for all cells of the",
-                {
-                  "type": "softBreak"
-                },
-                "column.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "column."
               ],
               [
                 "For the table, if no value is specified, then no value for min-width",
-                {
-                  "type": "softBreak"
-                },
-                "or max-width will be set.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "or max-width will be set."
               ]
             ]
           },
@@ -1294,10 +851,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " for the table",
-                {
-                  "type": "softBreak"
-                }
+                " for the table"
               ]
             ]
           }
@@ -1308,28 +862,14 @@
   {
     "type": "interface",
     "name": "ControlledFilterModel",
-    "definition": [
-      "export interface ControlledFilterModel "
-    ],
+    "definition": ["export interface ControlledFilterModel "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "Object that enables the filtering feature on a grid or table in an",
-            {
-              "type": "softBreak"
-            },
-            "externally controllable manner.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "externally controllable manner."
           ]
         ]
       }
@@ -1340,24 +880,11 @@
       {
         "name": "filterTableCaption",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Caption for the filter settings table element.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Caption for the filter settings table element."]]
           },
           {
             "title": "@defaultValue",
@@ -1368,10 +895,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no caption will be displayed",
-                {
-                  "type": "softBreak"
-                }
+                " - no caption will be displayed"
               ]
             ]
           }
@@ -1396,13 +920,7 @@
             "content": [
               [
                 "Update callback function for the tableFilterState property. This function",
-                {
-                  "type": "softBreak"
-                },
-                "is called when the user submits the filter settings form.",
-                {
-                  "type": "softBreak"
-                }
+                "is called when the user submits the filter settings form."
               ]
             ]
           }
@@ -1425,13 +943,7 @@
             "content": [
               [
                 "State object that represents the filters currently being applied to the",
-                {
-                  "type": "softBreak"
-                },
-                "table or grid.",
-                {
-                  "type": "softBreak"
-                }
+                "table or grid."
               ]
             ]
           }
@@ -1440,21 +952,11 @@
       {
         "name": "type",
         "isOptional": true,
-        "definition": [
-          "\"controlled\"",
-          ";"
-        ],
+        "definition": ["\"controlled\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -1469,19 +971,7 @@
         "content": [
           [
             "Object that enables and configures the pagination feature for a table or",
-            {
-              "type": "softBreak"
-            },
-            "grid in an externally-controllable manner.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "grid in an externally-controllable manner."
           ]
         ]
       }
@@ -1506,24 +996,13 @@
   {
     "type": "interface",
     "name": "ControlledPaginationState",
-    "definition": [
-      "export interface ControlledPaginationState "
-    ],
+    "definition": ["export interface ControlledPaginationState "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
-            "Properties specific to configuring pagination in a controlled manner.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "Properties specific to configuring pagination in a controlled manner."
           ]
         ]
       }
@@ -1534,40 +1013,24 @@
       {
         "name": "currentPage",
         "isOptional": false,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The 1-based index of the currently displayed page.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The 1-based index of the currently displayed page."]]
           }
         ]
       },
       {
         "name": "pageSizeIndex",
         "isOptional": false,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
-                "The index of current page size setting in the array of settings.",
-                {
-                  "type": "softBreak"
-                }
+                "The index of current page size setting in the array of settings."
               ]
             ]
           }
@@ -1576,63 +1039,33 @@
       {
         "name": "setCurrentPage",
         "isOptional": false,
-        "definition": [
-          "(pageNum: number) => void",
-          ";"
-        ],
+        "definition": ["(pageNum: number) => void", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Sets the current page index.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Sets the current page index."]]
           }
         ]
       },
       {
         "name": "setPageSizeIndex",
         "isOptional": false,
-        "definition": [
-          "(pageSizeIndex: number) => void",
-          ";"
-        ],
+        "definition": ["(pageSizeIndex: number) => void", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Setter function for the page size index.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Setter function for the page size index."]]
           }
         ]
       },
       {
         "name": "type",
         "isOptional": true,
-        "definition": [
-          "\"controlled\"",
-          ";"
-        ],
+        "definition": ["\"controlled\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -1641,9 +1074,7 @@
   {
     "type": "interface",
     "name": "ControlledSortModel",
-    "definition": [
-      "export interface ControlledSortModel "
-    ],
+    "definition": ["export interface ControlledSortModel "],
     "comment": [
       {
         "title": "Summary",
@@ -1655,16 +1086,7 @@
               "text": "SortModel",
               "href": "sort-model"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -1688,14 +1110,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Setter function for sortColDef.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Setter function for sortColDef."]]
           }
         ]
       },
@@ -1717,13 +1132,7 @@
             "content": [
               [
                 "Information on the column to sort on. Null means no column is being sorted",
-                {
-                  "type": "softBreak"
-                },
-                "and the rows shown be shown in their original order.",
-                {
-                  "type": "softBreak"
-                }
+                "and the rows shown be shown in their original order."
               ]
             ]
           }
@@ -1732,21 +1141,11 @@
       {
         "name": "type",
         "isOptional": true,
-        "definition": [
-          "\"controlled\"",
-          ";"
-        ],
+        "definition": ["\"controlled\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -1760,16 +1159,7 @@
         "title": "Summary",
         "content": [
           [
-            "Indicates the filtering scheme to apply to date and datetime columns.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "Indicates the filtering scheme to apply to date and datetime columns."
           ]
         ]
       }
@@ -1801,16 +1191,7 @@
               "text": "DateFilterScheme",
               "href": "date-filter-scheme"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -1829,19 +1210,7 @@
         "content": [
           [
             "The form state object for the filtering feature for a date or datetime",
-            {
-              "type": "softBreak"
-            },
-            "column.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "column."
           ]
         ]
       }
@@ -1882,128 +1251,52 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "Returns of string representation of datetime from a Date object.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Returns of string representation of datetime from a Date object."]
         ]
       },
       {
         "title": "@returns",
-        "content": [
-          [
-            " a string in the format YYYY-MM-DDTHH:mm",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [[" a string in the format YYYY-MM-DDTHH:mm"]]
       }
     ],
     "typeParams": [],
-    "returnType": [
-      "string"
-    ],
+    "returnType": ["string"],
     "functionParams": [
       {
         "type": "functionParam",
         "name": "date",
-        "definition": [
-          "Date"
-        ],
-        "comment": [
-          [
-            "the Date object to format",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "definition": ["Date"],
+        "comment": [["the Date object to format"]]
       }
     ]
   },
   {
     "type": "function",
     "name": "dateToInputStr",
-    "definition": [
-      "dateToInputStr: (date: ",
-      "Date",
-      ") => ",
-      "string"
-    ],
+    "definition": ["dateToInputStr: (date: ", "Date", ") => ", "string"],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "Returns a string that represents a date in the format used by the input",
-            {
-              "type": "softBreak"
-            },
-            "element of type \"date\".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "element of type \"date\"."
           ]
         ]
       },
       {
         "title": "@returns",
-        "content": [
-          [
-            " a string in the format YYYY-MM-DD",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [[" a string in the format YYYY-MM-DD"]]
       }
     ],
     "typeParams": [],
-    "returnType": [
-      "string"
-    ],
+    "returnType": ["string"],
     "functionParams": [
       {
         "type": "functionParam",
         "name": "date",
-        "definition": [
-          "Date"
-        ],
-        "comment": [
-          [
-            "the Date object to format",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "definition": ["Date"],
+        "comment": [["the Date object to format"]]
       }
     ]
   },
@@ -2021,26 +1314,13 @@
               "text": "TableSpecificProps",
               "href": "table-specific-props"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
     ],
     "typeParams": [],
-    "definition": [
-      "export type DisplayMode = ",
-      "\"table\" | \"block\"",
-      ";"
-    ]
+    "definition": ["export type DisplayMode = ", "\"table\" | \"block\"", ";"]
   },
   {
     "type": "typeAlias",
@@ -2049,18 +1329,7 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "The form state object for the filtering feature for a column.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["The form state object for the filtering feature for a column."]
         ]
       }
     ],
@@ -2096,19 +1365,7 @@
         "content": [
           [
             "State object that represents the filter settings for all of the columns in a",
-            {
-              "type": "softBreak"
-            },
-            "grid or table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "grid or table."
           ]
         ]
       }
@@ -2130,25 +1387,12 @@
   {
     "type": "interface",
     "name": "EditModel",
-    "definition": [
-      "export interface EditModel "
-    ],
+    "definition": ["export interface EditModel "],
     "comment": [
       {
         "title": "Summary",
         "content": [
-          [
-            "Object that enables and configures the row editing feature.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Object that enables and configures the row editing feature."]
         ]
       }
     ],
@@ -2158,30 +1402,15 @@
       {
         "name": "editColWidth",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Specifies a fixed width in pixels for the column that contains the buttons",
-                {
-                  "type": "softBreak"
-                },
                 "for editing a row. In particular, the min-width and max-width CSS",
-                {
-                  "type": "softBreak"
-                },
-                "properties will be set.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "properties will be set."
               ]
             ]
           },
@@ -2194,10 +1423,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no CSS will be specified",
-                {
-                  "type": "softBreak"
-                }
+                " - no CSS will be specified"
               ]
             ]
           }
@@ -2222,13 +1448,7 @@
             "content": [
               [
                 "Callback function for deleting rows via the UI. Omit this property or pass",
-                {
-                  "type": "softBreak"
-                },
-                "undefined to disallow deletions via the UI.",
-                {
-                  "type": "softBreak"
-                }
+                "undefined to disallow deletions via the UI."
               ]
             ]
           }
@@ -2251,17 +1471,8 @@
             "content": [
               [
                 "Function that generates a callback function that responds to a row update.",
-                {
-                  "type": "softBreak"
-                },
                 "Use this property to specify how row updates affect the state outside",
-                {
-                  "type": "softBreak"
-                },
-                "the table component.",
-                {
-                  "type": "softBreak"
-                }
+                "the table component."
               ]
             ]
           }
@@ -2287,19 +1498,7 @@
         "content": [
           [
             "Object that holds the form state for date or datetime column filtered via the",
-            {
-              "type": "softBreak"
-            },
-            "\"endAt\" scheme.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "\"endAt\" scheme."
           ]
         ]
       }
@@ -2316,43 +1515,22 @@
       {
         "name": "endDate",
         "isOptional": false,
-        "definition": [
-          "Date",
-          " | null",
-          ";"
-        ],
+        "definition": ["Date", " | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The end date to filter against.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The end date to filter against."]]
           }
         ]
       },
       {
         "name": "scheme",
         "isOptional": false,
-        "definition": [
-          "\"endAt\"",
-          ";"
-        ],
+        "definition": ["\"endAt\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -2361,26 +1539,11 @@
   {
     "type": "interface",
     "name": "ExportFormStyleModel",
-    "definition": [
-      "export interface ExportFormStyleModel "
-    ],
+    "definition": ["export interface ExportFormStyleModel "],
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "CSS styles for the UI for exporting data.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["CSS styles for the UI for exporting data."]]
       }
     ],
     "extends": [],
@@ -2389,41 +1552,23 @@
       {
         "name": "legend",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Styles for fieldset legend elements.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Styles for fieldset legend elements."]]
           }
         ]
       },
       {
         "name": "radioContainer",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Styles for the div elements that contain radio buttons.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Styles for the div elements that contain radio buttons."]
             ]
           }
         ]
@@ -2431,41 +1576,23 @@
       {
         "name": "radioInput",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Styles for the radio button input elements.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Styles for the radio button input elements."]]
           }
         ]
       },
       {
         "name": "radioLabel",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Styles for the label elements for radio button input elements.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Styles for the label elements for radio button input elements."]
             ]
           }
         ]
@@ -2473,21 +1600,11 @@
       {
         "name": "submitButton",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Styles for the submit button.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Styles for the submit button."]]
           }
         ]
       }
@@ -2499,20 +1616,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Style model for the filter inputs table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Style model for the filter inputs table."]]
       }
     ],
     "typeParams": [],
@@ -2539,18 +1643,7 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "Object used to enable and configure filtering for a grid or table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Object used to enable and configure filtering for a grid or table."]
         ]
       }
     ],
@@ -2574,25 +1667,12 @@
   {
     "type": "interface",
     "name": "FilterTableSpecificStyleModel",
-    "definition": [
-      "export interface FilterTableSpecificStyleModel "
-    ],
+    "definition": ["export interface FilterTableSpecificStyleModel "],
     "comment": [
       {
         "title": "Summary",
         "content": [
-          [
-            "Style model properties specific to the filter inputs table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Style model properties specific to the filter inputs table."]
         ]
       }
     ],
@@ -2602,20 +1682,12 @@
       {
         "name": "enablementInput",
         "isOptional": true,
-        "definition": [
-          "(rowIndex: number) => string[] | null",
-          ";"
-        ],
+        "definition": ["(rowIndex: number) => string[] | null", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Classes for the checkboxes that enable filtering for columns.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Classes for the checkboxes that enable filtering for columns."]
             ]
           }
         ]
@@ -2623,83 +1695,45 @@
       {
         "name": "endDateInput",
         "isOptional": true,
-        "definition": [
-          "(rowIndex: number) => string[] | null",
-          ";"
-        ],
+        "definition": ["(rowIndex: number) => string[] | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the end date inputs.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the end date inputs."]]
           }
         ]
       },
       {
         "name": "form",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the form element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the form element."]]
           }
         ]
       },
       {
         "name": "numberInput",
         "isOptional": true,
-        "definition": [
-          "(rowIndex: number) => string[] | null",
-          ";"
-        ],
+        "definition": ["(rowIndex: number) => string[] | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for numerical input elements.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for numerical input elements."]]
           }
         ]
       },
       {
         "name": "schemeSelectionInput",
         "isOptional": true,
-        "definition": [
-          "(rowIndex: number) => string[] | null",
-          ";"
-        ],
+        "definition": ["(rowIndex: number) => string[] | null", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Classes for the dropdowns for selecting filter schemes.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Classes for the dropdowns for selecting filter schemes."]
             ]
           }
         ]
@@ -2707,63 +1741,33 @@
       {
         "name": "searchStringInput",
         "isOptional": true,
-        "definition": [
-          "(rowIndex: number) => string[] | null",
-          ";"
-        ],
+        "definition": ["(rowIndex: number) => string[] | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for text search string input elements.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for text search string input elements."]]
           }
         ]
       },
       {
         "name": "startDateInput",
         "isOptional": true,
-        "definition": [
-          "(rowIndex: number) => string[] | null",
-          ";"
-        ],
+        "definition": ["(rowIndex: number) => string[] | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the state date inputs.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the state date inputs."]]
           }
         ]
       },
       {
         "name": "submitButton",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the form submit button.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the form submit button."]]
           }
         ]
       },
@@ -2777,35 +1781,18 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the td elements in the tbody element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the td elements in the tbody element."]]
           }
         ]
       },
       {
         "name": "tbodyTr",
         "isOptional": true,
-        "definition": [
-          "(rowIndex: number) => string[] | null",
-          ";"
-        ],
+        "definition": ["(rowIndex: number) => string[] | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the tr elements in the tbody element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the tr elements in the tbody element."]]
           }
         ]
       }
@@ -2820,16 +1807,7 @@
         "content": [
           [
             "Comprehensive information for an entire row of a table or grid, after",
-            {
-              "type": "softBreak"
-            },
-            "postprocessing such as sorting, pagination, and filtering are applied.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "postprocessing such as sorting, pagination, and filtering are applied."
           ],
           [
             "Contains an array of ",
@@ -2838,16 +1816,7 @@
               "text": "CellData",
               "href": "cell-data"
             },
-            " in the order that the columns appear.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            " in the order that the columns appear."
           ]
         ]
       }
@@ -2883,16 +1852,7 @@
         "title": "Summary",
         "content": [
           [
-            "The main component for the grid feature of react-bootstrap-data-grid.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "The main component for the grid feature of react-bootstrap-data-grid."
           ]
         ]
       }
@@ -2915,20 +1875,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "The type of the prop to set the grid border style",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["The type of the prop to set the grid border style"]]
       }
     ],
     "typeParams": [],
@@ -2952,13 +1899,7 @@
               "text": "Grid",
               "href": "grid"
             },
-            " component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            " component."
           ],
           [
             "Omits properties in ",
@@ -2969,23 +1910,11 @@
             },
             " that are only relevant to the",
             {
-              "type": "softBreak"
-            },
-            {
               "type": "reference",
               "text": "Table",
               "href": "table"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -3011,44 +1940,21 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "The type of the prop to set grid height behavior",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ],
+          ["The type of the prop to set grid height behavior"],
           [
             "- number: fixed height of grid in pixels",
-            {
-              "type": "softBreak"
-            },
             "- ",
             {
               "type": "codeSpan",
               "text": "auto"
             },
             ": takes on the intrinsic height of the contents",
-            {
-              "type": "softBreak"
-            },
             "- ",
             {
               "type": "codeSpan",
               "text": "parent"
             },
-            ": takes on 100% of the parent height",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            ": takes on 100% of the parent height"
           ]
         ]
       }
@@ -3074,16 +1980,7 @@
               "text": "Grid",
               "href": "grid"
             },
-            " component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            " component."
           ]
         ]
       }
@@ -3119,16 +2016,7 @@
               "text": "Grid",
               "href": "grid"
             },
-            " component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            " component."
           ]
         ]
       }
@@ -3153,9 +2041,7 @@
   {
     "type": "interface",
     "name": "GridSpecificPaginationProperties",
-    "definition": [
-      "export interface GridSpecificPaginationProperties "
-    ],
+    "definition": ["export interface GridSpecificPaginationProperties "],
     "comment": [
       {
         "title": "Summary",
@@ -3169,23 +2055,11 @@
             },
             " but not the",
             {
-              "type": "softBreak"
-            },
-            {
               "type": "reference",
               "text": "PaginationModel",
               "href": "pagination-model"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -3208,15 +2082,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Preset style options involving pagination UI components.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Preset style options involving pagination UI components."]
             ]
           },
           {
@@ -3230,17 +2096,11 @@
                 },
                 " - All default values for the",
                 {
-                  "type": "softBreak"
-                },
-                {
                   "type": "reference",
                   "text": "PaginationStyleOptions",
                   "href": "pagination-style-options"
                 },
-                " interface will be applied.",
-                {
-                  "type": "softBreak"
-                }
+                " interface will be applied."
               ]
             ]
           }
@@ -3251,9 +2111,7 @@
   {
     "type": "interface",
     "name": "GridSpecificProps",
-    "definition": [
-      "export interface GridSpecificProps "
-    ],
+    "definition": ["export interface GridSpecificProps "],
     "comment": [
       {
         "title": "Summary",
@@ -3271,16 +2129,7 @@
               "text": "Table",
               "href": "table"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -3303,15 +2152,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Function to set the color variant of body cell focus rings",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Function to set the color variant of body cell focus rings"]
             ]
           },
           {
@@ -3323,10 +2164,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3349,16 +2187,7 @@
             "content": [
               [
                 "Function to set the color variant of body cells on a per-cell basis.",
-                {
-                  "type": "softBreak"
-                },
-                "Overrides the row-wide setting when this function returns a non-null value.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "Overrides the row-wide setting when this function returns a non-null value."
               ]
             ]
           },
@@ -3371,10 +2200,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3394,17 +2220,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Function to set the color variant of body rows",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Function to set the color variant of body rows"]]
           },
           {
             "title": "@defaultValue",
@@ -3415,10 +2231,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3441,16 +2254,7 @@
             "content": [
               [
                 "The variant of the focus rings of the cells in the grid body that contain",
-                {
-                  "type": "softBreak"
-                },
-                "the checkboxes or radio buttons to toggle the selection of a row.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "the checkboxes or radio buttons to toggle the selection of a row."
               ]
             ]
           },
@@ -3463,10 +2267,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3489,16 +2290,7 @@
             "content": [
               [
                 "The variant of the cells in the grid body that contain the checkboxes or",
-                {
-                  "type": "softBreak"
-                },
-                "radio buttons to toggle the selection of a row.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "radio buttons to toggle the selection of a row."
               ]
             ]
           },
@@ -3511,10 +2303,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3534,17 +2323,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The border setting of the grid",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The border setting of the grid"]]
           },
           {
             "title": "@defaultValue",
@@ -3555,10 +2334,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no borders will be shown.",
-                {
-                  "type": "softBreak"
-                }
+                " - no borders will be shown."
               ]
             ]
           }
@@ -3567,24 +2343,11 @@
       {
         "name": "borderVariant",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The border color variant of the grid",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The border color variant of the grid"]]
           },
           {
             "title": "@defaultValue",
@@ -3596,13 +2359,7 @@
                   "text": "undefined"
                 },
                 " - the default Bootstrap border color will be",
-                {
-                  "type": "softBreak"
-                },
-                "used.",
-                {
-                  "type": "softBreak"
-                }
+                "used."
               ]
             ]
           }
@@ -3611,23 +2368,12 @@
       {
         "name": "divider",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Toggles a horizontal divider between the grid header and body",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Toggles a horizontal divider between the grid header and body"]
             ]
           },
           {
@@ -3639,10 +2385,7 @@
                   "type": "codeSpan",
                   "text": "false"
                 },
-                " - no divider will be shown.",
-                {
-                  "type": "softBreak"
-                }
+                " - no divider will be shown."
               ]
             ]
           }
@@ -3662,17 +2405,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Enables and configures editing.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Enables and configures editing."]]
           },
           {
             "title": "@defaultValue",
@@ -3683,10 +2416,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - editing will be disabled.",
-                {
-                  "type": "softBreak"
-                }
+                " - editing will be disabled."
               ]
             ]
           }
@@ -3707,15 +2437,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Function to set the color variant of header cell focus rings",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Function to set the color variant of header cell focus rings"]
             ]
           },
           {
@@ -3727,10 +2449,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3753,16 +2472,7 @@
             "content": [
               [
                 "Function to set the color variant of header cells. Overrides the row-wide",
-                {
-                  "type": "softBreak"
-                },
-                "setting when this function returns a non-null value.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "setting when this function returns a non-null value."
               ]
             ]
           },
@@ -3775,10 +2485,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3787,24 +2494,11 @@
       {
         "name": "headerRowVariant",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Sets the color variant of the header row",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Sets the color variant of the header row"]]
           },
           {
             "title": "@defaultValue",
@@ -3815,10 +2509,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3827,26 +2518,14 @@
       {
         "name": "headerSelectionCellFocusVariant",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "The variant of the focus ring of the cell in the grid header row that",
-                {
-                  "type": "softBreak"
-                },
-                "contains the checkbox to toggle the selection of the entire grid",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "contains the checkbox to toggle the selection of the entire grid"
               ]
             ]
           },
@@ -3859,10 +2538,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3871,26 +2547,14 @@
       {
         "name": "headerSelectionCellVariant",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "The variant of the cell in the grid header row that contains the checkbox",
-                {
-                  "type": "softBreak"
-                },
-                "to toggle the selection of the entire grid",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "to toggle the selection of the entire grid"
               ]
             ]
           },
@@ -3903,10 +2567,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -3926,17 +2587,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The height setting of the grid",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The height setting of the grid"]]
           },
           {
             "title": "@defaultValue",
@@ -3946,9 +2597,6 @@
                 {
                   "type": "codeSpan",
                   "text": "\"auto\""
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -3958,24 +2606,11 @@
       {
         "name": "hover",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Toggles hover styles for the grid",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Toggles hover styles for the grid"]]
           },
           {
             "title": "@defaultValue",
@@ -3986,10 +2621,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no hover styles will be active.",
-                {
-                  "type": "softBreak"
-                }
+                " - no hover styles will be active."
               ]
             ]
           }
@@ -4009,17 +2641,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Enables and configures pagination for the grid.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Enables and configures pagination for the grid."]]
           },
           {
             "title": "@defaultValue",
@@ -4030,10 +2652,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - pagination will be disabled.",
-                {
-                  "type": "softBreak"
-                }
+                " - pagination will be disabled."
               ]
             ]
           }
@@ -4042,24 +2661,11 @@
       {
         "name": "small",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Toggles a denser grid style",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Toggles a denser grid style"]]
           },
           {
             "title": "@defaultValue",
@@ -4071,13 +2677,7 @@
                   "text": "false"
                 },
                 " - the grid will have the default density of cells",
-                {
-                  "type": "softBreak"
-                },
-                "that are used in Bootstrap tables.",
-                {
-                  "type": "softBreak"
-                }
+                "that are used in Bootstrap tables."
               ]
             ]
           }
@@ -4097,17 +2697,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The stripe setting of the grid",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The stripe setting of the grid"]]
           },
           {
             "title": "@defaultValue",
@@ -4118,10 +2708,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no stripes will be present.",
-                {
-                  "type": "softBreak"
-                }
+                " - no stripes will be present."
               ]
             ]
           }
@@ -4141,17 +2728,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Configures preset styles.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Configures preset styles."]]
           },
           {
             "title": "@defaultValue",
@@ -4162,10 +2739,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - default values for preset styles will be used.",
-                {
-                  "type": "softBreak"
-                }
+                " - default values for preset styles will be used."
               ]
             ]
           }
@@ -4174,24 +2748,11 @@
       {
         "name": "variant",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The grid-wide color variant",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The grid-wide color variant"]]
           },
           {
             "title": "@defaultValue",
@@ -4202,10 +2763,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - no variant will be specified.",
-                {
-                  "type": "softBreak"
-                }
+                " - no variant will be specified."
               ]
             ]
           }
@@ -4225,17 +2783,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The width setting of the grid",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The width setting of the grid"]]
           },
           {
             "title": "@defaultValue",
@@ -4245,9 +2793,6 @@
                 {
                   "type": "codeSpan",
                   "text": "\"auto\""
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -4262,20 +2807,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "The type of the prop to set the grid stripe style",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["The type of the prop to set the grid stripe style"]]
       }
     ],
     "typeParams": [],
@@ -4292,44 +2824,23 @@
       {
         "title": "Summary",
         "content": [
+          ["The type of the prop to set grid width behavior"],
+          ["- number: fixed width of grid in pixels"],
           [
-            "The type of the prop to set grid width behavior",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ],
-          [
-            "- number: fixed width of grid in pixels",
-            {
-              "type": "softBreak"
-            },
             "- ",
             {
               "type": "codeSpan",
               "text": "auto"
             },
-            ": takes on the intrinsic width of the contents",
-            {
-              "type": "softBreak"
-            },
+            ": takes on the intrinsic width of the contents"
+          ],
+          [
             "- ",
             {
               "type": "codeSpan",
               "text": "parent"
             },
-            ": takes on 100% of the parent width",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            ": takes on 100% of the parent width"
           ]
         ]
       }
@@ -4350,16 +2861,7 @@
         "content": [
           [
             "The type of the function used to specify color variants on a grid header on a",
-            {
-              "type": "softBreak"
-            },
-            "per-cell level of granularity.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "per-cell level of granularity."
           ]
         ]
       },
@@ -4368,19 +2870,7 @@
         "content": [
           [
             " - a string that is name of the color variant or null for no color",
-            {
-              "type": "softBreak"
-            },
-            "variant",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "variant"
           ]
         ]
       }
@@ -4408,23 +2898,11 @@
           [
             "Strings representing different possible values of the",
             {
-              "type": "softBreak"
-            },
-            {
               "type": "reference",
               "text": "justify-content CSS property",
               "href": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/justify-content"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -4439,9 +2917,7 @@
   {
     "type": "interface",
     "name": "MainComponentSharedProps",
-    "definition": [
-      "export interface MainComponentSharedProps "
-    ],
+    "definition": ["export interface MainComponentSharedProps "],
     "comment": [
       {
         "title": "Summary",
@@ -4455,32 +2931,17 @@
             },
             ",",
             {
-              "type": "softBreak"
-            },
-            {
               "type": "reference",
               "text": "TablePro",
               "href": "table-pro"
             },
             ", and",
             {
-              "type": "softBreak"
-            },
-            {
               "type": "reference",
               "text": "Grid",
               "href": "grid"
             },
-            " components.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            " components."
           ]
         ]
       }
@@ -4491,24 +2952,11 @@
       {
         "name": "allowExport",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Enables exporting of data from the table.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Enables exporting of data from the table."]]
           },
           {
             "title": "@defaultValue",
@@ -4519,10 +2967,7 @@
                   "type": "codeSpan",
                   "text": "false"
                 },
-                " - Export button will not be displayed to the user.",
-                {
-                  "type": "softBreak"
-                }
+                " - Export button will not be displayed to the user."
               ]
             ]
           }
@@ -4543,14 +2988,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The column definitions of the table or grid.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The column definitions of the table or grid."]]
           }
         ]
       },
@@ -4571,16 +3009,7 @@
             "content": [
               [
                 "The filter model of the table. Passing a truthy value enables the",
-                {
-                  "type": "softBreak"
-                },
-                "filtering feature of the component.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "filtering feature of the component."
               ]
             ]
           },
@@ -4593,10 +3022,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - Filtering will not be enabled.",
-                {
-                  "type": "softBreak"
-                }
+                " - Filtering will not be enabled."
               ]
             ]
           }
@@ -4618,12 +3044,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "The rows of data to be displayed by the table or grid.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["The rows of data to be displayed by the table or grid."]
             ]
           }
         ]
@@ -4645,13 +3066,7 @@
             "content": [
               [
                 "The select model of the table. Passing a truthy value enables the",
-                {
-                  "type": "softBreak"
-                },
-                "selection feature of the component.",
-                {
-                  "type": "softBreak"
-                }
+                "selection feature of the component."
               ]
             ]
           }
@@ -4674,13 +3089,7 @@
             "content": [
               [
                 "The sort model of the table or grid. Passing a truthy value enables the",
-                {
-                  "type": "softBreak"
-                },
-                "sorting feature of the component.",
-                {
-                  "type": "softBreak"
-                }
+                "sorting feature of the component."
               ]
             ]
           }
@@ -4691,26 +3100,11 @@
   {
     "type": "interface",
     "name": "MainTableSpecificStyleModel",
-    "definition": [
-      "export interface MainTableSpecificStyleModel "
-    ],
+    "definition": ["export interface MainTableSpecificStyleModel "],
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Style model properties specific to the main table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Style model properties specific to the main table."]]
       }
     ],
     "extends": [],
@@ -4732,14 +3126,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the cancel button in the edit column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the cancel button in the edit column."]]
           }
         ]
       },
@@ -4759,35 +3146,18 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the td elements in the edit column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the td elements in the edit column."]]
           }
         ]
       },
       {
         "name": "editColTh",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for th element in the edit column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for th element in the edit column."]]
           }
         ]
       },
@@ -4807,14 +3177,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the delete button in the edit column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the delete button in the edit column."]]
           }
         ]
       },
@@ -4834,14 +3197,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the save button in the edit column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the save button in the edit column."]]
           }
         ]
       },
@@ -4861,14 +3217,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the start button in the edit column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the start button in the edit column."]]
           }
         ]
       },
@@ -4889,12 +3238,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Classes for the td elements of the row selection column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Classes for the td elements of the row selection column."]
             ]
           }
         ]
@@ -4902,20 +3246,12 @@
       {
         "name": "rowSelectColTh",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Classes for the th element of the row selection column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Classes for the th element of the row selection column."]
             ]
           }
         ]
@@ -4937,12 +3273,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Classes for the input elements of the row selection column.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Classes for the input elements of the row selection column."]
             ]
           }
         ]
@@ -4963,14 +3294,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for td elements within the tbody element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for td elements within the tbody element."]]
           }
         ]
       },
@@ -4991,12 +3315,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Classes for input elements within the tbody element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Classes for input elements within the tbody element."]
             ]
           }
         ]
@@ -5017,14 +3336,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for tr elements within the tbody element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for tr elements within the tbody element."]]
           }
         ]
       }
@@ -5039,19 +3351,7 @@
         "content": [
           [
             "Object to enable and configure the selection feature for a grid or table in",
-            {
-              "type": "softBreak"
-            },
-            "the multiselect mode.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "the multiselect mode."
           ]
         ]
       }
@@ -5076,9 +3376,7 @@
   {
     "type": "interface",
     "name": "MultiSelectState",
-    "definition": [
-      "export interface MultiSelectState "
-    ],
+    "definition": ["export interface MultiSelectState "],
     "comment": [
       {
         "title": "Summary",
@@ -5090,16 +3388,7 @@
               "text": "MultiSelectModel",
               "href": "multi-select-model"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -5122,14 +3411,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The ids of the currently selected rows.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The ids of the currently selected rows."]]
           }
         ]
       },
@@ -5149,35 +3431,18 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Setter function for the selected ids.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Setter function for the selected ids."]]
           }
         ]
       },
       {
         "name": "type",
         "isOptional": false,
-        "definition": [
-          "\"multi\"",
-          ";"
-        ],
+        "definition": ["\"multi\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -5190,18 +3455,7 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "Indicates the filtering scheme to apply to a number column.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Indicates the filtering scheme to apply to a number column."]
         ]
       }
     ],
@@ -5232,16 +3486,7 @@
               "text": "NumberFilterScheme",
               "href": "number-filter-scheme"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -5266,20 +3511,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "The form state for filter settings on a number column.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["The form state for filter settings on a number column."]]
       }
     ],
     "extends": [
@@ -5294,10 +3526,7 @@
       {
         "name": "numValue",
         "isOptional": false,
-        "definition": [
-          "number | null",
-          ";"
-        ],
+        "definition": ["number | null", ";"],
         "comment": []
       },
       {
@@ -5316,10 +3545,7 @@
       {
         "name": "type",
         "isOptional": false,
-        "definition": [
-          "\"number\"",
-          ";"
-        ],
+        "definition": ["\"number\"", ";"],
         "comment": []
       }
     ]
@@ -5331,18 +3557,7 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "Object that enables and configures pagination for a grid or table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Object that enables and configures pagination for a grid or table."]
         ]
       }
     ],
@@ -5366,26 +3581,11 @@
   {
     "type": "interface",
     "name": "PaginationOptions",
-    "definition": [
-      "export interface PaginationOptions "
-    ],
+    "definition": ["export interface PaginationOptions "],
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Options for the pagination feature.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Options for the pagination feature."]]
       }
     ],
     "extends": [],
@@ -5408,16 +3608,7 @@
             "content": [
               [
                 "The size of the pagination component. Set via CSS classes provided with",
-                {
-                  "type": "softBreak"
-                },
-                "Bootstrap.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "Bootstrap."
               ]
             ]
           },
@@ -5431,13 +3622,7 @@
                   "text": "\"medium\""
                 },
                 " - corresponds to not specifying a CSS class for",
-                {
-                  "type": "softBreak"
-                },
-                "pagination component size",
-                {
-                  "type": "softBreak"
-                }
+                "pagination component size"
               ]
             ]
           }
@@ -5446,26 +3631,14 @@
       {
         "name": "maxPageButtons",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Maximum number of buttons pointing to numerically-indexed pages that can",
-                {
-                  "type": "softBreak"
-                },
-                "be displayed at once.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "be displayed at once."
               ]
             ]
           },
@@ -5477,9 +3650,6 @@
                 {
                   "type": "codeSpan",
                   "text": "5"
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -5489,26 +3659,14 @@
       {
         "name": "pageSelectorAriaLabel",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "The ARIA label for the nav element that represents the pagination",
-                {
-                  "type": "softBreak"
-                },
-                "component.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "component."
               ]
             ]
           },
@@ -5520,9 +3678,6 @@
                 {
                   "type": "codeSpan",
                   "text": "\"Select page\""
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -5546,16 +3701,7 @@
             "content": [
               [
                 "Justify-content CSS property for the ul element of the pagination",
-                {
-                  "type": "softBreak"
-                },
-                "component.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "component."
               ]
             ]
           },
@@ -5569,22 +3715,13 @@
                   "text": "undefined"
                 },
                 " - no justify-content property is specified, which",
-                {
-                  "type": "softBreak"
-                },
                 "acts like \"start\" based on CSS standards. See",
-                {
-                  "type": "softBreak"
-                },
                 {
                   "type": "reference",
                   "text": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/justify-content#syntax",
                   "href": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/justify-content#syntax"
                 },
-                ".",
-                {
-                  "type": "softBreak"
-                }
+                "."
               ]
             ]
           },
@@ -5592,27 +3729,9 @@
             "title": "@deprecated",
             "content": [
               [
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                },
                 "This property has no effect under normal circumstances because",
-                {
-                  "type": "softBreak"
-                },
                 "the enclosing nav element is using the block display type. It is kept",
-                {
-                  "type": "softBreak"
-                },
-                "around only to avoid breaking existing code.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "around only to avoid breaking existing code."
               ]
             ]
           }
@@ -5621,23 +3740,12 @@
       {
         "name": "pageSizeOptions",
         "isOptional": true,
-        "definition": [
-          "number[]",
-          ";"
-        ],
+        "definition": ["number[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "An array of page sizes that can be selected by the user.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["An array of page sizes that can be selected by the user."]
             ]
           },
           {
@@ -5648,9 +3756,6 @@
                 {
                   "type": "codeSpan",
                   "text": "[10, 25, 100]"
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -5660,26 +3765,14 @@
       {
         "name": "showTextLabel",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Configures whether to show a text label for the page size selector",
-                {
-                  "type": "softBreak"
-                },
-                "dropdown.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "dropdown."
               ]
             ]
           },
@@ -5692,10 +3785,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - the text label is not displayed.",
-                {
-                  "type": "softBreak"
-                }
+                " - the text label is not displayed."
               ]
             ]
           }
@@ -5706,36 +3796,16 @@
   {
     "type": "interface",
     "name": "PaginationStyleOptions",
-    "definition": [
-      "export interface PaginationStyleOptions "
-    ],
+    "definition": ["export interface PaginationStyleOptions "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "Object that contains preset style options involving the pagination UI",
-            {
-              "type": "softBreak"
-            },
             "components. These settings are in contrast to the alternative means of",
-            {
-              "type": "softBreak"
-            },
             "controlling styling that involve applying custom CSS classes to different",
-            {
-              "type": "softBreak"
-            },
-            "slots.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "slots."
           ]
         ]
       }
@@ -5746,26 +3816,14 @@
       {
         "name": "aboveMainComponent",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Sets whether the pagination components are positioned above the main",
-                {
-                  "type": "softBreak"
-                },
-                "grid or table component.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "grid or table component."
               ]
             ]
           },
@@ -5779,13 +3837,7 @@
                   "text": "false"
                 },
                 " - pagination components are positioned below the main",
-                {
-                  "type": "softBreak"
-                },
-                "component.",
-                {
-                  "type": "softBreak"
-                }
+                "component."
               ]
             ]
           }
@@ -5794,23 +3846,12 @@
       {
         "name": "horizontalAlignment",
         "isOptional": true,
-        "definition": [
-          "\"left\" | \"center\" | \"right\"",
-          ";"
-        ],
+        "definition": ["\"left\" | \"center\" | \"right\"", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Sets the horizontal alignment of the pagination UI components.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Sets the horizontal alignment of the pagination UI components."]
             ]
           },
           {
@@ -5823,17 +3864,8 @@
                   "text": "\"right\""
                 },
                 " - both pagination UI components, the page size",
-                {
-                  "type": "softBreak"
-                },
                 "selector and page number selector, are aligned to the left of the",
-                {
-                  "type": "softBreak"
-                },
-                "enclosing div.",
-                {
-                  "type": "softBreak"
-                }
+                "enclosing div."
               ]
             ]
           }
@@ -5842,10 +3874,7 @@
       {
         "name": "mainComponentSpacing",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
@@ -5857,9 +3886,6 @@
                   "text": "StyleOptions",
                   "href": "style-options"
                 },
-                {
-                  "type": "softBreak"
-                },
                 "interface. The value of the ",
                 {
                   "type": "reference",
@@ -5867,16 +3893,7 @@
                   "href": "style-options"
                 },
                 " property takes",
-                {
-                  "type": "softBreak"
-                },
-                "precedence. This value is only used if the other value doesn't exist.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "precedence. This value is only used if the other value doesn't exist."
               ]
             ]
           },
@@ -5884,12 +3901,6 @@
             "title": "@deprecated",
             "content": [
               [
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                },
                 "Use the property in the ",
                 {
                   "type": "reference",
@@ -5897,17 +3908,8 @@
                   "href": "style-options"
                 },
                 " interface instead.",
-                {
-                  "type": "softBreak"
-                },
                 "The property is only kept around for backwards compatibility and may be",
-                {
-                  "type": "softBreak"
-                },
-                "removed in the next major release.",
-                {
-                  "type": "softBreak"
-                }
+                "removed in the next major release."
               ]
             ]
           }
@@ -5916,52 +3918,28 @@
       {
         "name": "paginationComponentSpacing",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Sets the amount of horizontal spacing between page size selector and page",
-                {
-                  "type": "softBreak"
-                },
                 "number selector. The number supplied to this",
-                {
-                  "type": "softBreak"
-                },
                 "property will be used for the",
-                {
-                  "type": "softBreak"
-                },
                 {
                   "type": "reference",
                   "text": "Bootstrap gap utility",
                   "href": "https://getbootstrap.com/docs/5.3/utilities/spacing/#gap"
                 },
                 ".",
-                {
-                  "type": "softBreak"
-                },
                 "Valid values depend on Bootstrap ",
                 {
                   "type": "codeSpan",
                   "text": "$spacers"
                 },
                 " Sass map. Be default, the valid",
-                {
-                  "type": "softBreak"
-                },
-                "values range from 0 to 5.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "values range from 0 to 5."
               ]
             ]
           },
@@ -5974,10 +3952,7 @@
                   "type": "codeSpan",
                   "text": "2"
                 },
-                "- the gap-2 Bootstrap utility class will be applied.",
-                {
-                  "type": "softBreak"
-                }
+                "- the gap-2 Bootstrap utility class will be applied."
               ]
             ]
           }
@@ -5986,26 +3961,14 @@
       {
         "name": "sizeSelectAfterPageSelect",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Sets whether the page size selector dropdown menu is placed to the right of",
-                {
-                  "type": "softBreak"
-                },
-                "the page number selector.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "the page number selector."
               ]
             ]
           },
@@ -6019,13 +3982,7 @@
                   "text": "false"
                 },
                 " - the page size selector dropdown menu is placed",
-                {
-                  "type": "softBreak"
-                },
-                "before (to the left of) the page number selector component.",
-                {
-                  "type": "softBreak"
-                }
+                "before (to the left of) the page number selector component."
               ]
             ]
           }
@@ -6042,19 +3999,7 @@
         "content": [
           [
             "Row definition object that additionally contains index of the row before",
-            {
-              "type": "softBreak"
-            },
-            "pagination was applied.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "pagination was applied."
           ]
         ]
       }
@@ -6107,25 +4052,13 @@
         "content": [
           [
             "The data fields for a row in a table or grid. Excludes the primary key for",
-            {
-              "type": "softBreak"
-            },
             "the row, which is stored separately in the \"id\" field of the ",
             {
               "type": "reference",
               "text": "RowDef",
               "href": "row-def"
             },
-            {
-              "type": "softBreak"
-            },
-            "interface.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "interface."
           ]
         ]
       }
@@ -6146,9 +4079,6 @@
         "comment": [
           [
             "the type of the object. A more specific type can be",
-            {
-              "type": "softBreak"
-            },
             "specified in place of the default ",
             {
               "type": "reference",
@@ -6156,19 +4086,7 @@
               "href": "valid-row-data"
             },
             " type to assist in",
-            {
-              "type": "softBreak"
-            },
-            "type safety and IDE coding assistance.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "type safety and IDE coding assistance."
           ]
         ]
       }
@@ -6212,17 +4130,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "An object that represents a single row.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["An object that represents a single row."]]
       }
     ],
     "extends": [],
@@ -6242,19 +4150,7 @@
         "comment": [
           [
             "the type of the \"data\" property. Can be specified to",
-            {
-              "type": "softBreak"
-            },
-            "enhance type safety.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "enhance type safety."
           ]
         ]
       }
@@ -6276,12 +4172,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Contains all data fields for different columns of the row.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Contains all data fields for different columns of the row."]
             ]
           }
         ]
@@ -6303,9 +4194,6 @@
             "content": [
               [
                 "An id for the row that must be unique among all rows passed in the \"rows\"",
-                {
-                  "type": "softBreak"
-                },
                 "prop of the ",
                 {
                   "type": "reference",
@@ -6318,10 +4206,7 @@
                   "text": "Grid",
                   "href": "grid"
                 },
-                ".",
-                {
-                  "type": "softBreak"
-                }
+                "."
               ]
             ]
           }
@@ -6343,26 +4228,13 @@
               "text": "RowDef",
               "href": "row-def"
             },
-            " object.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            " object."
           ]
         ]
       }
     ],
     "typeParams": [],
-    "definition": [
-      "export type RowId = ",
-      "string | number",
-      ";"
-    ]
+    "definition": ["export type RowId = ", "string | number", ";"]
   },
   {
     "type": "typeAlias",
@@ -6373,44 +4245,14 @@
         "content": [
           [
             "Specifies whether the user can select rows by clicking on a control in a",
-            {
-              "type": "softBreak"
-            },
-            "special column, by clicking on the row, or via either method.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "special column, by clicking on the row, or via either method."
           ],
           [
             "- column -- can only select by clicking on radio or checkbox input in special",
-            {
-              "type": "softBreak"
-            },
             "column",
-            {
-              "type": "softBreak"
-            },
             "- row -- selection column is hidden and selection can be done by clicking",
-            {
-              "type": "softBreak"
-            },
             "anywhere in a row",
-            {
-              "type": "softBreak"
-            },
-            "- both -- selection can be done by either clicking on the input or row",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "- both -- selection can be done by either clicking on the input or row"
           ]
         ]
       }
@@ -6430,16 +4272,7 @@
         "title": "Summary",
         "content": [
           [
-            "Object to enable and configure the selection feature for a grid or table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "Object to enable and configure the selection feature for a grid or table."
           ]
         ]
       }
@@ -6464,28 +4297,14 @@
   {
     "type": "interface",
     "name": "SharedTableStyleModel",
-    "definition": [
-      "export interface SharedTableStyleModel "
-    ],
+    "definition": ["export interface SharedTableStyleModel "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "Style model properties shared between the main table and the filter",
-            {
-              "type": "softBreak"
-            },
-            "options table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "options table."
           ]
         ]
       }
@@ -6496,104 +4315,56 @@
       {
         "name": "caption",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the caption element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the caption element."]]
           }
         ]
       },
       {
         "name": "table",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the table element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the table element."]]
           }
         ]
       },
       {
         "name": "tbody",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the tbody element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the tbody element."]]
           }
         ]
       },
       {
         "name": "thead",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the thead element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the thead element."]]
           }
         ]
       },
       {
         "name": "theadTh",
         "isOptional": true,
-        "definition": [
-          "(colIndex: number) => string[] | null",
-          ";"
-        ],
+        "definition": ["(colIndex: number) => string[] | null", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Classes for the th elements within the thead element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Classes for the th elements within the thead element."]
             ]
           }
         ]
@@ -6601,20 +4372,12 @@
       {
         "name": "theadTr",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Classes for the sole tr element inside the thead element.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Classes for the sole tr element inside the thead element."]
             ]
           }
         ]
@@ -6630,19 +4393,7 @@
         "content": [
           [
             "Object to enable and configure the selection feature for a grid or table in",
-            {
-              "type": "softBreak"
-            },
-            "the single select mode.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "the single select mode."
           ]
         ]
       }
@@ -6667,9 +4418,7 @@
   {
     "type": "interface",
     "name": "SingleSelectState",
-    "definition": [
-      "export interface SingleSelectState "
-    ],
+    "definition": ["export interface SingleSelectState "],
     "comment": [
       {
         "title": "Summary",
@@ -6681,16 +4430,7 @@
               "text": "SingleSelectModel",
               "href": "single-select-model"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -6701,58 +4441,26 @@
       {
         "name": "groupName",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "String to uniquely identify the group of radio buttons.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["String to uniquely identify the group of radio buttons."]
             ]
           },
           {
             "title": "@remarks",
             "content": [
               [
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                },
                 "If specified, must be unique across all radio button groups on the web",
-                {
-                  "type": "softBreak"
-                },
                 "page. Now optional because the",
-                {
-                  "type": "softBreak"
-                },
                 {
                   "type": "reference",
                   "text": "useId hook",
                   "href": "https://react.dev/reference/react/useId"
                 },
-                {
-                  "type": "softBreak"
-                },
-                "can be used to generate an ID.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "can be used to generate an ID."
               ]
             ]
           },
@@ -6765,10 +4473,7 @@
                   "type": "codeSpan",
                   "text": "undefined"
                 },
-                " - an id generated by the useId hook will be used",
-                {
-                  "type": "softBreak"
-                }
+                " - an id generated by the useId hook will be used"
               ]
             ]
           },
@@ -6776,32 +4481,14 @@
             "title": "@deprecated",
             "content": [
               [
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                },
                 "explicitly specifying the group name seems to serve no real",
-                {
-                  "type": "softBreak"
-                },
                 "purpose. This field may be removed in a future major release to rely on",
-                {
-                  "type": "softBreak"
-                },
                 {
                   "type": "reference",
                   "text": "useId",
                   "href": "https://react.dev/reference/react/useId"
                 },
-                " instead.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                " instead."
               ]
             ]
           }
@@ -6824,10 +4511,7 @@
             "title": "Summary",
             "content": [
               [
-                "The id of the currently selected row, or null if none is selected.",
-                {
-                  "type": "softBreak"
-                }
+                "The id of the currently selected row, or null if none is selected."
               ]
             ]
           }
@@ -6849,35 +4533,18 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Setter function for the \"selected\" property.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Setter function for the \"selected\" property."]]
           }
         ]
       },
       {
         "name": "type",
         "isOptional": false,
-        "definition": [
-          "\"single\"",
-          ";"
-        ],
+        "definition": ["\"single\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -6893,23 +4560,11 @@
           [
             "Strings representing the different",
             {
-              "type": "softBreak"
-            },
-            {
               "type": "reference",
               "text": "possible sizes of the Bootstrap pagination component",
               "href": "https://getbootstrap.com/docs/5.3/components/pagination/#sizing"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -6924,25 +4579,12 @@
   {
     "type": "interface",
     "name": "SortColDef",
-    "definition": [
-      "export interface SortColDef "
-    ],
+    "definition": ["export interface SortColDef "],
     "comment": [
       {
         "title": "Summary",
         "content": [
-          [
-            "Specifies the column to sort on and order with which to sort.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Specifies the column to sort on and order with which to sort."]
         ]
       }
     ],
@@ -6952,10 +4594,7 @@
       {
         "name": "name",
         "isOptional": false,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
@@ -6967,13 +4606,7 @@
                   "text": "ColDef",
                   "href": "col-def"
                 },
-                {
-                  "type": "softBreak"
-                },
-                "type.",
-                {
-                  "type": "softBreak"
-                }
+                "type."
               ]
             ]
           }
@@ -6993,14 +4626,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Order with which sorting should be done.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Order with which sorting should be done."]]
           }
         ]
       }
@@ -7013,18 +4639,7 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "Prop that enables and configures sorting on a grid or table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Prop that enables and configures sorting on a grid or table."]
         ]
       }
     ],
@@ -7051,28 +4666,11 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Sort order setting for the sort feature.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Sort order setting for the sort feature."]]
       }
     ],
     "typeParams": [],
-    "definition": [
-      "export type SortOrder = ",
-      "\"asc\" | \"desc\"",
-      ";"
-    ]
+    "definition": ["export type SortOrder = ", "\"asc\" | \"desc\"", ";"]
   },
   {
     "type": "interface",
@@ -7092,19 +4690,7 @@
         "content": [
           [
             "Object that holds the form state for date or datetime column filtered via the",
-            {
-              "type": "softBreak"
-            },
-            "\"startFrom\" scheme.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "\"startFrom\" scheme."
           ]
         ]
       }
@@ -7121,43 +4707,22 @@
       {
         "name": "scheme",
         "isOptional": false,
-        "definition": [
-          "\"startFrom\"",
-          ";"
-        ],
+        "definition": ["\"startFrom\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       },
       {
         "name": "startDate",
         "isOptional": false,
-        "definition": [
-          "Date",
-          " | null",
-          ";"
-        ],
+        "definition": ["Date", " | null", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The start date to filter against.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The start date to filter against."]]
           }
         ]
       }
@@ -7170,18 +4735,7 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "Represents all possible filter schemes for a string column.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Represents all possible filter schemes for a string column."]
         ]
       }
     ],
@@ -7212,16 +4766,7 @@
               "text": "StringFilterScheme",
               "href": "string-filter-scheme"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -7246,20 +4791,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Form state for the filter settings for a string column.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Form state for the filter settings for a string column."]]
       }
     ],
     "extends": [
@@ -7285,56 +4817,29 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The filter scheme to apply.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The filter scheme to apply."]]
           }
         ]
       },
       {
         "name": "searchString",
         "isOptional": false,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The search string to filter on.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The search string to filter on."]]
           }
         ]
       },
       {
         "name": "type",
         "isOptional": false,
-        "definition": [
-          "\"string\"",
-          ";"
-        ],
+        "definition": ["\"string\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -7343,24 +4848,13 @@
   {
     "type": "interface",
     "name": "StyleModel",
-    "definition": [
-      "export interface StyleModel "
-    ],
+    "definition": ["export interface StyleModel "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
-            "Top level object that is passed as a prop to a table to enable custom styles.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "Top level object that is passed as a prop to a table to enable custom styles."
           ]
         ]
       }
@@ -7383,12 +4877,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Styles for components that don't fit into other categories.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Styles for components that don't fit into other categories."]
             ]
           }
         ]
@@ -7407,14 +4896,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Styles for the data export UI.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Styles for the data export UI."]]
           }
         ]
       },
@@ -7432,14 +4914,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Styles for the filter options table.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Styles for the filter options table."]]
           }
         ]
       },
@@ -7459,10 +4934,7 @@
             "title": "Summary",
             "content": [
               [
-                "Styles for the main table (as opposed to the filter options table).",
-                {
-                  "type": "softBreak"
-                }
+                "Styles for the main table (as opposed to the filter options table)."
               ]
             ]
           }
@@ -7482,14 +4954,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Styles for the toolbar.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Styles for the toolbar."]]
           }
         ]
       }
@@ -7498,9 +4963,7 @@
   {
     "type": "interface",
     "name": "StyleOptions",
-    "definition": [
-      "export interface StyleOptions "
-    ],
+    "definition": ["export interface StyleOptions "],
     "comment": [
       {
         "title": "Summary",
@@ -7512,16 +4975,7 @@
               "text": "Grid",
               "href": "grid"
             },
-            " component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            " component."
           ]
         ]
       }
@@ -7532,39 +4986,21 @@
       {
         "name": "mainComponentSpacing",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Sets the amount of vertical spacing between the main grid component, the",
-                {
-                  "type": "softBreak"
-                },
                 "toolbar, and pagination UI components. The number supplied to this",
-                {
-                  "type": "softBreak"
-                },
                 "property will be used for the",
-                {
-                  "type": "softBreak"
-                },
                 {
                   "type": "reference",
                   "text": "Bootstrap gap utility",
                   "href": "https://getbootstrap.com/docs/5.3/utilities/spacing/#gap"
                 },
-                ".",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "."
               ],
               [
                 "Valid values depend on Bootstrap ",
@@ -7573,16 +5009,7 @@
                   "text": "$spacers"
                 },
                 " Sass map. By default, the valid",
-                {
-                  "type": "softBreak"
-                },
-                "values range from 0 to 5.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "values range from 0 to 5."
               ]
             ]
           },
@@ -7595,10 +5022,7 @@
                   "type": "codeSpan",
                   "text": "2"
                 },
-                "- the gap-2 Bootstrap utility class will be applied.",
-                {
-                  "type": "softBreak"
-                }
+                "- the gap-2 Bootstrap utility class will be applied."
               ]
             ]
           }
@@ -7614,16 +5038,7 @@
         "title": "Summary",
         "content": [
           [
-            "The main component of the table feature of react-bootstrap-data-grid.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "The main component of the table feature of react-bootstrap-data-grid."
           ]
         ]
       }
@@ -7646,20 +5061,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "The type of the props object for the Table component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["The type of the props object for the Table component."]]
       }
     ],
     "typeParams": [],
@@ -7682,9 +5084,7 @@
   {
     "type": "interface",
     "name": "TableSpecificProps",
-    "definition": [
-      "export interface TableSpecificProps "
-    ],
+    "definition": ["export interface TableSpecificProps "],
     "comment": [
       {
         "title": "Summary",
@@ -7702,19 +5102,7 @@
               "text": "Grid",
               "href": "grid"
             },
-            {
-              "type": "softBreak"
-            },
-            "component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "component."
           ]
         ]
       }
@@ -7725,21 +5113,11 @@
       {
         "name": "caption",
         "isOptional": true,
-        "definition": [
-          "string",
-          ";"
-        ],
+        "definition": ["string", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Sets a caption for the table",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Sets a caption for the table"]]
           }
         ]
       },
@@ -7758,15 +5136,7 @@
           {
             "title": "Summary",
             "content": [
-              [
-                "Sets the CSS display property for the table element.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Sets the CSS display property for the table element."]
             ]
           },
           {
@@ -7777,9 +5147,6 @@
                 {
                   "type": "codeSpan",
                   "text": "\"table\""
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -7803,13 +5170,7 @@
             "content": [
               [
                 "The edit model of the table. Passing a truthy value enables the",
-                {
-                  "type": "softBreak"
-                },
-                "editing feature of the component.",
-                {
-                  "type": "softBreak"
-                }
+                "editing feature of the component."
               ]
             ]
           }
@@ -7832,13 +5193,7 @@
             "content": [
               [
                 "The pagination model of the table. Passing a truthy value enables",
-                {
-                  "type": "softBreak"
-                },
-                "the pagination feature of the component.",
-                {
-                  "type": "softBreak"
-                }
+                "the pagination feature of the component."
               ]
             ]
           }
@@ -7861,17 +5216,8 @@
             "content": [
               [
                 "The style model of the table. Passing a truthy value enables the",
-                {
-                  "type": "softBreak"
-                },
                 "developer to customize the CSS classes applied to various elements of the",
-                {
-                  "type": "softBreak"
-                },
-                "table.",
-                {
-                  "type": "softBreak"
-                }
+                "table."
               ]
             ]
           }
@@ -7885,20 +5231,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Style model for the main table.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Style model for the main table."]]
       }
     ],
     "typeParams": [],
@@ -7921,26 +5254,11 @@
   {
     "type": "interface",
     "name": "ToolbarStyleModel",
-    "definition": [
-      "export interface ToolbarStyleModel "
-    ],
+    "definition": ["export interface ToolbarStyleModel "],
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "CSS styles for the toolbar.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["CSS styles for the toolbar."]]
       }
     ],
     "extends": [],
@@ -7949,20 +5267,12 @@
       {
         "name": "activeButton",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Styles for the button of the currently selected tool.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Styles for the button of the currently selected tool."]
             ]
           }
         ]
@@ -7970,19 +5280,13 @@
       {
         "name": "inactiveButton",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
-                "Styles for the buttons of tools that are not currently selected.",
-                {
-                  "type": "softBreak"
-                }
+                "Styles for the buttons of tools that are not currently selected."
               ]
             ]
           }
@@ -7991,19 +5295,13 @@
       {
         "name": "interfaceContainer",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
-                "Styles for the div element that contains the interface for each tool.",
-                {
-                  "type": "softBreak"
-                }
+                "Styles for the div element that contains the interface for each tool."
               ]
             ]
           }
@@ -8012,19 +5310,13 @@
       {
         "name": "toolbar",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
-                "Styles for the div element that contains the other elements of the toolbar.",
-                {
-                  "type": "softBreak"
-                }
+                "Styles for the div element that contains the other elements of the toolbar."
               ]
             ]
           }
@@ -8041,23 +5333,8 @@
         "content": [
           [
             "Object that enables the filtering feature on a grid or table in manner that",
-            {
-              "type": "softBreak"
-            },
             "cannot be controlled externally. In this mode, \"tableFilterState\" is the",
-            {
-              "type": "softBreak"
-            },
-            "initial set of filtering settings.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "initial set of filtering settings."
           ]
         ]
       }
@@ -8081,26 +5358,11 @@
   {
     "type": "interface",
     "name": "UncontrolledPaginationInitState",
-    "definition": [
-      "export interface UncontrolledPaginationInitState "
-    ],
+    "definition": ["export interface UncontrolledPaginationInitState "],
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Initial values for pagination in uncontrolled mode.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Initial values for pagination in uncontrolled mode."]]
       }
     ],
     "extends": [],
@@ -8109,41 +5371,23 @@
       {
         "name": "startingCurrentPage",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Starting 1-based current page number.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Starting 1-based current page number."]]
           }
         ]
       },
       {
         "name": "startingPageSizeIndex",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
-              [
-                "Starting page size setting index of pageSizeOptions array.",
-                {
-                  "type": "softBreak"
-                }
-              ]
+              ["Starting page size setting index of pageSizeOptions array."]
             ]
           }
         ]
@@ -8151,21 +5395,11 @@
       {
         "name": "type",
         "isOptional": false,
-        "definition": [
-          "\"uncontrolled\"",
-          ";"
-        ],
+        "definition": ["\"uncontrolled\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -8179,16 +5413,7 @@
         "title": "Summary",
         "content": [
           [
-            "Object that enables and configures pagination in an uncontrolled manner.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "Object that enables and configures pagination in an uncontrolled manner."
           ]
         ]
       }
@@ -8213,9 +5438,7 @@
   {
     "type": "interface",
     "name": "UncontrolledSortModel",
-    "definition": [
-      "export interface UncontrolledSortModel "
-    ],
+    "definition": ["export interface UncontrolledSortModel "],
     "comment": [
       {
         "title": "Summary",
@@ -8227,16 +5450,7 @@
               "text": "SortModel",
               "href": "sort-model"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -8259,35 +5473,18 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Initial column to sort on, if any.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Initial column to sort on, if any."]]
           }
         ]
       },
       {
         "name": "type",
         "isOptional": false,
-        "definition": [
-          "\"uncontrolled\"",
-          ";"
-        ],
+        "definition": ["\"uncontrolled\"", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "A type discriminator.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["A type discriminator."]]
           }
         ]
       }
@@ -8302,16 +5499,7 @@
         "content": [
           [
             "Function that returns a callback function that responds to a row being",
-            {
-              "type": "softBreak"
-            },
-            "updated with the editing feature.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "updated with the editing feature."
           ]
         ]
       }
@@ -8350,23 +5538,8 @@
               "href": "row-def"
             },
             " interface. This type",
-            {
-              "type": "softBreak"
-            },
             "alias represents the most general type possible. One can specify a more",
-            {
-              "type": "softBreak"
-            },
-            "specific type via the Data type parameter.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "specific type via the Data type parameter."
           ]
         ]
       }
@@ -8388,19 +5561,7 @@
         "content": [
           [
             "Type of the column definition object for the pro edition of the table",
-            {
-              "type": "softBreak"
-            },
-            "feature.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "feature."
           ]
         ]
       }
@@ -8435,9 +5596,7 @@
   {
     "type": "interface",
     "name": "ProColDefSpecificFields",
-    "definition": [
-      "export interface ProColDefSpecificFields "
-    ],
+    "definition": ["export interface ProColDefSpecificFields "],
     "comment": [
       {
         "title": "Summary",
@@ -8449,16 +5608,7 @@
               "text": "ProColDef",
               "href": "pro-col-def"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -8469,26 +5619,14 @@
       {
         "name": "keyboardResizeStep",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "Configures the number of pixels to change the width per keypress when",
-                {
-                  "type": "softBreak"
-                },
-                "resizing.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "resizing."
               ]
             ]
           },
@@ -8500,9 +5638,6 @@
                 {
                   "type": "codeSpan",
                   "text": "10"
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -8512,26 +5647,14 @@
       {
         "name": "maxResizeWidth",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "When the column is resizable, configures the maximum width to which the",
-                {
-                  "type": "softBreak"
-                },
-                "column can be resized.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "column can be resized."
               ]
             ]
           },
@@ -8544,9 +5667,6 @@
                   "type": "reference",
                   "text": "Number.MAX_VALUE",
                   "href": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MAX_VALUE"
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -8556,26 +5676,14 @@
       {
         "name": "minResizeWidth",
         "isOptional": true,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
                 "When the column is resizable, configures the minimum width to which the",
-                {
-                  "type": "softBreak"
-                },
-                "column can be resized.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "column can be resized."
               ]
             ]
           },
@@ -8593,10 +5701,7 @@
                   "type": "codeSpan",
                   "text": "32"
                 },
-                " if not",
-                {
-                  "type": "softBreak"
-                }
+                " if not"
               ]
             ]
           }
@@ -8605,24 +5710,11 @@
       {
         "name": "resizeable",
         "isOptional": true,
-        "definition": [
-          "boolean",
-          ";"
-        ],
+        "definition": ["boolean", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Configures whether the column is resizable.",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Configures whether the column is resizable."]]
           },
           {
             "title": "@defaultValue",
@@ -8632,9 +5724,6 @@
                 {
                   "type": "codeSpan",
                   "text": "false"
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -8664,22 +5753,13 @@
             "content": [
               [
                 "Configures the width of the column. The value can be a number in pixels or",
-                {
-                  "type": "softBreak"
-                },
                 "a state setter/getter object of type ",
                 {
                   "type": "reference",
                   "text": "WidthModel",
                   "href": "width-model"
                 },
-                ".",
-                {
-                  "type": "softBreak"
-                },
-                {
-                  "type": "softBreak"
-                }
+                "."
               ]
             ]
           },
@@ -8691,9 +5771,6 @@
                 {
                   "type": "codeSpan",
                   "text": "100"
-                },
-                {
-                  "type": "softBreak"
                 }
               ]
             ]
@@ -8712,19 +5789,7 @@
         "content": [
           [
             "Type of the combined style model object for the pro edition of the table",
-            {
-              "type": "softBreak"
-            },
-            "component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "component."
           ]
         ]
       }
@@ -8750,25 +5815,12 @@
   {
     "type": "interface",
     "name": "ProStyleSubmodels",
-    "definition": [
-      "export interface ProStyleSubmodels "
-    ],
+    "definition": ["export interface ProStyleSubmodels "],
     "comment": [
       {
         "title": "Summary",
         "content": [
-          [
-            "Style models specific the pro edition of the table component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Style models specific the pro edition of the table component."]
         ]
       }
     ],
@@ -8798,15 +5850,7 @@
       {
         "title": "Summary",
         "content": [
-          [
-            "Type of the callback function to respond to a reorder operation.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Type of the callback function to respond to a reorder operation."]
         ]
       }
     ],
@@ -8827,26 +5871,11 @@
   {
     "type": "interface",
     "name": "ReorderModel",
-    "definition": [
-      "export interface ReorderModel "
-    ],
+    "definition": ["export interface ReorderModel "],
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Object that enables the row reordering feature.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Object that enables the row reordering feature."]]
       }
     ],
     "extends": [],
@@ -8868,10 +5897,7 @@
             "title": "Summary",
             "content": [
               [
-                "Callback function called when a reorder operation is performed via the UI.",
-                {
-                  "type": "softBreak"
-                }
+                "Callback function called when a reorder operation is performed via the UI."
               ]
             ]
           }
@@ -8919,16 +5945,7 @@
         "content": [
           [
             "Utility function for implementing the reorder callback function for the",
-            {
-              "type": "softBreak"
-            },
-            "row reordering feature.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "row reordering feature."
           ]
         ]
       },
@@ -8937,19 +5954,7 @@
         "content": [
           [
             " A new array where row to move is inserted into the destination",
-            {
-              "type": "softBreak"
-            },
-            "index.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "index."
           ]
         ]
       }
@@ -8994,13 +5999,7 @@
               "text": "RowDef",
               "href": "row-def"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       },
@@ -9014,35 +6013,13 @@
             "href": "row-id"
           }
         ],
-        "comment": [
-          [
-            "the id of the row to move.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "comment": [["the id of the row to move."]]
       },
       {
         "type": "functionParam",
         "name": "destIndex",
-        "definition": [
-          "number"
-        ],
-        "comment": [
-          [
-            "the destination index of the row to move.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "definition": ["number"],
+        "comment": [["the destination index of the row to move."]]
       }
     ],
     "proOnly": true
@@ -9050,25 +6027,12 @@
   {
     "type": "interface",
     "name": "ReorderStyleModel",
-    "definition": [
-      "export interface ReorderStyleModel "
-    ],
+    "definition": ["export interface ReorderStyleModel "],
     "comment": [
       {
         "title": "Summary",
         "content": [
-          [
-            "Style model properties specific to the row reordering feature.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Style model properties specific to the row reordering feature."]
         ]
       }
     ],
@@ -9078,82 +6042,46 @@
       {
         "name": "bottomBorderRowClasses",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the row above the drag destination.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the row above the drag destination."]]
           }
         ]
       },
       {
         "name": "draggedRowClasses",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the row being dragged.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the row being dragged."]]
           }
         ]
       },
       {
         "name": "draggedRowPredecessorClasses",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the row above the row being dragged.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the row above the row being dragged."]]
           }
         ]
       },
       {
         "name": "ghostDivClasses",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
             "content": [
               [
-                "Classes for the drag marker that follows the cursor while dragging.",
-                {
-                  "type": "softBreak"
-                }
+                "Classes for the drag marker that follows the cursor while dragging."
               ]
             ]
           }
@@ -9162,21 +6090,11 @@
       {
         "name": "topBorderRowClasses",
         "isOptional": true,
-        "definition": [
-          "string[]",
-          ";"
-        ],
+        "definition": ["string[]", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Classes for the row below the drag destination.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Classes for the row below the drag destination."]]
           }
         ]
       }
@@ -9189,20 +6107,7 @@
     "comment": [
       {
         "title": "Summary",
-        "content": [
-          [
-            "Pro edition of the table component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
-        ]
+        "content": [["Pro edition of the table component."]]
       }
     ],
     "definition": [
@@ -9232,16 +6137,7 @@
               "text": "TablePro",
               "href": "table-pro"
             },
-            ".",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "."
           ]
         ]
       }
@@ -9269,25 +6165,12 @@
   {
     "type": "interface",
     "name": "TableProSpecificProps",
-    "definition": [
-      "export interface TableProSpecificProps "
-    ],
+    "definition": ["export interface TableProSpecificProps "],
     "comment": [
       {
         "title": "Summary",
         "content": [
-          [
-            "Props that are specific to the pro edition of the table component.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
-          ]
+          ["Props that are specific to the pro edition of the table component."]
         ]
       }
     ],
@@ -9309,14 +6192,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Column definitions for the table.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Column definitions for the table."]]
           }
         ]
       },
@@ -9334,14 +6210,7 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Enables and configures the row reordering feature.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Enables and configures the row reordering feature."]]
           }
         ]
       },
@@ -9362,13 +6231,7 @@
             "content": [
               [
                 "Applies custom CSS styles for elements specific to the pro edition of the",
-                {
-                  "type": "softBreak"
-                },
-                "table.",
-                {
-                  "type": "softBreak"
-                }
+                "table."
               ]
             ]
           }
@@ -9380,18 +6243,13 @@
   {
     "type": "interface",
     "name": "WidthModel",
-    "definition": [
-      "export interface WidthModel "
-    ],
+    "definition": ["export interface WidthModel "],
     "comment": [
       {
         "title": "Summary",
         "content": [
           [
             "State object with getter and setter that represents the width of a column.",
-            {
-              "type": "softBreak"
-            },
             "Used as part of ",
             {
               "type": "reference",
@@ -9399,19 +6257,7 @@
               "href": "pro-col-def-specific-fields"
             },
             " to specify the width of a",
-            {
-              "type": "softBreak"
-            },
-            "column in a way that can be changed externally.",
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            },
-            {
-              "type": "softBreak"
-            }
+            "column in a way that can be changed externally."
           ]
         ]
       }
@@ -9422,42 +6268,22 @@
       {
         "name": "setWidth",
         "isOptional": false,
-        "definition": [
-          "(width: number) => void",
-          ";"
-        ],
+        "definition": ["(width: number) => void", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "Setter function to update the width value.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["Setter function to update the width value."]]
           }
         ]
       },
       {
         "name": "width",
         "isOptional": false,
-        "definition": [
-          "number",
-          ";"
-        ],
+        "definition": ["number", ";"],
         "comment": [
           {
             "title": "Summary",
-            "content": [
-              [
-                "The current width value stored by the object.",
-                {
-                  "type": "softBreak"
-                }
-              ]
-            ]
+            "content": [["The current width value stored by the object."]]
           }
         ]
       }

@@ -48,11 +48,11 @@ officially supported way to customize the color of the divider.
 
 Bootstrap offers three different [table border styles](https://getbootstrap.com/docs/5.3/content/tables/#table-borders):
 
-- __"bordered"__ tables have both horizontal and vertical borders around each cell and around the outer perimeter of
-the table
-- __an unnamed__ style that includes only horizontal borders and omits a order at the top edge of the table. This is the
-default style.
-- __borderless__ tables that have no borders
+- **"bordered"** tables have both horizontal and vertical borders around each cell and around the outer perimeter of
+  the table
+- **an unnamed** style that includes only horizontal borders and omits a order at the top edge of the table. This is the
+  default style.
+- **borderless** tables that have no borders
 
 The `Grid` component implements styles that very similar to the _unnamed_ and _borderless_ styles. For the _"bordered"_
 style, a similar options exists, but there is a key difference. See the [responsive grid](#responsive-grid) section for
@@ -63,12 +63,24 @@ details.
 Configure border styles by passing one of the following values to the `borders` prop:
 
 <dl>
-    <dt><code>"horizontal"</code> or <code>undefined</code></dt>
-    <dd>The <i>unnamed</i> default style with horizontal borders.</dd>
-    <dt><code>"full"</code></dt>
-    <dd>The <i>"bordered"</i> style that includes horizonal and vertical borders.</dd>
-    <dt><code>"none"</code></dt>
-    <dd>The <i>"borderless"</i> style.</dd>
+  <dt>
+    <code>"horizontal"</code> or <code>undefined</code>
+  </dt>
+  <dd>
+    The <i>unnamed</i> default style with horizontal borders.
+  </dd>
+  <dt>
+    <code>"full"</code>
+  </dt>
+  <dd>
+    The <i>"bordered"</i> style that includes horizonal and vertical borders.
+  </dd>
+  <dt>
+    <code>"none"</code>
+  </dt>
+  <dd>
+    The <i>"borderless"</i> style.
+  </dd>
 </dl>
 
 ## Border Color
@@ -90,14 +102,14 @@ the react-bootstrap-data-grid grid implements scrolling functionality when the g
 contents.
 
 One respect where the grid's behavior differs from responsive Bootstrap
-tables is where outer borders are applied. Outer borders are applied when the __"bordered table"__ style is applied to a
-Bootstrap table or when the __full__ option is chosen for the react-bootstrap-data-grid grid.
+tables is where outer borders are applied. Outer borders are applied when the **"bordered table"** style is applied to a
+Bootstrap table or when the **full** option is chosen for the react-bootstrap-data-grid grid.
 
 (See the [border style](#border-style) section earlier in this article for details on applying a grid border style.)
 
 For responsive Bootstrap tables, the borders are around the table that is
-__within__ the scrollable container. For the react-bootstrap-data-grid grid, the borders are applied
-__around__ the scrollable container itself.
+**within** the scrollable container. For the react-bootstrap-data-grid grid, the borders are applied
+**around** the scrollable container itself.
 
 See the [example](http://localhost:3000/docs/grid/other-styles#example) later in this article for a demonstration of
 the _"bordered"_ setting for the grid.

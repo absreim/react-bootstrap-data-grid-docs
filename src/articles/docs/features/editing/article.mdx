@@ -35,32 +35,32 @@ includes an example of how this callback function generator may be written.
 
 ```tsx
 const GridEditExample: FC = () => {
-    const [rows, setRows] = useState<RowDef[]>(initRows.slice());
-    const getUpdateCallback: UpdateCallbackGenerator = useCallback(
-        (id) => (rowData) => {
-            const newRows = rows.slice();
-            const index = rows.findIndex((row) => row.id === id);
-            if (index === undefined) {
-                throw new Error("Unexpectedly unable to find row with id");
-            }
+  const [rows, setRows] = useState<RowDef[]>(initRows.slice());
+  const getUpdateCallback: UpdateCallbackGenerator = useCallback(
+    (id) => (rowData) => {
+      const newRows = rows.slice();
+      const index = rows.findIndex((row) => row.id === id);
+      if (index === undefined) {
+        throw new Error("Unexpectedly unable to find row with id");
+      }
 
-            newRows[index] = {
-                id,
-                data: rowData,
-            };
-            setRows(newRows);
-        },
-        [rows],
-    );
+      newRows[index] = {
+        id,
+        data: rowData,
+      };
+      setRows(newRows);
+    },
+    [rows],
+  );
 
-    const editModel: EditModel = useMemo(
-        () => ({
-            getUpdateCallback,
-        }),
-        [getUpdateCallback],
-    );
+  const editModel: EditModel = useMemo(
+    () => ({
+      getUpdateCallback,
+    }),
+    [getUpdateCallback],
+  );
 
-    return <Grid rows={rows} cols={cols} editModel={editModel} />;
+  return <Grid rows={rows} cols={cols} editModel={editModel} />;
 };
 ```
 
@@ -79,37 +79,37 @@ state to contain the new array of rows. See the code snippet below for an exampl
 
 ```tsx
 const TableEditExample: FC = () => {
-    const [rows, setRows] = useState<RowDef[]>(initRows.slice());
-    const getUpdateCallback: UpdateCallbackGenerator = (id) => (rowData) => {
-        const newRows = rows.slice();
-        const index = rows.findIndex((row) => row.id === id);
-        if (index === undefined) {
-            return;
-        }
+  const [rows, setRows] = useState<RowDef[]>(initRows.slice());
+  const getUpdateCallback: UpdateCallbackGenerator = (id) => (rowData) => {
+    const newRows = rows.slice();
+    const index = rows.findIndex((row) => row.id === id);
+    if (index === undefined) {
+      return;
+    }
 
-        newRows[index] = {
-            id,
-            data: rowData,
-        };
-        setRows(newRows);
+    newRows[index] = {
+      id,
+      data: rowData,
     };
-    const getDeleteCallback: (id: RowId) => () => void = (id) => () => {
-        const index = rows.findIndex((row) => row.id === id);
-        if (index === undefined) {
-            return;
-        }
+    setRows(newRows);
+  };
+  const getDeleteCallback: (id: RowId) => () => void = (id) => () => {
+    const index = rows.findIndex((row) => row.id === id);
+    if (index === undefined) {
+      return;
+    }
 
-        setRows(rows.toSpliced(index, 1));
-    };
+    setRows(rows.toSpliced(index, 1));
+  };
 
-    return (
-        <Table
-            rows={rows}
-            cols={cols}
-            editModel={{ getUpdateCallback, getDeleteCallback }}
-        />
-    );
-}
+  return (
+    <Table
+      rows={rows}
+      cols={cols}
+      editModel={{ getUpdateCallback, getDeleteCallback }}
+    />
+  );
+};
 ```
 
 ## Usage
@@ -122,15 +122,15 @@ The user can edit rows in a grid by starting editing on a per-cell basis. To sta
 - [focus](docs/grid/focus) on the cell and then press <kbd>Enter</kbd>
 
 <figure>
-    <img src="/edit_grid_1.png" alt="Focused cell that will soon be edited" />
-    <figcaption>Focused cell that will soon be edited</figcaption>
+  <img src="/edit_grid_1.png" alt="Focused cell that will soon be edited" />
+  <figcaption>Focused cell that will soon be edited</figcaption>
 </figure>
 
 The contents of a cell being edited will turn into a form input.
 
 <figure>
-    <img src="/edit_grid_2.png" alt="A cell that is being edited" />
-    <figcaption>A cell that is being edited</figcaption>
+  <img src="/edit_grid_2.png" alt="A cell that is being edited" />
+  <figcaption>A cell that is being edited</figcaption>
 </figure>
 
 While focused on the form input of a cell being edited, the user can:
@@ -140,14 +140,15 @@ While focused on the form input of a cell being edited, the user can:
 - press <kbd>Enter</kbd> to stop editing the cell and save the edited value
 
 <figure>
-    <img src="/edit_grid_3.png" alt="A cell after an edit takes place" />
-    <figcaption>A cell after an edit takes place</figcaption>
+  <img src="/edit_grid_3.png" alt="A cell after an edit takes place" />
+  <figcaption>A cell after an edit takes place</figcaption>
 </figure>
 
 <div className="alert alert-info" role="alert">
-    If row-based <Link href="/docs/features/selection">selection</Link> is enabled on the same grid that editing is
-    enabled, selection via clicking on the row will be disabled to prevent a poor user experience from selection being
-    repeatedly toggled when double-clicking.
+  If row-based <Link href="/docs/features/selection">selection</Link> is enabled
+  on the same grid that editing is enabled, selection via clicking on the row
+  will be disabled to prevent a poor user experience from selection being
+  repeatedly toggled when double-clicking.
 </div>
 
 ### Table
@@ -156,24 +157,33 @@ When enabled, controls to start editing, cancel editing, save changes, and delet
 Controls_ table column. The user can start editing a row by pushing the _Edit_ button (<PencilSquare />) for that row.
 
 <figure>
-    <img src="/edit_table_1.png" alt="Editable rows with mouse hovering over Edit button" />
-    <figcaption>Editable rows with mouse hovering over Edit button</figcaption>
+  <img
+    src="/edit_table_1.png"
+    alt="Editable rows with mouse hovering over Edit button"
+  />
+  <figcaption>Editable rows with mouse hovering over Edit button</figcaption>
 </figure>
 
 After the user starts editing a row by pushing the _Edit_ button, the contents of the cells for that row turn into form
 inputs.
 
 <figure>
-    <img src="/edit_table_2.png" alt="Row being edited with form inputs being shown" />
-    <figcaption>Row being edited with form inputs being shown</figcaption>
+  <img
+    src="/edit_table_2.png"
+    alt="Row being edited with form inputs being shown"
+  />
+  <figcaption>Row being edited with form inputs being shown</figcaption>
 </figure>
 
 The user can edit the contents of each cell by using those form inputs. After making the desired changes, the
 user can push the _Save_ button (<Floppy2Fill />) to save the changes.
 
 <figure>
-    <img src="/edit_table_3.png" alt="Row with edited cell with mouse over Save button" />
-    <figcaption>Row with edited cell with mouse over Save button</figcaption>
+  <img
+    src="/edit_table_3.png"
+    alt="Row with edited cell with mouse over Save button"
+  />
+  <figcaption>Row with edited cell with mouse over Save button</figcaption>
 </figure>
 
 Alternatively, the user can push the _Cancel_ button (<XCircleFill />) to stop editing the cell without saving changes.
@@ -181,8 +191,11 @@ Alternatively, the user can push the _Cancel_ button (<XCircleFill />) to stop e
 If enabled, the user can also use the interface to delete cells by clicking on the _Delete_ button (<TrashFill />).
 
 <figure>
-    <img src="/edit_table_4.png" alt="Row with edited cell with mouse over Delete button" />
-    <figcaption>Row with edited cell with mouse over Delete button</figcaption>
+  <img
+    src="/edit_table_4.png"
+    alt="Row with edited cell with mouse over Delete button"
+  />
+  <figcaption>Row with edited cell with mouse over Delete button</figcaption>
 </figure>
 
 ## Example

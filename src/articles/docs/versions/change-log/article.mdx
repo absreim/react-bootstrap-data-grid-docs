@@ -18,9 +18,9 @@ December 18, 2026
 - Implemented [editing](/docs/features/editing) feature for the grid component
 - Fixed various bugs with the [selection](/docs/features/selection) feature for the grid component
 - Updated all keyboard-based functionality for both the grid and table to be based the value of the key being pressed
-rather than the location of the key. See documentation on the `KeyboardEvent`
-[key property](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) and the
-[code property](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code) for details on the difference.
+  rather than the location of the key. See documentation on the `KeyboardEvent`
+  [key property](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) and the
+  [code property](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code) for details on the difference.
 
 ### Version 4.7.0
 
@@ -48,15 +48,15 @@ November 11, 2026
 This release contains minor enhancements for the pagination feature for both the table and the grid.
 
 - The `pageSelectorJustifyContent` property in the [PaginationOptions interface](/docs/ref/pagination-options) is now
-deprecated. It is already doing nothing due to previous changes in the code base and is being left in to avoid breaking
-existing code. It will be removed in the next major release.
+  deprecated. It is already doing nothing due to previous changes in the code base and is being left in to avoid breaking
+  existing code. It will be removed in the next major release.
 - A new property, `showTextLabel`, was added to [PaginationOptions](/docs/ref/pagination-options). It enables a text
-label for the page size selector dropdown menu for the pagination component. To see this feature in action, refer to
-the [grid pagination code sample](/docs/grid/pagination#example).
+  label for the page size selector dropdown menu for the pagination component. To see this feature in action, refer to
+  the [grid pagination code sample](/docs/grid/pagination#example).
 - To support the text label feature mentioned in the previous point, this version introduces a CSS and SCSS stylesheet
-that contains styles that are common to both the grid and table component. See the
-[relevant section of the installation documentation](/docs/overview/installation#react-bootstrap-data-grid-style-sheet-imports)
-for details on how to import these stylesheets.
+  that contains styles that are common to both the grid and table component. See the
+  [relevant section of the installation documentation](/docs/overview/installation#react-bootstrap-data-grid-style-sheet-imports)
+  for details on how to import these stylesheets.
 
 ### Version 4.4.0
 
@@ -107,22 +107,22 @@ June 9, 2026
 This major release introduces a number of breaking changes but adds no new features.
 
 - The `GridPaginationState` type has been renamed to `PaginationModel` to better align with naming used by other parts
-of the project.
+  of the project.
 - The [filtering](/docs/features/filtering) interface is now accessible only via the [toolbar](/docs/features/toolbar).
 - [Style model](/docs/table/styling) properties for modifying the styles of the original elements used for accessing the
-filtering interface have been removed.
+  filtering interface have been removed.
 - The [toolbar](/docs/features/toolbar) now is automatically displayed if at least one feature is enabled that uses it.
-The `useToolbar` prop, previously used to enable the toolbar, has been removed.
+  The `useToolbar` prop, previously used to enable the toolbar, has been removed.
 - Enabling the [export](/docs/features/export) feature now requires the `allowExport` prop.
-- *Submit* buttons for the [export](/docs/features/export) and [filtering](/docs/features/filtering) interfaces now
-close the respective interface when clicked.
-- The [export](/docs/features/export) and [filtering](/docs/features/filtering) interfaces now include a *Cancel* button
-to close the respective interface without making any changes.
+- _Submit_ buttons for the [export](/docs/features/export) and [filtering](/docs/features/filtering) interfaces now
+  close the respective interface when clicked.
+- The [export](/docs/features/export) and [filtering](/docs/features/filtering) interfaces now include a _Cancel_ button
+  to close the respective interface without making any changes.
 - The main table is now [responsive](https://getbootstrap.com/docs/5.3/content/tables/#responsive-tables) by default.
-The `responsive` prop, previously used to enable responsive tables, has been removed.
+  The `responsive` prop, previously used to enable responsive tables, has been removed.
 - A [style model](/docs/table/styling) property for modifying the styles of a containing `div` that makes the main table
-[responsive](https://getbootstrap.com/docs/5.3/content/tables/#responsive-tables) has been added. This property can be
-used to disable the responsive behavior.
+  [responsive](https://getbootstrap.com/docs/5.3/content/tables/#responsive-tables) has been added. This property can be
+  used to disable the responsive behavior.
 
 For more details on these changes and how to migrate from version 2.x, see the
 [migration guide for version 3](/docs/migrate-v3).
@@ -133,7 +133,7 @@ May 30, 2026
 
 - Added [keyboard navigation](/docs/table/reorder#keyboard-navigation) feature for row reordering.
 - Added `tabindex` attributes to `input` elements used for selection in [column or both mode](/docs/features/selection).
-This change allows for users to focus on those inputs with a keyboard when using Safari browsers.
+  This change allows for users to focus on those inputs with a keyboard when using Safari browsers.
 
 ### Version 2.6.1
 
@@ -149,8 +149,8 @@ May 21, 2026
 
 - Added the [row reordering feature](/docs/table/reorder) for the pro version.
 - Fixed a bug where `aria-rowindex` values did not take into account [pagination](/docs/table/pagination). According to the
-[MDN article on aria-rowindex](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-rowindex)
-`aria-rowindex` should take into account rows that exist in the table but are not currently displayed.
+  [MDN article on aria-rowindex](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-rowindex)
+  `aria-rowindex` should take into account rows that exist in the table but are not currently displayed.
 - Fixed a bug where [sorting](/docs/table/sorting) did not work for the pro version when resizing is disabled.
 
 ### Version 2.5.0
@@ -171,11 +171,11 @@ April 23, 2026
 
 - Added a property to set widths for individual columns (see [ColDef](/docs/ref/col-def) for details)
 - Added a prop to the grid component to change the display mode of the table to `block` (see
-GridProps for details)
+  GridProps for details)
 - Created a separate, [Pro](/docs/table/pro) edition of react-bootstrap-data-grid that is a paid edition with advanced
-features
+  features
 - Added [column resize functionality](/docs/table/resize) as the first feature for the paid edition of
-react-bootstrap-data-grid
+  react-bootstrap-data-grid
 
 ### Version 2.3.0
 

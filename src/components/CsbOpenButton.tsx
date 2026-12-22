@@ -1,5 +1,5 @@
-import { FC } from 'react';
-import Button from "react-bootstrap/Button"
+import { FC } from "react";
+import Button from "react-bootstrap/Button";
 
 export interface CsbOpenButtonProps {
   params: string;

@@ -1,6 +1,8 @@
 "use client";
 
-import Table, { PaginationModel } from "@absreim/react-bootstrap-data-grid/table";
+import Table, {
+  PaginationModel,
+} from "@absreim/react-bootstrap-data-grid/table";
 import { FC, useState } from "react";
 import { cols, rows } from "./tableData";
 

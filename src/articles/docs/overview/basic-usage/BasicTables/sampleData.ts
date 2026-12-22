@@ -1,7 +1,4 @@
-import {
-  ColDef,
-  RowDef,
-} from "@absreim/react-bootstrap-data-grid/table";
+import { ColDef, RowDef } from "@absreim/react-bootstrap-data-grid/table";
 
 export const cols: ColDef[] = [
   {

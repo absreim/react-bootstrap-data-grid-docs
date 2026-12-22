@@ -9,8 +9,8 @@ indexTitle: Fixed-theme Bootstrap Navbars
 Last update: April 1, 2026
 
 <div className="alert alert-info" role="alert">
-    When this article was written, the version __5.3__ of Bootstrap was used. Some or all of the information in this
-    article may not apply to other versions.
+  When this article was written, the version __5.3__ of Bootstrap was used. Some
+  or all of the information in this article may not apply to other versions.
 </div>
 
 ## Introduction
@@ -27,9 +27,10 @@ Navbars with a fixed color theme. That is, colors used by the Navbar stay the sa
 the overall site is set to `light` or `dark` mode.
 
 <div className="alert alert-info" role="alert">
-    In case you are unfamiliar with the dark mode support provided by Bootstrap, see the
-    [Color modes](https://getbootstrap.com/docs/5.3/customize/color-modes/) section of the official Bootstrap
-    documentation.
+  In case you are unfamiliar with the dark mode support provided by Bootstrap,
+  see the [Color
+  modes](https://getbootstrap.com/docs/5.3/customize/color-modes/) section of
+  the official Bootstrap documentation.
 </div>
 
 For me, it was far from obvious how one would reproduce this kind of behavior for one's own website when using
@@ -65,9 +66,9 @@ Below is a code snippet of applying the `primary` theme color to the `Navbar` co
 
 ```tsx
 <Navbar bg="primary">
-{
+  {
     // NavBar contents...
-}
+  }
 </Navbar>
 ```
 
@@ -88,9 +89,9 @@ While setting the dark theme on the Navbar makes it look much better with a dark
 remain:
 
 - the dropdown menu is fixed to the `dark` theme even if the rest of the site is on the `light` theme. The official
-Bootstrap site has the menu using the same theme as the rest of the site.
+  Bootstrap site has the menu using the same theme as the rest of the site.
 - the navigation link and dropdown menu icon color is designed for a darker background and doesn't contrast well enough
-with the primary color background to pass accessibility guidelines.
+  with the primary color background to pass accessibility guidelines.
 
 ### Custom CSS Solution
 
@@ -124,7 +125,7 @@ Bootstrap itself and end up overriding the default behavior of Bootstrap.
   }
 
   .nav-link {
-    color: rgba($white, .85);
+    color: rgba($white, 0.85);
 
     &:hover,
     &:focus {
@@ -149,9 +150,9 @@ The following code snippet shows what the React Bootstrap's Navbar prop looks li
 
 ```tsx
 <Navbar bg="primary" className="custom-navbar">
-{
+  {
     // NavBar contents...
-}
+  }
 </Navbar>
 ```
 
@@ -185,9 +186,9 @@ Since the background color of the Navbar is now set by CSS directly, there is no
 
 ```tsx
 <Navbar className="custom-navbar">
-{
+  {
     // NavBar contents...
-}
+  }
 </Navbar>
 ```
 

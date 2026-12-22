@@ -7,9 +7,7 @@ const CopyNotice = () => (
       <Link href="/docs/overview/basic-usage#formatting">formatters</Link> are
       applied.
     </p>
-    <p>
-      There is currently no way to have the user copy pre-formatted values.
-    </p>
+    <p>There is currently no way to have the user copy pre-formatted values.</p>
   </div>
 );
 

@@ -21,7 +21,6 @@ const cols: ColDef[] = [
     name: "class",
     type: "string",
     label: "Class",
-
   },
   {
     name: "selectionPriority",

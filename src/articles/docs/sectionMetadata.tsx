@@ -24,7 +24,7 @@ const sectionMetadata: Record<string, SectionMetadata> = {
   features: {
     name: "Features",
     order: 4,
-    icon: <Tools />
+    icon: <Tools />,
   },
   versions: {
     name: "Versions",

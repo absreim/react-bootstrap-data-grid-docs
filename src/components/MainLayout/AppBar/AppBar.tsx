@@ -10,12 +10,15 @@ import SiteSectionsNav from "@/components/MainLayout/AppBar/SiteSectionsNav";
 import Logo from "@/assets/Logo";
 import Link from "next/link";
 
-const DarkModeDropdown = dynamic(() => import("@/components/MainLayout/AppBar/DarkModeDropdown"), {
-  ssr: false,
-});
+const DarkModeDropdown = dynamic(
+  () => import("@/components/MainLayout/AppBar/DarkModeDropdown"),
+  {
+    ssr: false,
+  },
+);
 
 export interface AppBarProps {
-  linkMenuContents?: LinkMenuContents
+  linkMenuContents?: LinkMenuContents;
 }
 
 const AppBar: FC<AppBarProps> = ({ linkMenuContents }) => {

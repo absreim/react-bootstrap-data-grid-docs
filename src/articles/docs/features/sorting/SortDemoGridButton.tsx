@@ -9,6 +9,6 @@ const params = await getCodeSampleParams(
   false,
 );
 
-const SortDemoGridButton: FC = () => <CsbOpenButton params={params} />
+const SortDemoGridButton: FC = () => <CsbOpenButton params={params} />;
 
 export default SortDemoGridButton;

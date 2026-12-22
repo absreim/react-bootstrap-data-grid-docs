@@ -6,8 +6,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "react-bootstrap-data-grid Blog",
-  description:
-    "Blog for the react-bootstrap-data-grid project",
+  description: "Blog for the react-bootstrap-data-grid project",
 };
 
 const indexLink: ReactNode = (
@@ -38,7 +37,10 @@ const indexLink: ReactNode = (
 
 const Layout: FC<{ children: ReactNode }> = ({ children }) => {
   return (
-    <DocContentsLayout articleInfo={blogArticleInfo} prependNavContent={indexLink}>
+    <DocContentsLayout
+      articleInfo={blogArticleInfo}
+      prependNavContent={indexLink}
+    >
       {children}
     </DocContentsLayout>
   );

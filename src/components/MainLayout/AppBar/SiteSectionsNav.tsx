@@ -19,9 +19,13 @@ const getActiveKey: (pathname: string) => string = (pathname) => {
   }
 
   return "home";
-}
+};
 
-const SiteSectionsNav: FC<SiteSectionsNavProps> = ({ navClasses, variant, onClick }) => {
+const SiteSectionsNav: FC<SiteSectionsNavProps> = ({
+  navClasses,
+  variant,
+  onClick,
+}) => {
   const pathname = usePathname();
   const activeKey = getActiveKey(pathname);
 
@@ -43,12 +47,7 @@ const SiteSectionsNav: FC<SiteSectionsNavProps> = ({ navClasses, variant, onClic
         </Nav.Link>
       </Nav.Item>
       <Nav.Item>
-        <Nav.Link
-          as={Link}
-          href="/blog"
-          eventKey="blog"
-          onClick={onClick}
-        >
+        <Nav.Link as={Link} href="/blog" eventKey="blog" onClick={onClick}>
           Blog
         </Nav.Link>
       </Nav.Item>

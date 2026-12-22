@@ -55,27 +55,39 @@ When not specified, the default displayed string for each column is as follows:
   <dt>number</dt>
   <dd>
     The number will be converted to a string via the{" "}
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toString">Number.prototype.toString</a>
-    {" "}function.
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toString">
+      Number.prototype.toString
+    </a>{" "}
+    function.
   </dd>
   <dt>date</dt>
   <dd>
     The date will be displayed in the format <code>yyyy-mm-dd</code>, which is
-    the format used for <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date">date inputs</a>.
+    the format used for{" "}
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date">
+      date inputs
+    </a>
+    .
   </dd>
   <dt>datetime</dt>
   <dd>
     The datetime will be displayed in the format <code>YYYY-MM-DDTHH:mm</code>,
-    which is the format used for
-    {" "}<a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/datetime-local">datetime-local inputs</a>.
+    which is the format used for{" "}
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/datetime-local">
+      datetime-local inputs
+    </a>
+    .
   </dd>
 </dl>
 
 <div className="alert alert-info" role="alert">
-    The default formatters for `date` and `datetime` types are exposed in the react-bootstrap-data-grid NPM
-    package as <Link href="/docs/ref/date-to-input-str">dateToInputStr</Link> and
-    <Link href="/docs/ref/date-to-datetime-input-str">dateToDatetimeInputStr</Link> and may be imported for use in your
-    project.
+  The default formatters for `date` and `datetime` types are exposed in the
+  react-bootstrap-data-grid NPM package as{" "}
+  <Link href="/docs/ref/date-to-input-str">dateToInputStr</Link> and
+  <Link href="/docs/ref/date-to-datetime-input-str">
+    dateToDatetimeInputStr
+  </Link>{" "}
+  and may be imported for use in your project.
 </div>
 
 ### Example
@@ -83,10 +95,7 @@ When not specified, the default displayed string for each column is as follows:
 The in the below code sample, three columns, `name`, `frequency` and `date` are defined in the `cols` array.
 
 ```tsx
-import {
-  ColDef,
-  RowDef,
-} from "@absreim/react-bootstrap-data-grid/table";
+import { ColDef, RowDef } from "@absreim/react-bootstrap-data-grid/table";
 
 export const cols: ColDef[] = [
   {
@@ -152,6 +161,7 @@ each `id` even if the order of the rows were to be changed.
 
     In this example, the <code>CpuInfo</code> interface is derived from the <code>ColDef</code>s in the previous code
     sample to allow the IDE to provide type checking assistance.
+
 </div>
 
 ```tsx

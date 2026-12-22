@@ -4,9 +4,8 @@ import dynamic from "next/dynamic";
 
 // This file is needed because dynamic imports cannot be done in MDX files
 // (as far as I know)
-const SampleStyledGrid = dynamic(
-  () => import("./SampleStyledTable"),
-  { ssr: false },
-);
+const SampleStyledGrid = dynamic(() => import("./SampleStyledTable"), {
+  ssr: false,
+});
 
 export default SampleStyledGrid;

@@ -1,4 +1,4 @@
-import { FC } from 'react';
+import { FC } from "react";
 import { LinkSection } from "@/components/types";
 import ContentsNavbar from "@/components/useArticleNavbar/ContentsNavbar";
 
@@ -7,7 +7,10 @@ export interface SectionedNavbarProps {
   onClick?: () => void;
 }
 
-const SectionedNavbar: FC<SectionedNavbarProps> = ({ linkSections, onClick }) => {
+const SectionedNavbar: FC<SectionedNavbarProps> = ({
+  linkSections,
+  onClick,
+}) => {
   return (
     <ul className="rbdg-sectioned-navbar-list">
       {linkSections.map(({ name, icon, path, links }) => (
@@ -21,6 +24,6 @@ const SectionedNavbar: FC<SectionedNavbarProps> = ({ linkSections, onClick }) =>
       ))}
     </ul>
   );
-}
+};
 
 export default SectionedNavbar;

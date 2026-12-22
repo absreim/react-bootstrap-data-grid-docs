@@ -19,12 +19,12 @@ export const getSectionedFn: (
   contentDir: string,
 ) => () => Promise<Array<SectionedArticleParams>> =
   (contentDir: string) => async () => {
-    const entries = (await fs
-      .readdir(contentDir, {
+    const entries = (
+      await fs.readdir(contentDir, {
         withFileTypes: true,
         recursive: true,
-      }))
-      .filter((e) => e.isFile() && e.name === "article.mdx");
+      })
+    ).filter((e) => e.isFile() && e.name === "article.mdx");
     const params: { section: string; article: string }[] = [];
     for (const entry of entries) {
       const pathSegments = entry.parentPath.split("/");

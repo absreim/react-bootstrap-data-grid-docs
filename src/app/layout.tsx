@@ -8,8 +8,7 @@ import { VercelToolbar } from "@vercel/toolbar/next";
 
 export const metadata: Metadata = {
   title: "react-bootstrap-data-grid Home Page",
-  description:
-    "Home page for the react-bootstrap-data-grid project",
+  description: "Home page for the react-bootstrap-data-grid project",
 };
 
 const darkModeInitScript = `

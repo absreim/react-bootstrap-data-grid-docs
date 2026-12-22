@@ -10,7 +10,9 @@ import ResizeableTable from "./ResizeableTable";
 import ResizeableTableCode from "./ResizeableTableCode";
 import ProBadge from "@/assets/ProBadge";
 
-<h1>Column Resizing <ProBadge /></h1>
+<h1>
+  Column Resizing <ProBadge />
+</h1>
 
 <PrereleaseNotice />
 
@@ -30,8 +32,10 @@ width of the column back to the original width by pressing the <kbd>Esc</kbd> ke
 is the width of the column before the user last clicked on the drag handle.
 
 To resize a column without using a keyboard, the user needs to first focus on the drag handle and then press either the
-<kbd>Left Arrow</kbd> or <kbd>Right Arrow</kbd> key to decrease or increase the size of the column, respectively. The
-step amount, the amount the column is resized per key press, has a sensible default and can be customized by the
+
+<kbd>Left Arrow</kbd> or <kbd>Right Arrow</kbd> key to decrease or increase the
+size of the column, respectively. The step amount, the amount the column is
+resized per key press, has a sensible default and can be customized by the
 developer.
 
 To focus on the resize handle without using a mouse, the user can use the <kbd>Tab</kbd> key to cycle through elements
@@ -48,29 +52,25 @@ resizing enable might look like.
 
 ```ts
 const cols: ProColDef[] = [
-    {
-        name: "resizeExampleCol",
-        label: "Resize Example Column",
-        type: "string",
-        resizeable: true,
-    },
-    // additional columns
+  {
+    name: "resizeExampleCol",
+    label: "Resize Example Column",
+    type: "string",
+    resizeable: true,
+  },
+  // additional columns
 ];
 ```
 
-Additionally, __the [displayMode](/docs/ref/table-specific-props) prop for the table component
+Additionally, **the [displayMode](/docs/ref/table-specific-props) prop for the table component
 ([TablePro](/docs/ref/table-pro)) must be set to `block`
-for resizing to work__.
+for resizing to work**.
 If not, the [resizeable](/docs/ref/pro-col-def-specific-fields) property will be ignored. The following code sample
 shows a [TablePro](/docs/ref/table-pro) component instance
 defined in TSX syntax with the [displayMode](/docs/ref/table-specific-props) prop set to `block`.
 
 ```tsx
-<TablePro
-    displayMode="block"
-    rows={rows}
-    cols={cols}
-/>
+<TablePro displayMode="block" rows={rows} cols={cols} />
 ```
 
 ## Additional Options
@@ -85,15 +85,15 @@ minimum and maximum resize widths.
 
 ```ts
 const cols: ProColDef[] = [
-    {
-        name: "resizeExampleCol",
-        label: "Resize Example Column",
-        type: "string",
-        resizeable: true,
-        minResizeWidth: 100,
-        maxResizeWidth: 300,
-    },
-    // additional columns
+  {
+    name: "resizeExampleCol",
+    label: "Resize Example Column",
+    type: "string",
+    resizeable: true,
+    minResizeWidth: 100,
+    maxResizeWidth: 300,
+  },
+  // additional columns
 ];
 ```
 
@@ -105,14 +105,14 @@ shows how one can set the _step amount_ to _20px_ for a column.
 
 ```ts
 const cols: ProColDef[] = [
-    {
-        name: "resizeExampleCol",
-        label: "Resize Example Column",
-        type: "string",
-        resizeable: true,
-        keyboardResizeStep: 20,
-    },
-    // additional columns
+  {
+    name: "resizeExampleCol",
+    label: "Resize Example Column",
+    type: "string",
+    resizeable: true,
+    keyboardResizeStep: 20,
+  },
+  // additional columns
 ];
 ```
 
@@ -143,14 +143,14 @@ the column width is set to _150px_ when the [TablePro](/docs/ref/table-pro) comp
 
 ```tsx
 const cols: ProColDef[] = [
-    {
-        name: "resizeExampleCol",
-        label: "Resize Example Column",
-        type: "string",
-        width: 150,
-        resizeable: true,
-    },
-    // additional columns
+  {
+    name: "resizeExampleCol",
+    label: "Resize Example Column",
+    type: "string",
+    width: 150,
+    resizeable: true,
+  },
+  // additional columns
 ];
 ```
 
@@ -159,14 +159,14 @@ to _200px_ as depicted below, the change will have no effect on the size of the 
 
 ```ts
 const cols: ProColDef[] = [
-    {
-        name: "resizeExampleCol",
-        label: "Resize Example Column",
-        type: "string",
-        width: 200,
-        resizeable: true,
-    },
-    // additional columns
+  {
+    name: "resizeExampleCol",
+    label: "Resize Example Column",
+    type: "string",
+    width: 200,
+    resizeable: true,
+  },
+  // additional columns
 ];
 ```
 
@@ -203,22 +203,16 @@ const ParentComponent = () => {
     [colWidth],
   );
 
-  return (
-    <TablePro
-      displayMode="block"
-      rows={rows}
-      cols={cols}
-    />
-  );
+  return <TablePro displayMode="block" rows={rows} cols={cols} />;
 };
 ```
 
 ## Additional Information
 
 <div className="alert alert-info" role="alert">
-    These CSS property values mentioned in this section are not applied by default by react-bootstrap-data-grid for the
-    sake of backwards
-    compatibility. In a future major version with breaking changes, they may be applied by default.
+  These CSS property values mentioned in this section are not applied by default
+  by react-bootstrap-data-grid for the sake of backwards compatibility. In a
+  future major version with breaking changes, they may be applied by default.
 </div>
 
 ### Text Overflow Behavior
@@ -231,10 +225,10 @@ the CSS [text-overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/Referen
 The default values for these properties can cause behavior that may be often undesirable:
 
 - The default `text-wrap` property value, `wrap`, causes the browser to stack up text in a cell vertically when the column
-becomes small and can cause the cell to take up a lot of vertical space.
+  becomes small and can cause the cell to take up a lot of vertical space.
 
 - The default `text-overflow` property value, `clip`, may make it so that it is not obvious to the user that there is
-additional text available in a column.
+  additional text available in a column.
 
 Both of the property settings can be applied via Bootstrap utility classes
 [text-nowrap](https://getbootstrap.com/docs/5.3/utilities/text/#text-wrapping-and-overflow) and

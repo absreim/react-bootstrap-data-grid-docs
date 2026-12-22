@@ -34,7 +34,7 @@ export const cols: ColDef[] = [
     type: "number",
     name: "damage",
     label: "Damage",
-    sortable: true
+    sortable: true,
   },
   // other column definitions
 ];
@@ -52,7 +52,7 @@ Like for several other features of react-bootstrap-data-grid, there are two ways
 
 ##### Controlled
 
-__Controlled__ mode maximizes customizability by exposing the [state](https://react.dev/reference/react/useState) and
+**Controlled** mode maximizes customizability by exposing the [state](https://react.dev/reference/react/useState) and
 setter function to the parent component of the table or grid component. Configure the table or grid to sort in
 controlled mode by passing a prop of type [ControlledSortModel](/docs/ref/controlled-sort-model).
 
@@ -76,7 +76,7 @@ const SortDemoGrid: FC = () => {
 
 ##### Uncontrolled
 
-__Uncontrolled__ mode reduces the amount of code needed to configure sorting at the cost of the parent component losing
+**Uncontrolled** mode reduces the amount of code needed to configure sorting at the cost of the parent component losing
 the ability to directly configure the column being sorted. Instead, the state of column being sorted is stored in the
 [Table](/docs/ref/table) or [Grid](/docs/ref/grid) component itself.
 

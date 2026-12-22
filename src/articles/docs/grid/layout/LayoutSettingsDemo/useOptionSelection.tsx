@@ -7,7 +7,10 @@ export interface UseOptionSelectionHook<PropValue> {
   selectionUi: ReactNode;
 }
 
-export default function useOptionSelection<OptionName extends string, PropValue>(
+export default function useOptionSelection<
+  OptionName extends string,
+  PropValue,
+>(
   options: OptionSet<OptionName, PropValue>,
   startValue: OptionName,
   legend: string,

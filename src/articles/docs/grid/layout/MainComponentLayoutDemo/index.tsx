@@ -129,6 +129,6 @@ const MainComponentLayoutDemo: FC = () => {
       />
     </>
   );
-}
+};
 
 export default MainComponentLayoutDemo;

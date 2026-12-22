@@ -39,20 +39,27 @@ The grid component uses the
 [roving tabindex](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Keyboard-navigable_JavaScript_widgets#technique_1_roving_tabindex)
 for the sake of accessibility. This means that when using the <kbd>Tab</kbd> and <kbd>Shift</kbd> + <kbd>Tab</kbd> keys to
 navigate a web page containing the grid component, _only a single cell in the grid can be reached._ Pressing
-<kbd>Tab</kbd> or <kbd>Shift</kbd> + <kbd>Tab</kbd> when focused on a cell in the grid will cause focus to leave the
-grid.
+
+<kbd>Tab</kbd> or <kbd>Shift</kbd> + <kbd>Tab</kbd> when focused on a cell in
+the grid will cause focus to leave the grid.
 
 To focus on different cells within a grid, instead one should use the following keys to navigate between cells. These
 keys only work when focus is one of the cells inside a grid.
 
-- <kbd>Right Arrow</kbd>: Moves focus one cell to the right. If already at the furthest-right cell, nothing happens.
-- <kbd>Left Arrow</kbd>: Moves focus one cell to the left. If already at the furthest-left cell, nothing happens.
-- <kbd>Down Arrow</kbd>: Moves focus one cell down. If already at the bottom-most cell, nothing happens.
-- <kbd>Up Arrow</kbd>: Moves focus one cell up. If already at the top-most cell, nothing happens.
+- <kbd>Right Arrow</kbd>: Moves focus one cell to the right. If already at the
+  furthest-right cell, nothing happens.
+- <kbd>Left Arrow</kbd>: Moves focus one cell to the left. If already at the
+  furthest-left cell, nothing happens.
+- <kbd>Down Arrow</kbd>: Moves focus one cell down. If already at the
+  bottom-most cell, nothing happens.
+- <kbd>Up Arrow</kbd>: Moves focus one cell up. If already at the top-most cell,
+  nothing happens.
 - <kbd>Home</kbd>: Moves focus to the first cell in the current row.
 - <kbd>End</kbd>: Moves focus to the last cell in the current row.
-- <kbd>Control</kbd> + <kbd>Home</kbd>: Moves focus to the first cell in the first row.
-- <kbd>Control</kbd> + <kbd>End</kbd>: Moves focus to the last cell in the last row.
+- <kbd>Control</kbd> + <kbd>Home</kbd>: Moves focus to the first cell in the
+  first row.
+- <kbd>Control</kbd> + <kbd>End</kbd>: Moves focus to the last cell in the last
+  row.
 
 For Apple computers, use the <kbd>Command</kbd> key instead of the <kbd>Control</kbd> key.
 

@@ -16,7 +16,9 @@ const UseArticleNavbar: (
       return <ContentsNavbar linkDefs={articleInfo.links} onClick={onClick} />;
     }
 
-    return <SectionedNavbar linkSections={articleInfo.sections} onClick={onClick} />;
+    return (
+      <SectionedNavbar linkSections={articleInfo.sections} onClick={onClick} />
+    );
   }, [articleInfo, onClick]);
 
 export default UseArticleNavbar;

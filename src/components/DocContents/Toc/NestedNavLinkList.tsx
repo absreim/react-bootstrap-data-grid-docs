@@ -15,14 +15,10 @@ const NestedNavLinkList: FC<NestedNavLinkListProps> = ({ nodes, visible }) => {
         return (
           <li
             key={node.value}
-            className={classNames(
-              "rbdg-docs-toc-li",
-              "ps-2",
-              {
-                "rbdg-docs-toc-li-inactive": !curNodeVisible,
-                "rbdg-docs-toc-li-active": curNodeVisible,
-              },
-            )}
+            className={classNames("rbdg-docs-toc-li", "ps-2", {
+              "rbdg-docs-toc-li-inactive": !curNodeVisible,
+              "rbdg-docs-toc-li-active": curNodeVisible,
+            })}
           >
             <a href={node.href}>{node.value}</a>
             {node.children.length > 0 && (

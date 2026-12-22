@@ -30,6 +30,7 @@ In the future, row selection may interact with features of react-bootstrap-data-
     Consider implementing a visual indicator on your web application that indicates whether rows are selected and/or
     the number that are selected. Such a visual indicator may be built into react-bootstrap-data-grid in a future
     release.
+
 </div>
 
 ## Configuration
@@ -51,14 +52,14 @@ Configure a component for _single_ or _multi_ selection by passing in an object 
 Grid and table components have three interaction modes: _row_, _column_, or _both_. When enabling selection, the
 developer must decide on which of these three modes to configure. The way each mode works is as follows:
 
-- __row__ -- The user select or deselects a row by clicking on any cell in the row. Additionally, for grid components,
-the user may interact with the <kbd>Space</kbd> key to select or deselect the row that is currently being
-[focused](/docs/grid/focus).
-- __column__ -- The grid or table components add a special column to the left hand side of the component that contains
-inputs for selecting the associated column. The inputs are radios for _single_ selection type or checkboxes for _multi_
-selection type. The user selects or deselects rows by clicking on these inputs. For the grid, the user may also
-[focus](/docs/grid/focus) on a cell containing an input and press <kbd>Space</kbd> to select/deselect the row.
-- __both__ -- Both _row_ and _column_ UI elements are presented to the user for row selection.
+- **row** -- The user select or deselects a row by clicking on any cell in the row. Additionally, for grid components,
+  the user may interact with the <kbd>Space</kbd> key to select or deselect the row that is currently being
+  [focused](/docs/grid/focus).
+- **column** -- The grid or table components add a special column to the left hand side of the component that contains
+  inputs for selecting the associated column. The inputs are radios for _single_ selection type or checkboxes for _multi_
+  selection type. The user selects or deselects rows by clicking on these inputs. For the grid, the user may also
+  [focus](/docs/grid/focus) on a cell containing an input and press <kbd>Space</kbd> to select/deselect the row.
+- **both** -- Both _row_ and _column_ UI elements are presented to the user for row selection.
 
 ### Select All Control
 
@@ -86,6 +87,7 @@ and pressing <kbd>Space</kbd>. This includes the cell that contains the checkbox
 
     If this behavior is not desirable, set the selection mode to <i>column</i> or instruct the user to use the
     <kbd>Enter</kbd> key instead to interact with the header cells of sortable rows.
+
 </div>
 
 ## Examples

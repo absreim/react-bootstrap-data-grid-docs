@@ -1,6 +1,9 @@
 "use client";
 
-import Table, { ColDef, RowDef } from "@absreim/react-bootstrap-data-grid/table";
+import Table, {
+  ColDef,
+  RowDef,
+} from "@absreim/react-bootstrap-data-grid/table";
 import { FC } from "react";
 
 interface SpellData {
