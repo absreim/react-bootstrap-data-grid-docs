@@ -1,4 +1,4 @@
-import internalModel from "./output-model/model.json";
+import internalModel from "@generated/reference/model.json";
 import { Item } from "@/static/api/types";
 import { kebabCase } from "change-case";
 

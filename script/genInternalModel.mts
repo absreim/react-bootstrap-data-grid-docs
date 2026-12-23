@@ -61,11 +61,8 @@ const proInputFilePath = path.join(
 
 const outputFilePath = path.join(
   import.meta.dirname,
-  "..",
-  "src",
-  "static",
-  "api",
-  "output-model",
+  ...generatedPathSegments,
+  "reference",
   "model.json",
 );
 
