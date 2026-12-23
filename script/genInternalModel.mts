@@ -43,25 +43,28 @@ import fs from "node:fs";
 // module vs CommonJS mismatch, so I duplicated this value here.
 const COMMENT_SUMMARY_SECTION_NAME = "Summary";
 
-const apiPathSegments = ["..", "src", "static", "api"];
+const generatedPathSegments = ["..", "generated"];
 
 const inputFilePath = path.join(
   import.meta.dirname,
-  ...apiPathSegments,
-  "input-model",
+  ...generatedPathSegments,
+  "community",
   "doc-model.api.json",
 );
 
 const proInputFilePath = path.join(
   import.meta.dirname,
-  ...apiPathSegments,
-  "input-model-pro",
+  ...generatedPathSegments,
+  "pro",
   "doc-model.api.json",
 );
 
 const outputFilePath = path.join(
   import.meta.dirname,
-  ...apiPathSegments,
+  "..",
+  "src",
+  "static",
+  "api",
   "output-model",
   "model.json",
 );
