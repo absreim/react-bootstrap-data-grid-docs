@@ -1,7 +1,7 @@
 import { LinkDef } from "@/components/types";
 import { kebabCase } from "change-case";
 import { REF_URL_BASE } from "@/static/constants";
-import internalModel from "./output-model/model.json";
+import internalModel from "@generated/reference/model.json";
 import { Item } from "@/static/api/types";
 
 const getApiRefLinkDefs: (

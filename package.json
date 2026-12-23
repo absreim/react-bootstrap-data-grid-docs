@@ -1,7 +1,7 @@
 {
   "name": "react-bootstrap-data-grid-docs",
   "description": "Documentation site for react-bootstrap-data-grid",
-  "version": "4.8.0",
+  "version": "4.8.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -11,6 +11,8 @@
     "prettify": "npx prettier --write .",
     "test": "npx playwright test",
     "test:ui": "npx playwright test --ui",
+    "extract:api": "api-extractor run -c ./api-extractor/community/api-extractor.json --local",
+    "extract:api:pro": "api-extractor run -c ./api-extractor/pro/api-extractor.json --local",
     "build:ref:doc": "node script/genInternalModel.mts"
   },
   "keywords": [
@@ -32,8 +34,8 @@
   "license": "MIT",
   "author": "Brook Li",
   "dependencies": {
-    "@absreim/react-bootstrap-data-grid": "^4.8.0",
-    "@absreim/react-bootstrap-data-grid-pro": "^4.8.0",
+    "@absreim/react-bootstrap-data-grid": "^4.8.1",
+    "@absreim/react-bootstrap-data-grid-pro": "^4.8.1",
     "@hbsnow/rehype-sectionize": "^1.0.7",
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
@@ -56,6 +58,7 @@
     "shiki": "^4.4.3"
   },
   "devDependencies": {
+    "@microsoft/api-extractor": "^7.61.2",
     "@microsoft/api-extractor-model": "^7.33.11",
     "@playwright/test": "^1.65.1",
     "@types/mdx": "^2.0.14",
