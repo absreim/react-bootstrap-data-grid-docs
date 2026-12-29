@@ -3,6 +3,7 @@ navLabel: Pagination
 order: 4
 ---
 
+import Link from "next/link";
 import ControlledPaginatedTable from "./PaginatedTables/ControlledPaginatedTable";
 import UncontrolledPaginatedTable from "./PaginatedTables/UncontrolledPaginatedTable";
 import PaginatedTablesCode from "./PaginatedTablesCode";
@@ -115,6 +116,12 @@ const PaginationDemoGrid: FC = () => {
   );
 };
 ```
+
+<div className="alert alert-info" role="alert">
+  If <Link href="/docs/features/selection">selection</Link> is also enabled, a{" "}
+  <Link href="/docs/features/selection#selection-counter">counter</Link> of the
+  selected rows is displayed next to the pagination controls.
+</div>
 
 For more details, refer to the documentation for the [PaginationOptions](/docs/ref/pagination-options) interface.
 

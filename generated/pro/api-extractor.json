@@ -49,7 +49,7 @@
    * direct node_modules path. TypeScript treats relative imports between files under node_modules as external, which
    * causes API Extractor to report success while producing a doc model with no members.
    */
-  "mainEntryPointFilePath": "<projectFolder>/api-extractor/community/package/community/index.d.ts",
+  "mainEntryPointFilePath": "<projectFolder>/generated/pro/package/pro/index.d.ts",
 
   /**
    * A list of NPM package names whose exports should be treated as part of this package.
@@ -233,7 +233,7 @@
      * SUPPORTED TOKENS: <projectFolder>, <packageName>, <unscopedPackageName>
      * DEFAULT VALUE: "<projectFolder>/temp/<unscopedPackageName>.api.json"
      */
-    "apiJsonFilePath": "<projectFolder>/generated/community/doc-model.api.json"
+    "apiJsonFilePath": "<projectFolder>/generated/api-extractor-model/pro/doc-model.api.json"
 
     /**
      * Whether "forgotten exports" should be included in the doc model file. Forgotten exports are declarations

@@ -207,7 +207,7 @@
               "text": " "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "AbstractDateFilterState",
           "preserveMemberOrder": false,
@@ -285,7 +285,7 @@
               "text": "export interface AbstractFilterState "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "AbstractFilterState",
           "preserveMemberOrder": false,
@@ -330,7 +330,7 @@
               "text": "export interface AdditionalComponentsStyleModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "AdditionalComponentsStyleModel",
           "preserveMemberOrder": false,
@@ -487,7 +487,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "AugRowDef",
           "typeParameters": [
@@ -518,11 +518,38 @@
               "text": "export interface BaseSelectModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/selection/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/selection/types.d.ts",
           "releaseTag": "Public",
           "name": "BaseSelectModel",
           "preserveMemberOrder": false,
           "members": [
+            {
+              "kind": "PropertySignature",
+              "canonicalReference": "react-bootstrap-data-grid-docs!BaseSelectModel#hideSelectionCounter:member",
+              "docComment": "/**\n * Configures whether to hide the counter that shows the number of selected\n * rows and how many of them are filtered out. The counter is displayed next\n * to the pagination UI, so it is only applicable if the pagination feature is\n * enabled.\n *\n * @defaultValue `undefined` - the counter is displayed if pagination is\n * enabled.\n */\n",
+              "excerptTokens": [
+                {
+                  "kind": "Content",
+                  "text": "hideSelectionCounter?: "
+                },
+                {
+                  "kind": "Content",
+                  "text": "boolean"
+                },
+                {
+                  "kind": "Content",
+                  "text": ";"
+                }
+              ],
+              "isReadonly": false,
+              "isOptional": true,
+              "releaseTag": "Public",
+              "name": "hideSelectionCounter",
+              "propertyTypeTokenRange": {
+                "startIndex": 1,
+                "endIndex": 2
+              }
+            },
             {
               "kind": "PropertySignature",
               "canonicalReference": "react-bootstrap-data-grid-docs!BaseSelectModel#mode:member",
@@ -600,7 +627,7 @@
               "text": " "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "BetweenDatesFilterState",
           "preserveMemberOrder": false,
@@ -740,7 +767,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "BodyCellVariantFn",
           "typeTokenRange": {
@@ -775,7 +802,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "BodyRowVariantFn",
           "typeTokenRange": {
@@ -793,7 +820,7 @@
               "text": "export interface CellData "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "CellData",
           "preserveMemberOrder": false,
@@ -1015,7 +1042,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "ColDataType",
           "typeTokenRange": {
@@ -1041,7 +1068,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "ColDataTypeStrings",
           "typeTokenRange": {
@@ -1085,7 +1112,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "ColDef",
           "typeParameters": [
@@ -1124,7 +1151,7 @@
               "text": "> "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "typeParameters": [
             {
@@ -1291,7 +1318,7 @@
               "text": "export interface CommunitySpecificColProps "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "CommunitySpecificColProps",
           "preserveMemberOrder": false,
@@ -1336,7 +1363,7 @@
               "text": "export interface ControlledFilterModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "ControlledFilterModel",
           "preserveMemberOrder": false,
@@ -1490,7 +1517,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "ControlledPaginationModel",
           "typeTokenRange": {
@@ -1508,7 +1535,7 @@
               "text": "export interface ControlledPaginationState "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "ControlledPaginationState",
           "preserveMemberOrder": false,
@@ -1661,7 +1688,7 @@
               "text": "export interface ControlledSortModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/sorting/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/sorting/types.d.ts",
           "releaseTag": "Public",
           "name": "ControlledSortModel",
           "preserveMemberOrder": false,
@@ -1791,7 +1818,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "DateFilterScheme",
           "typeTokenRange": {
@@ -1813,7 +1840,7 @@
               "text": "readonly [\"startFrom\", \"endAt\", \"between\"]"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "isReadonly": true,
           "releaseTag": "Public",
           "name": "dateFilterSchemes",
@@ -1859,7 +1886,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "DateFilterState",
           "typeTokenRange": {
@@ -1890,7 +1917,7 @@
               "text": "string"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/util/datetime.d.ts",
+          "fileUrlPath": "generated/community/package/common/util/datetime.d.ts",
           "returnTypeTokenRange": {
             "startIndex": 3,
             "endIndex": 4
@@ -1932,7 +1959,7 @@
               "text": "string"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/util/datetime.d.ts",
+          "fileUrlPath": "generated/community/package/common/util/datetime.d.ts",
           "returnTypeTokenRange": {
             "startIndex": 3,
             "endIndex": 4
@@ -1969,7 +1996,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/types.d.ts",
           "releaseTag": "Public",
           "name": "DisplayMode",
           "typeTokenRange": {
@@ -2014,7 +2041,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "EditableColFilterState",
           "typeTokenRange": {
@@ -2054,7 +2081,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "EditableFilterState",
           "typeTokenRange": {
@@ -2072,7 +2099,7 @@
               "text": "export interface EditModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/editing/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/editing/types.d.ts",
           "releaseTag": "Public",
           "name": "EditModel",
           "preserveMemberOrder": false,
@@ -2190,7 +2217,7 @@
               "text": " "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "EndDateFilterState",
           "preserveMemberOrder": false,
@@ -2272,7 +2299,7 @@
               "text": "export interface ExportFormStyleModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "ExportFormStyleModel",
           "preserveMemberOrder": false,
@@ -2443,7 +2470,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "FilterInputTableStyleModel",
           "typeTokenRange": {
@@ -2479,7 +2506,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "FilterModel",
           "typeTokenRange": {
@@ -2497,7 +2524,7 @@
               "text": "export interface FilterTableSpecificStyleModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "FilterTableSpecificStyleModel",
           "preserveMemberOrder": false,
@@ -2829,7 +2856,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "FormattedRow",
           "typeTokenRange": {
@@ -2865,7 +2892,7 @@
               "text": ">"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/Grid.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/Grid.d.ts",
           "isReadonly": true,
           "releaseTag": "Public",
           "name": "Grid",
@@ -2892,7 +2919,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "GridBorderSetting",
           "typeTokenRange": {
@@ -2932,7 +2959,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "GridEditModel",
           "typeTokenRange": {
@@ -2958,7 +2985,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "GridHeightSetting",
           "typeTokenRange": {
@@ -2994,7 +3021,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "GridPaginationModel",
           "typeTokenRange": {
@@ -3030,7 +3057,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "GridProps",
           "typeTokenRange": {
@@ -3048,7 +3075,7 @@
               "text": "export interface GridSpecificPaginationProperties "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "GridSpecificPaginationProperties",
           "preserveMemberOrder": false,
@@ -3094,7 +3121,7 @@
               "text": "export interface GridSpecificProps "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "GridSpecificProps",
           "preserveMemberOrder": false,
@@ -3728,7 +3755,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "GridStripeSetting",
           "typeTokenRange": {
@@ -3754,7 +3781,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "GridWidthSetting",
           "typeTokenRange": {
@@ -3789,7 +3816,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "HeaderCellVariantFn",
           "typeTokenRange": {
@@ -3815,7 +3842,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "JustifyContentSetting",
           "typeTokenRange": {
@@ -3833,7 +3860,7 @@
               "text": "export interface MainComponentSharedProps "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "MainComponentSharedProps",
           "preserveMemberOrder": false,
@@ -4026,7 +4053,7 @@
               "text": "export interface MainTableSpecificStyleModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "MainTableSpecificStyleModel",
           "preserveMemberOrder": false,
@@ -4476,7 +4503,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/selection/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/selection/types.d.ts",
           "releaseTag": "Public",
           "name": "MultiSelectModel",
           "typeTokenRange": {
@@ -4494,7 +4521,7 @@
               "text": "export interface MultiSelectState "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/selection/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/selection/types.d.ts",
           "releaseTag": "Public",
           "name": "MultiSelectState",
           "preserveMemberOrder": false,
@@ -4624,7 +4651,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "NumberFilterScheme",
           "typeTokenRange": {
@@ -4646,7 +4673,7 @@
               "text": "readonly [\"equals\", \"greaterThan\", \"lessThan\", \"greaterOrEqual\", \"lessOrEqual\"]"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "isReadonly": true,
           "releaseTag": "Public",
           "name": "numberFilterSchemes",
@@ -4674,7 +4701,7 @@
               "text": " "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "NumberFilterState",
           "preserveMemberOrder": false,
@@ -4797,7 +4824,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "PaginationModel",
           "typeTokenRange": {
@@ -4815,7 +4842,7 @@
               "text": "export interface PaginationOptions "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "PaginationOptions",
           "preserveMemberOrder": false,
@@ -4997,7 +5024,7 @@
               "text": "export interface PaginationStyleOptions "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "PaginationStyleOptions",
           "preserveMemberOrder": false,
@@ -5086,7 +5113,7 @@
             {
               "kind": "PropertySignature",
               "canonicalReference": "react-bootstrap-data-grid-docs!PaginationStyleOptions#paginationComponentSpacing:member",
-              "docComment": "/**\n * Sets the amount of horizontal spacing between page size selector and page\n * number selector. The number supplied to this\n * property will be used for the\n * {@link https://getbootstrap.com/docs/5.3/utilities/spacing/#gap | Bootstrap gap utility}.\n * Valid values depend on Bootstrap `$spacers` Sass map. Be default, the valid\n * values range from 0 to 5.\n *\n * @defaultValue `2`- the gap-2 Bootstrap utility class will be applied.\n */\n",
+              "docComment": "/**\n * Sets the amount of spacing between the pagination UI components, both\n * horizontally and, if they wrap, vertically. The number supplied to this\n * property will be used for the\n * {@link https://getbootstrap.com/docs/5.3/utilities/spacing/#gap | Bootstrap gap utility}.\n * Valid values depend on Bootstrap `$spacers` Sass map. Be default, the valid\n * values range from 0 to 5.\n *\n * @defaultValue `2`- the gap-2 Bootstrap utility class will be applied.\n */\n",
               "excerptTokens": [
                 {
                   "kind": "Content",
@@ -5181,7 +5208,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "PostPaginationRowDef",
           "typeParameters": [
@@ -5238,7 +5265,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "RowData",
           "typeParameters": [
@@ -5287,7 +5314,7 @@
               "text": "> "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "typeParameters": [
             {
@@ -5386,7 +5413,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "RowId",
           "typeTokenRange": {
@@ -5412,7 +5439,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/selection/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/selection/types.d.ts",
           "releaseTag": "Public",
           "name": "SelectMode",
           "typeTokenRange": {
@@ -5448,7 +5475,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/selection/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/selection/types.d.ts",
           "releaseTag": "Public",
           "name": "SelectModel",
           "typeTokenRange": {
@@ -5466,7 +5493,7 @@
               "text": "export interface SharedTableStyleModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "SharedTableStyleModel",
           "preserveMemberOrder": false,
@@ -5664,7 +5691,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/selection/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/selection/types.d.ts",
           "releaseTag": "Public",
           "name": "SingleSelectModel",
           "typeTokenRange": {
@@ -5682,7 +5709,7 @@
               "text": "export interface SingleSelectState "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/selection/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/selection/types.d.ts",
           "releaseTag": "Public",
           "name": "SingleSelectState",
           "preserveMemberOrder": false,
@@ -5830,7 +5857,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "Size",
           "typeTokenRange": {
@@ -5848,7 +5875,7 @@
               "text": "export interface SortColDef "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/sorting/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/sorting/types.d.ts",
           "releaseTag": "Public",
           "name": "SortColDef",
           "preserveMemberOrder": false,
@@ -5939,7 +5966,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/sorting/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/sorting/types.d.ts",
           "releaseTag": "Public",
           "name": "SortModel",
           "typeTokenRange": {
@@ -5965,7 +5992,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/sorting/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/sorting/types.d.ts",
           "releaseTag": "Public",
           "name": "SortOrder",
           "typeTokenRange": {
@@ -5992,7 +6019,7 @@
               "text": " "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "StartDateFilterState",
           "preserveMemberOrder": false,
@@ -6091,7 +6118,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "StringFilterScheme",
           "typeTokenRange": {
@@ -6113,7 +6140,7 @@
               "text": "readonly [\"contains\", \"startsWith\", \"endsWith\"]"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "isReadonly": true,
           "releaseTag": "Public",
           "name": "stringFilterSchemes",
@@ -6141,7 +6168,7 @@
               "text": " "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "StringFilterState",
           "preserveMemberOrder": false,
@@ -6246,7 +6273,7 @@
               "text": "export interface StyleModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "StyleModel",
           "preserveMemberOrder": false,
@@ -6404,7 +6431,7 @@
               "text": "export interface StyleOptions "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/grid/main/types.d.ts",
+          "fileUrlPath": "generated/community/package/grid/main/types.d.ts",
           "releaseTag": "Public",
           "name": "StyleOptions",
           "preserveMemberOrder": false,
@@ -6467,7 +6494,7 @@
               "text": ">"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/Table.d.ts",
+          "fileUrlPath": "generated/community/package/table/Table.d.ts",
           "isReadonly": true,
           "releaseTag": "Public",
           "name": "Table",
@@ -6504,7 +6531,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/types.d.ts",
           "releaseTag": "Public",
           "name": "TableProps",
           "typeTokenRange": {
@@ -6522,7 +6549,7 @@
               "text": "export interface TableSpecificProps "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/types.d.ts",
           "releaseTag": "Public",
           "name": "TableSpecificProps",
           "preserveMemberOrder": false,
@@ -6697,7 +6724,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/table/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/table/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "TableStyleModel",
           "typeTokenRange": {
@@ -6715,7 +6742,7 @@
               "text": "export interface ToolbarStyleModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/styling/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/styling/types.d.ts",
           "releaseTag": "Public",
           "name": "ToolbarStyleModel",
           "preserveMemberOrder": false,
@@ -6872,7 +6899,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/filtering/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/filtering/types.d.ts",
           "releaseTag": "Public",
           "name": "UncontrolledFilterModel",
           "typeTokenRange": {
@@ -6890,7 +6917,7 @@
               "text": "export interface UncontrolledPaginationInitState "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "UncontrolledPaginationInitState",
           "preserveMemberOrder": false,
@@ -7007,7 +7034,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/pagination/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/pagination/types.d.ts",
           "releaseTag": "Public",
           "name": "UncontrolledPaginationModel",
           "typeTokenRange": {
@@ -7025,7 +7052,7 @@
               "text": "export interface UncontrolledSortModel "
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/sorting/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/sorting/types.d.ts",
           "releaseTag": "Public",
           "name": "UncontrolledSortModel",
           "preserveMemberOrder": false,
@@ -7128,7 +7155,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/editing/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/editing/types.d.ts",
           "releaseTag": "Public",
           "name": "UpdateCallbackGenerator",
           "typeTokenRange": {
@@ -7159,7 +7186,7 @@
               "text": ";"
             }
           ],
-          "fileUrlPath": "api-extractor/community/package/common/types.d.ts",
+          "fileUrlPath": "generated/community/package/common/types.d.ts",
           "releaseTag": "Public",
           "name": "ValidRowData",
           "typeTokenRange": {

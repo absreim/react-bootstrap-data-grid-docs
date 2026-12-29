@@ -11,13 +11,29 @@ the minor version number, and backwards-compatible bug fixes should increment th
 
 ## Change Log
 
+### Version 4.9.0
+
+December 29, 2026
+
+- Added a [selection counter](/docs/features/selection#selection-counter) to the pagination UI of both the table and the
+  grid. It shows the number of selected rows and, if any of them are hidden by filters, how many are filtered out. The
+  counter is displayed by default if both selection and pagination are enabled.
+- Added the `hideSelectionCounter` property to [BaseSelectModel](/docs/ref/base-select-model), which hides the selection
+  counter.
+- The pagination controls now wrap onto multiple lines if there is not enough horizontal space. For the grid, this only
+  has an effect if the `width` prop is set to `"parent"` or a number. For tables that use custom `paginationUiDiv`
+  classes, add the `flex-wrap` class to get the same behavior.
+- Fixed a bug where the Select All control selected the wrong rows, or none at all, if the row ids did not match the
+  positions of the rows.
+- Fixed a bug where the number of pages in a grid did not take filtering into account, which could result in empty pages.
+
 ### Version 4.8.1
 
 December 23, 2026
 
 Minor change to formatting of some TSDoc comments
 
-### Versrion 4.8.0
+### Version 4.8.0
 
 December 18, 2026
 

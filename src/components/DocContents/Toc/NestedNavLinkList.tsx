@@ -1,4 +1,5 @@
 import { FC } from "react";
+import Link from "next/link";
 import { NestedNavLinkNode } from "@/components/types";
 import classNames from "classnames";
 
@@ -20,7 +21,11 @@ const NestedNavLinkList: FC<NestedNavLinkListProps> = ({ nodes, visible }) => {
               "rbdg-docs-toc-li-active": curNodeVisible,
             })}
           >
-            <a href={node.href}>{node.value}</a>
+            {node.href ? (
+              <Link href={node.href}>{node.value}</Link>
+            ) : (
+              node.value
+            )}
             {node.children.length > 0 && (
               <NestedNavLinkList nodes={node.children} visible={visible} />
             )}

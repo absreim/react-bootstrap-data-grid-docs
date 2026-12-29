@@ -48,6 +48,7 @@ const generatedPathSegments = ["..", "generated"];
 const inputFilePath = path.join(
   import.meta.dirname,
   ...generatedPathSegments,
+  "api-extractor-model",
   "community",
   "doc-model.api.json",
 );
@@ -55,6 +56,7 @@ const inputFilePath = path.join(
 const proInputFilePath = path.join(
   import.meta.dirname,
   ...generatedPathSegments,
+  "api-extractor-model",
   "pro",
   "doc-model.api.json",
 );

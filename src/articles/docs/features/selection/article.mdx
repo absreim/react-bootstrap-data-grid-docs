@@ -10,6 +10,8 @@ import SampleMultiSelectTableContainer from "./SelectModeTables/SampleMultiSelec
 import SampleSingleSelectTableContainer from "./SelectModeTables/SampleSingleSelectTableContainer";
 import SelectModeTablesCode from "./SelectModeTablesCode";
 import ExternalInteractionButton from "./ExternalInteractionButton";
+import SelectionCounterExample from "./SelectionCounterExample";
+import SelectionCounterExampleCode from "./SelectionCounterExampleCode";
 
 # Selection
 
@@ -27,9 +29,8 @@ In the future, row selection may interact with features of react-bootstrap-data-
     Rows may be selected even if they are not visible due to <Link href="/docs/features/filtering">filtering</Link> or
     <Link href="/docs/grid/pagination">pagination</Link>.
 
-    Consider implementing a visual indicator on your web application that indicates whether rows are selected and/or
-    the number that are selected. Such a visual indicator may be built into react-bootstrap-data-grid in a future
-    release.
+    If pagination is enabled, a [selection counter](#selection-counter) shows how many rows are selected. If you are not
+    using pagination, consider implementing a similar visual indicator in your web application.
 
 </div>
 
@@ -90,7 +91,50 @@ and pressing <kbd>Space</kbd>. This includes the cell that contains the checkbox
 
 </div>
 
+### Selection Counter
+
+When both selection and [pagination](/docs/features/pagination) are enabled, a counter next to the pagination controls
+shows how many rows are selected. It is available for both the [Table](/docs/ref/table) and [Grid](/docs/ref/grid)
+components.
+
+- The counter includes selected rows on all pages, not just the current one. For example, _3 rows selected_.
+- If [filtering](/docs/features/filtering) hides any of the selected rows, the counter also shows how many. For example,
+  _3 rows selected (2 filtered out)_.
+
+The counter is displayed by default. To hide it, set the `hideSelectionCounter` property of the
+[BaseSelectModel](/docs/ref/base-select-model) to `true`:
+
+```tsx
+<Grid
+  rows={rows}
+  cols={cols}
+  selectModel={{
+    type: "multi",
+    mode: "both",
+    selected,
+    setSelected,
+    hideSelectionCounter: true,
+  }}
+  pagination={{ type: "uncontrolled" }}
+/>
+```
+
+See the [selection counter example](#selection-counter-example) for a live demo.
+
 ## Examples
+
+### Selection Counter Example
+
+In the following example, three rows are initially selected, but a filter on the _Category_ column hides two of them.
+Change the filter or the selected rows to see the counter update.
+
+#### Live Demo
+
+<SelectionCounterExample />
+
+#### Code
+
+<SelectionCounterExampleCode />
 
 ### External Interaction
 

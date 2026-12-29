@@ -250,6 +250,38 @@
     "typeParams": [],
     "members": [
       {
+        "name": "hideSelectionCounter",
+        "isOptional": true,
+        "definition": ["boolean", ";"],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "Configures whether to hide the counter that shows the number of selected",
+                "rows and how many of them are filtered out. The counter is displayed next",
+                "to the pagination UI, so it is only applicable if the pagination feature is",
+                "enabled."
+              ]
+            ]
+          },
+          {
+            "title": "@defaultValue",
+            "content": [
+              [
+                " ",
+                {
+                  "type": "codeSpan",
+                  "text": "undefined"
+                },
+                " - the counter is displayed if pagination is",
+                "enabled."
+              ]
+            ]
+          }
+        ]
+      },
+      {
         "name": "mode",
         "isOptional": false,
         "definition": [
@@ -3924,8 +3956,8 @@
             "title": "Summary",
             "content": [
               [
-                "Sets the amount of horizontal spacing between page size selector and page",
-                "number selector. The number supplied to this",
+                "Sets the amount of spacing between the pagination UI components, both",
+                "horizontally and, if they wrap, vertically. The number supplied to this",
                 "property will be used for the",
                 {
                   "type": "reference",
