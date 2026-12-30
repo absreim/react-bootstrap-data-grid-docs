@@ -33,11 +33,23 @@ const rows: RowDef[] = items.map((item) => ({ id: item.name, data: item }));
 const filterModel: FilterModel = {
   type: "uncontrolled",
   tableFilterState: {
+    name: {
+      enabled: false,
+      type: "string",
+      scheme: "contains",
+      searchString: "",
+    },
     category: {
       enabled: true,
       type: "string",
       scheme: "contains",
       searchString: "Ranged",
+    },
+    price: {
+      enabled: false,
+      type: "number",
+      scheme: "greaterOrEqual",
+      numValue: null,
     },
   },
 };

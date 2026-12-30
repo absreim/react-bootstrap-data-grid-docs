@@ -11,6 +11,16 @@ the minor version number, and backwards-compatible bug fixes should increment th
 
 ## Change Log
 
+### Version 4.9.1
+
+December 29, 2026
+
+- Fixed a bug where the table and grid could show an empty page if the current page stopped existing, such as when a
+  filter was applied or rows were removed. The last existing page is now displayed instead.
+- Fixed a bug where the next and last page buttons were not disabled if there were no rows to display.
+- Fixed a bug where changing the page size while there were no rows to display could result in an empty page once rows
+  were displayed again.
+
 ### Version 4.9.0
 
 December 29, 2026

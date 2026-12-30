@@ -1543,7 +1543,7 @@
             {
               "kind": "PropertySignature",
               "canonicalReference": "react-bootstrap-data-grid-docs!ControlledPaginationState#currentPage:member",
-              "docComment": "/**\n * The 1-based index of the currently displayed page.\n */\n",
+              "docComment": "/**\n * The 1-based index of the currently displayed page. If the page does not\n * exist, such as when filtering reduces the number of pages, the last existing\n * page is displayed instead.\n */\n",
               "excerptTokens": [
                 {
                   "kind": "Content",

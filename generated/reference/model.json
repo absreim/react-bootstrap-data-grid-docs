@@ -1049,7 +1049,13 @@
         "comment": [
           {
             "title": "Summary",
-            "content": [["The 1-based index of the currently displayed page."]]
+            "content": [
+              [
+                "The 1-based index of the currently displayed page. If the page does not",
+                "exist, such as when filtering reduces the number of pages, the last existing",
+                "page is displayed instead."
+              ]
+            ]
           }
         ]
       },
