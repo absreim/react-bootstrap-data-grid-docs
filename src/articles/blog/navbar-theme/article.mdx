@@ -4,14 +4,18 @@ order: 1
 indexTitle: Fixed-theme Bootstrap Navbars
 ---
 
+import Alert from "@/components/Alert";
+
 # Fixed-theme Bootstrap Navbars
 
 Last update: April 1, 2026
 
-<div className="alert alert-info" role="alert">
-  When this article was written, the version __5.3__ of Bootstrap was used. Some
-  or all of the information in this article may not apply to other versions.
-</div>
+<Alert type="info">
+
+When this article was written, the version **5.3** of Bootstrap was used. Some or all of the information in this
+article may not apply to other versions.
+
+</Alert>
 
 ## Introduction
 
@@ -26,12 +30,12 @@ Both the [Bootstrap](https://getbootstrap.com/) and [React Bootstrap](https://re
 Navbars with a fixed color theme. That is, colors used by the Navbar stay the same regardless of whether color theme of
 the overall site is set to `light` or `dark` mode.
 
-<div className="alert alert-info" role="alert">
-  In case you are unfamiliar with the dark mode support provided by Bootstrap,
-  see the [Color
-  modes](https://getbootstrap.com/docs/5.3/customize/color-modes/) section of
-  the official Bootstrap documentation.
-</div>
+<Alert type="info">
+
+In case you are unfamiliar with the dark mode support provided by Bootstrap, see the [Color
+modes](https://getbootstrap.com/docs/5.3/customize/color-modes/) section of the official Bootstrap documentation.
+
+</Alert>
 
 For me, it was far from obvious how one would reproduce this kind of behavior for one's own website when using
 Bootstrap. In this article, I'll detail what worked for me and any insights that I thought were particularly

@@ -3,7 +3,7 @@ navLabel: Pagination
 order: 4
 ---
 
-import Link from "next/link";
+import Alert from "@/components/Alert";
 import ControlledPaginatedTable from "./PaginatedTables/ControlledPaginatedTable";
 import UncontrolledPaginatedTable from "./PaginatedTables/UncontrolledPaginatedTable";
 import PaginatedTablesCode from "./PaginatedTablesCode";
@@ -117,11 +117,12 @@ const PaginationDemoGrid: FC = () => {
 };
 ```
 
-<div className="alert alert-info" role="alert">
-  If <Link href="/docs/features/selection">selection</Link> is also enabled, a{" "}
-  <Link href="/docs/features/selection#selection-counter">counter</Link> of the
-  selected rows is displayed next to the pagination controls.
-</div>
+<Alert type="info">
+
+If [selection](/docs/features/selection) is also enabled, a [counter](/docs/features/selection#selection-counter) of
+the selected rows is displayed next to the pagination controls.
+
+</Alert>
 
 For more details, refer to the documentation for the [PaginationOptions](/docs/ref/pagination-options) interface.
 
@@ -164,12 +165,12 @@ Both the controlled and uncontrolled samples use the sample data from `tableData
 The following code sample demonstrates enabling pagination with the [Grid](/docs/ref/grid) component. It includes a demo
 of layout options that only work with the grid and not the table.
 
-<div className="alert alert-warning mt-2" role="alert">
-  The <code>mainComponentSpacing</code> setting in the below example is
-  deprecated and may be removed in the next major release. Instead, use the
-  setting of the same name in the{" "}
-  <a href="/docs/ref/grid-specific-props">styleOptions prop</a>.
-</div>
+<Alert type="warning" className="mt-2">
+
+The `mainComponentSpacing` setting in the below example is deprecated and may be removed in the next major release.
+Instead, use the setting of the same name in the [styleOptions prop](/docs/ref/grid-specific-props).
+
+</Alert>
 
 <PaginationDemoGridButton />
 <br />

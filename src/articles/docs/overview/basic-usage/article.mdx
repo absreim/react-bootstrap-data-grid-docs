@@ -3,14 +3,14 @@ navLabel: Basic Usage
 order: 2
 ---
 
+import Alert from "@/components/Alert";
 import SampleBasicTable from "./BasicTables/SampleBasicTable";
 import SampleBasicGrid from "./BasicTables/SampleBasicGrid";
 import BasicTablesCode from "./BasicTablesCode";
-import Link from "next/link";
 
 # Basic Usage
 
-A characteristic common to both [Table](/docs/table/introduction) and [Grid](/docs/grid/introduction) components is that
+A characteristic common to both [Table](/docs/ref/table) and [Grid](/docs/ref/grid) components is that
 the data to display is required to use the component at all.
 
 This data is passed to each component in the form of row and column definitions as props named
@@ -54,41 +54,31 @@ When not specified, the default displayed string for each column is as follows:
   <dd>The string will be displayed as it is with no changes.</dd>
   <dt>number</dt>
   <dd>
-    The number will be converted to a string via the{" "}
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toString">
-      Number.prototype.toString
-    </a>{" "}
-    function.
+
+    The number will be converted to a string via the [Number.prototype.toString](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toString) function.
+
   </dd>
   <dt>date</dt>
   <dd>
-    The date will be displayed in the format <code>yyyy-mm-dd</code>, which is
-    the format used for{" "}
-    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date">
-      date inputs
-    </a>
-    .
+
+    The date will be displayed in the format `yyyy-mm-dd`, which is the format used for [date inputs](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date).
+
   </dd>
   <dt>datetime</dt>
   <dd>
-    The datetime will be displayed in the format <code>YYYY-MM-DDTHH:mm</code>,
-    which is the format used for{" "}
-    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/datetime-local">
-      datetime-local inputs
-    </a>
-    .
+
+    The datetime will be displayed in the format `YYYY-MM-DDTHH:mm`, which is the format used for [datetime-local inputs](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/datetime-local).
+
   </dd>
 </dl>
 
-<div className="alert alert-info" role="alert">
-  The default formatters for `date` and `datetime` types are exposed in the
-  react-bootstrap-data-grid NPM package as{" "}
-  <Link href="/docs/ref/date-to-input-str">dateToInputStr</Link> and
-  <Link href="/docs/ref/date-to-datetime-input-str">
-    dateToDatetimeInputStr
-  </Link>{" "}
-  and may be imported for use in your project.
-</div>
+<Alert type="info">
+
+The default formatters for `date` and `datetime` types are exposed in the react-bootstrap-data-grid NPM package as
+[dateToInputStr](/docs/ref/date-to-input-str) and [dateToDatetimeInputStr](/docs/ref/date-to-datetime-input-str) and
+may be imported for use in your project.
+
+</Alert>
 
 ### Example
 
@@ -120,15 +110,15 @@ export const cols: ColDef[] = [
 ## Row Definition
 
 Rows are defined using the [RowDef](/docs/ref/row-def) interface. Row data is passed to a
-[Table](/docs/table/introduction) or [Grid](/docs/grid/introduction) component via the
+[Table](/docs/ref/table) or [Grid](/docs/ref/grid) component via the
 [rows](/docs/ref/main-component-shared-props) prop, which is an array of [RowDef](/docs/ref/row-def) objects.
 
 ### ID Field
 
 Each [RowDef](/docs/ref/row-def) object has a mandatory `id` field to uniquely identify rows between renders. This field
 can be a `string`
-or `number` and must be unique among all rows in any given [Grid](/docs/grid/introduction) or
-[Table](/docs/table/introduction) component.
+or `number` and must be unique among all rows in any given [Grid](/docs/ref/grid) or
+[Table](/docs/ref/table) component.
 
 This field is used as a `key` prop within the grid to improve performance by reducing unnecessary unmounting and
 remounting of components that represent rows.
@@ -154,15 +144,16 @@ An `id` field for each row is chosen that uniquely identifies the entity in ques
 Compared to a number that simply represents the index of the array, it is relatively easy to identify the meaning of
 each `id` even if the order of the rows were to be changed.
 
-<div className="alert alert-info" role="alert">
-    For the sake of convenience of having an IDE provide assistance with TypeScript types, the <code>RowDef</code>
-    interface accepts an <i>optional</i> generic parameter. It is <i>up to the developer</i> to ensure that the type
-    passed as this parameter lines up with the related <code>ColDef</code>s.
+<Alert type="info">
 
-    In this example, the <code>CpuInfo</code> interface is derived from the <code>ColDef</code>s in the previous code
-    sample to allow the IDE to provide type checking assistance.
+For the sake of convenience of having an IDE provide assistance with TypeScript types, the `RowDef` interface accepts
+an _optional_ generic parameter. It is _up to the developer_ to ensure that the type passed as this parameter lines up
+with the related `ColDef`s.
 
-</div>
+In this example, the `CpuInfo` interface is derived from the `ColDef`s in the previous code sample to allow the IDE to
+provide type checking assistance.
+
+</Alert>
 
 ```tsx
 interface CpuInfo {

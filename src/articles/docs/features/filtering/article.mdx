@@ -3,6 +3,7 @@ navLabel: Filtering
 order: 3
 ---
 
+import Alert from "@/components/Alert";
 import ControlledFilteredTable from "./FilteredTables/ControlledFilteredTable";
 import UncontrolledFilteredTable from "./FilteredTables/UncontrolledFilteredTable";
 import FilteredTablesCode from "./FilteredTablesCode";
@@ -15,12 +16,13 @@ columns. This feature is available on both the [Grid](/docs/ref/grid) and [Table
 Supplying the [filterModel](/docs/ref/main-component-shared-props) prop will enable filtering while omitting it
 will disable filtering.
 
-<div className="alert alert-info" role="alert">
-  Currently, it is not possible to configure the feature to allow the user to
-  only filter on specific columns. You can set the initial state of the filter
-  to disable filtering on some or all columns, but the user can re-enable them
-  via the UI.
-</div>
+<Alert type="info">
+
+Currently, it is not possible to configure the feature to allow the user to only filter on specific columns. You can
+set the initial state of the filter to disable filtering on some or all columns, but the user can re-enable them via
+the UI.
+
+</Alert>
 
 ## Accessing the Interface
 

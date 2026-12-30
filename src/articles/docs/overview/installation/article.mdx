@@ -3,6 +3,7 @@ navLabel: Installation
 order: 1
 ---
 
+import Alert from "@/components/Alert";
 import CommonStyleSheetTable from "./CommonStyleSheetTable";
 import PrereleaseNotice from "@/assets/alerts/PrereleaseNotice";
 import GridStyleSheetTable from "./GridStyleSheetTable";
@@ -32,11 +33,12 @@ There are several major aspects to consider when installing react-bootstrap-data
 This project has been tested with [Vite](https://vite.dev/) and [Next.js](https://nextjs.org/) and those frameworks are
 officially supported by this project.
 
-<div className="alert alert-warning" role="alert">
-  Unfortunately, previous attempts to use react-bootstrap-data-grid with
-  <a href="https://astro.build/">Astro</a> ran into showstopping issues that do
-  not seem particularly easy to solve. Thus, Astro is not currently supported.
-</div>
+<Alert type="warning">
+
+Unfortunately, previous attempts to use react-bootstrap-data-grid with [Astro](https://astro.build/) ran into
+showstopping issues that do not seem particularly easy to solve. Thus, Astro is not currently supported.
+
+</Alert>
 
 ### Vite Project Init
 
@@ -91,9 +93,9 @@ edition.
 package for the Community edition and
 [@absreim/react-bootstrap-data-grid-pro](https://www.npmjs.com/package/@absreim/react-bootstrap-data-grid-pro) is the
 package for the Pro edition. These packages contain the Community and Pro editions of the
-[table](/docs/table/introduction) component, respectively.
+[table](/docs/ref/table) component, respectively.
 
-Currently, there is only one edition of the [grid](/docs/grid/introduction) component. The grid component is included
+Currently, there is only one edition of the [grid](/docs/ref/grid) component. The grid component is included
 in both the Community edition and Pro edition NPM package.
 
 <PrereleaseNotice />
@@ -236,7 +238,7 @@ Common style sheets are the same across Community and Pro editions.
 
 ### Grid Specific Style Sheets
 
-Style sheets for the [grid component](/docs/grid/introduction) are the same across Community and Pro editions.
+Style sheets for the [grid component](/docs/ref/grid) are the same across Community and Pro editions.
 
 <GridStyleSheetTable />
 
@@ -246,7 +248,7 @@ and want react-bootstrap-data-grid to adhere to the overrides.
 
 ### Table Specific Style Sheets
 
-Style sheets for the [table component](/docs/table/introduction) differ in file names between the Community and Pro
+Style sheets for the [table component](/docs/ref/table) differ in file names between the Community and Pro
 editions.
 
 <TableStyleSheetTable />

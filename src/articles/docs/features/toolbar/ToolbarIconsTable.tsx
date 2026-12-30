@@ -41,7 +41,7 @@ const ToolbarIconsTable: FC = () => (
         <td>{filteringIcon}</td>
         <td>
           <p>
-            Opens the <Link href="/docs/overview/filtering">row filtering</Link>{" "}
+            Opens the <Link href="/docs/features/filtering">row filtering</Link>{" "}
             interface.
           </p>
         </td>
@@ -51,7 +51,8 @@ const ToolbarIconsTable: FC = () => (
         <td>{exportIcon}</td>
         <td>
           <p>
-            Opens the <Link href="/docs/export">export</Link> interface.
+            Opens the <Link href="/docs/features/export">export</Link>{" "}
+            interface.
           </p>
         </td>
       </tr>

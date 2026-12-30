@@ -3,7 +3,7 @@ navLabel: Selection
 order: 5
 ---
 
-import Link from "next/link";
+import Alert from "@/components/Alert";
 import ExternalInteractionExample from "./ExternalInteractionExample";
 import ExternalInteractionExampleCode from "./ExternalInteractionExampleCode";
 import SampleMultiSelectTableContainer from "./SelectModeTables/SampleMultiSelectTableContainer";
@@ -25,14 +25,15 @@ user to delete the selected rows or include data in the selected rows when submi
 In the future, row selection may interact with features of react-bootstrap-data-grid itself. For example, the
 [export](/docs/features/export) feature may be reworked allow the user to export only rows that are selected.
 
-<div className="alert alert-info">
-    Rows may be selected even if they are not visible due to <Link href="/docs/features/filtering">filtering</Link> or
-    <Link href="/docs/grid/pagination">pagination</Link>.
+<Alert type="info">
 
-    If pagination is enabled, a [selection counter](#selection-counter) shows how many rows are selected. If you are not
-    using pagination, consider implementing a similar visual indicator in your web application.
+Rows may be selected even if they are not visible due to [filtering](/docs/features/filtering) or
+[pagination](/docs/features/pagination).
 
-</div>
+If pagination is enabled, a [selection counter](#selection-counter) shows how many rows are selected. If you are not
+using pagination, consider implementing a similar visual indicator in your web application.
+
+</Alert>
 
 ## Configuration
 
@@ -81,15 +82,15 @@ or grid is in _column_ or _both_ mode. This is the only way to interact with the
 For the grid, one can additionally interact with the control by [focusing](/docs/grid/focus) any cell in the header row
 and pressing <kbd>Space</kbd>. This includes the cell that contains the checkbox.
 
-<div className="alert alert-info">
-    When using <Link href="/docs/grid/sorting">sorting</Link> and selection for the same grid component, pressing
-    <kbd>Space</kbd> with a sortable header cell focused will not only toggle sorting on the column but also activate
-    the Select All control.
+<Alert type="info">
 
-    If this behavior is not desirable, set the selection mode to <i>column</i> or instruct the user to use the
-    <kbd>Enter</kbd> key instead to interact with the header cells of sortable rows.
+When using [sorting](/docs/features/sorting) and selection for the same grid component, pressing <kbd>Space</kbd> with a
+sortable header cell focused will not only toggle sorting on the column but also activate the Select All control.
 
-</div>
+If this behavior is not desirable, set the selection mode to _column_ or instruct the user to use the <kbd>Enter</kbd>
+key instead to interact with the header cells of sortable rows.
+
+</Alert>
 
 ### Selection Counter
 

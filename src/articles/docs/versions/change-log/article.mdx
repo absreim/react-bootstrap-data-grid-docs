@@ -64,7 +64,7 @@ Implemented [row selection](/docs/features/selection) for the [grid component](/
 
 November 21, 2026
 
-Fixed a bug where clicking a cell in a [paginated grid](/docs/grid/pagination) causes a runtime error. Specifically,
+Fixed a bug where clicking a cell in a [paginated grid](/docs/features/pagination) causes a runtime error. Specifically,
 pages other than the first page were affected.
 
 ### Version 4.6.0
@@ -84,7 +84,7 @@ This release contains minor enhancements for the pagination feature for both the
   existing code. It will be removed in the next major release.
 - A new property, `showTextLabel`, was added to [PaginationOptions](/docs/ref/pagination-options). It enables a text
   label for the page size selector dropdown menu for the pagination component. To see this feature in action, refer to
-  the [grid pagination code sample](/docs/grid/pagination#example).
+  the [grid pagination code sample](/docs/features/pagination#grid-code-sample).
 - To support the text label feature mentioned in the previous point, this version introduces a CSS and SCSS stylesheet
   that contains styles that are common to both the grid and table component. See the
   [relevant section of the installation documentation](/docs/overview/installation#react-bootstrap-data-grid-style-sheet-imports)
@@ -94,13 +94,13 @@ This release contains minor enhancements for the pagination feature for both the
 
 November 6, 2026
 
-Added [grid pagination](/docs/grid/pagination) feature.
+Added [grid pagination](/docs/features/pagination) feature.
 
 ### Version 4.3.0
 
 October 10, 2026
 
-Added [grid sorting](/docs/grid/sorting) feature.
+Added [grid sorting](/docs/features/sorting) feature.
 
 ### Version 4.2.0
 
@@ -157,7 +157,7 @@ This major release introduces a number of breaking changes but adds no new featu
   used to disable the responsive behavior.
 
 For more details on these changes and how to migrate from version 2.x, see the
-[migration guide for version 3](/docs/migrate-v3).
+[migration guide for version 3](/docs/versions/migrate-v3).
 
 ### Version 2.7.0
 
@@ -171,7 +171,7 @@ May 30, 2026
 
 May 23, 2026
 
-Fixed a bug for the pro edition where, when [sorting](/docs/table/sorting) and [resizing](/docs/table/resize) are both
+Fixed a bug for the pro edition where, when [sorting](/docs/features/sorting) and [resizing](/docs/table/resize) are both
 disabled, an unnecessary `div` is present in table header cells. In addition, the `aria-description` was erroneously
 written as if the column were sortable.
 
@@ -180,10 +180,10 @@ written as if the column were sortable.
 May 21, 2026
 
 - Added the [row reordering feature](/docs/table/reorder) for the pro version.
-- Fixed a bug where `aria-rowindex` values did not take into account [pagination](/docs/table/pagination). According to the
+- Fixed a bug where `aria-rowindex` values did not take into account [pagination](/docs/features/pagination). According to the
   [MDN article on aria-rowindex](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-rowindex)
   `aria-rowindex` should take into account rows that exist in the table but are not currently displayed.
-- Fixed a bug where [sorting](/docs/table/sorting) did not work for the pro version when resizing is disabled.
+- Fixed a bug where [sorting](/docs/features/sorting) did not work for the pro version when resizing is disabled.
 
 ### Version 2.5.0
 
@@ -242,7 +242,7 @@ The toolbar can be enabled by passing a `true` value to the `useToolbar` prop on
 
 March 10, 2026
 
-Added _uncontrolled_ modes for [pagination](/docs/table/pagination), [sorting](/docs/table/sorting), and
+Added _uncontrolled_ modes for [pagination](/docs/features/pagination), [sorting](/docs/features/sorting), and
 [filtering](/docs/features/filtering) features. Compared to _controlled_ mode, which was
 previously the only mode available, _uncontrolled_ mode causes the `Grid` component rather than the parent component
 to keep track of states, such as page number or the column currently being sorted.

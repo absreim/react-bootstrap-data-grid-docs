@@ -5,6 +5,7 @@ pro: true
 category: Pro
 ---
 
+import Alert from "@/components/Alert";
 import PrereleaseNotice from "@/assets/alerts/PrereleaseNotice";
 import ResizeableTable from "./ResizeableTable";
 import ResizeableTableCode from "./ResizeableTableCode";
@@ -209,11 +210,12 @@ const ParentComponent = () => {
 
 ## Additional Information
 
-<div className="alert alert-info" role="alert">
-  These CSS property values mentioned in this section are not applied by default
-  by react-bootstrap-data-grid for the sake of backwards compatibility. In a
-  future major version with breaking changes, they may be applied by default.
-</div>
+<Alert type="info">
+
+These CSS property values mentioned in this section are not applied by default by react-bootstrap-data-grid for the
+sake of backwards compatibility. In a future major version with breaking changes, they may be applied by default.
+
+</Alert>
 
 ### Text Overflow Behavior
 
@@ -236,7 +238,7 @@ Both of the property settings can be applied via Bootstrap utility classes
 can create a custom CSS class.
 
 Finally, the CSS class or classes can be applied to specific sets of cells in the grid using the `styleModel` prop. See
-the [Styling](/docs/styling) documentation page for details on the `styleModel` prop and the code sample on this page
+the [Styling](/docs/table/styling) documentation page for details on the `styleModel` prop and the code sample on this page
 for an example.
 
 ### Responsive Table

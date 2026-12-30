@@ -1,5 +1,7 @@
+import Alert from "@/components/Alert";
+
 const PrereleaseNotice = () => (
-  <div className="alert alert-warning" role="alert">
+  <Alert type="warning">
     <p>
       The contents of this page concern the Pro version of
       react-bootstrap-data-grid. Using the Pro version in production requires a
@@ -11,7 +13,7 @@ const PrereleaseNotice = () => (
       feel free to use the Pro version for evaluation purposes without a
       license.
     </p>
-  </div>
+  </Alert>
 );
 
 export default PrereleaseNotice;
