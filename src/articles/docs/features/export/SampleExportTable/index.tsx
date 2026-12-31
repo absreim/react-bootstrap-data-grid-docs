@@ -5,8 +5,10 @@ import Table, {
   FilterModel,
   PaginationModel,
   RowDef,
+  SelectModel,
   UncontrolledFilterModel,
 } from "@absreim/react-bootstrap-data-grid/table";
+import Grid from "@absreim/react-bootstrap-data-grid/grid";
 import { FC, useMemo, useState } from "react";
 import Form from "react-bootstrap/Form";
 import Stack from "react-bootstrap/Stack";
@@ -28,12 +30,14 @@ const cols: ColDef[] = [
     type: "number",
     name: "version",
     label: "Version Number",
+    width: 150,
     formatter: versionFormatter,
   },
   {
     type: "date",
     name: "releaseDate",
     label: "Release Date",
+    width: 150,
     formatter: (d: Date) => d.toDateString(),
   },
 ];
@@ -133,8 +137,10 @@ const rows: RowDef<VersionInfo>[] = [
 ];
 
 const SampleExportTable: FC = () => {
+  const [useGrid, setUseGrid] = useState(false);
   const [enableFilter, setEnableFilter] = useState(true);
   const [enablePagination, setEnablePagination] = useState(true);
+  const [enableSelection, setEnableSelection] = useState(true);
   const [enableFormatters, setEnableFormatters] = useState(true);
 
   const modifiedCols: ColDef[] = useMemo(() => {
@@ -183,9 +189,28 @@ const SampleExportTable: FC = () => {
     } as UncontrolledFilterModel;
   }, [enableFilter]);
 
+  const selectModel: SelectModel | undefined = useMemo(() => {
+    if (!enableSelection) {
+      return undefined;
+    }
+
+    return {
+      type: "multi",
+      mode: "both",
+      stateType: "uncontrolled",
+    };
+  }, [enableSelection]);
+
   return (
     <Stack className="gap-2">
       <Form>
+        <Form.Check
+          type="switch"
+          id="export-use-grid"
+          label="Use Grid"
+          checked={useGrid}
+          onChange={({ target }) => setUseGrid(target.checked)}
+        />
         <Form.Check
           onChange={({ target }) => {
             setEnableFilter(target.checked);
@@ -206,6 +231,15 @@ const SampleExportTable: FC = () => {
         />
         <Form.Check
           onChange={({ target }) => {
+            setEnableSelection(target.checked);
+          }}
+          checked={enableSelection}
+          type="switch"
+          id="toggle-selection"
+          label="Enable Selection"
+        />
+        <Form.Check
+          onChange={({ target }) => {
             setEnableFormatters(target.checked);
           }}
           checked={enableFormatters}
@@ -214,13 +248,26 @@ const SampleExportTable: FC = () => {
           label="Enable Formatters"
         />
       </Form>
-      <Table
-        allowExport
-        rows={rows}
-        cols={modifiedCols}
-        pagination={paginationModel}
-        filterModel={filterModel}
-      />
+      {useGrid ? (
+        <Grid
+          allowExport
+          rows={rows}
+          cols={modifiedCols}
+          pagination={paginationModel}
+          filterModel={filterModel}
+          selectModel={selectModel}
+          width="parent"
+        />
+      ) : (
+        <Table
+          allowExport
+          rows={rows}
+          cols={modifiedCols}
+          pagination={paginationModel}
+          filterModel={filterModel}
+          selectModel={selectModel}
+        />
+      )}
     </Stack>
   );
 };

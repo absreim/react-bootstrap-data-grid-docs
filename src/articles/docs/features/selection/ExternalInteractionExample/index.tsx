@@ -7,7 +7,9 @@ import Table, {
   RowDef,
   RowId,
 } from "@absreim/react-bootstrap-data-grid/table";
+import Grid from "@absreim/react-bootstrap-data-grid/grid";
 import Button from "react-bootstrap/Button";
+import Form from "react-bootstrap/Form";
 import Stack from "react-bootstrap/Stack";
 
 const cols: ColDef[] = [
@@ -52,6 +54,7 @@ const origRows: RowDef<{ number: number }>[] = [
 ];
 
 const ExternalInteractionExample: FC = () => {
+  const [useGrid, setUseGrid] = useState(false);
   const [rows, setRows] = useState<RowDef[]>(origRows);
   const [selected, setSelected] = useState<RowId[]>([]);
   const selectModel: MultiSelectModel = useMemo(
@@ -75,7 +78,23 @@ const ExternalInteractionExample: FC = () => {
 
   return (
     <Stack gap={2}>
-      <Table rows={rows} cols={cols} selectModel={selectModel} />
+      <Form.Check
+        type="switch"
+        id="external-interaction-use-grid"
+        label="Use Grid"
+        checked={useGrid}
+        onChange={({ target }) => setUseGrid(target.checked)}
+      />
+      {useGrid ? (
+        <Grid
+          rows={rows}
+          cols={cols}
+          selectModel={selectModel}
+          width="parent"
+        />
+      ) : (
+        <Table rows={rows} cols={cols} selectModel={selectModel} />
+      )}
       <Stack direction="horizontal" gap={2} className="justify-content-end">
         <Button
           onClick={resetRows}

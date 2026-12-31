@@ -3389,7 +3389,7 @@
         "content": [
           [
             "Object to enable and configure the selection feature for a grid or table in",
-            "the multiselect mode."
+            "the multiselect mode in an externally-controllable manner."
           ]
         ]
       }
@@ -3470,6 +3470,22 @@
           {
             "title": "Summary",
             "content": [["Setter function for the selected ids."]]
+          }
+        ]
+      },
+      {
+        "name": "stateType",
+        "isOptional": true,
+        "definition": ["\"controlled\"", ";"],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "Discriminator that indicates that the selection is stored outside of the",
+                "grid or table."
+              ]
+            ]
           }
         ]
       },
@@ -4329,6 +4345,18 @@
         "text": "MultiSelectModel",
         "href": "multi-select-model"
       },
+      " | ",
+      {
+        "type": "reference",
+        "text": "UncontrolledSingleSelectModel",
+        "href": "uncontrolled-single-select-model"
+      },
+      " | ",
+      {
+        "type": "reference",
+        "text": "UncontrolledMultiSelectModel",
+        "href": "uncontrolled-multi-select-model"
+      },
       ";"
     ]
   },
@@ -4431,7 +4459,7 @@
         "content": [
           [
             "Object to enable and configure the selection feature for a grid or table in",
-            "the single select mode."
+            "the single select mode in an externally-controllable manner."
           ]
         ]
       }
@@ -4572,6 +4600,22 @@
           {
             "title": "Summary",
             "content": [["Setter function for the \"selected\" property."]]
+          }
+        ]
+      },
+      {
+        "name": "stateType",
+        "isOptional": true,
+        "definition": ["\"controlled\"", ";"],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "Discriminator that indicates that the selection is stored outside of the",
+                "grid or table."
+              ]
+            ]
           }
         ]
       },
@@ -5395,6 +5439,126 @@
   },
   {
     "type": "interface",
+    "name": "UncontrolledMultiSelectInitState",
+    "definition": ["export interface UncontrolledMultiSelectInitState "],
+    "comment": [
+      {
+        "title": "Summary",
+        "content": [
+          [
+            "Properties specific to the ",
+            {
+              "type": "reference",
+              "text": "UncontrolledMultiSelectModel",
+              "href": "uncontrolled-multi-select-model"
+            },
+            "."
+          ]
+        ]
+      }
+    ],
+    "extends": [],
+    "typeParams": [],
+    "members": [
+      {
+        "name": "initialSelected",
+        "isOptional": true,
+        "definition": [
+          {
+            "type": "reference",
+            "text": "RowId",
+            "href": "row-id"
+          },
+          "[]",
+          ";"
+        ],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "The ids of the rows that are selected initially. Changes to this value have",
+                "no effect after the grid or table is mounted."
+              ]
+            ]
+          },
+          {
+            "title": "@defaultValue",
+            "content": [
+              [
+                " ",
+                {
+                  "type": "codeSpan",
+                  "text": "undefined"
+                },
+                " - no rows are selected initially"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "stateType",
+        "isOptional": false,
+        "definition": ["\"uncontrolled\"", ";"],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "Discriminator that indicates that the selection is stored internally by the",
+                "grid or table."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "type",
+        "isOptional": false,
+        "definition": ["\"multi\"", ";"],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [["A type discriminator."]]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "typeAlias",
+    "name": "UncontrolledMultiSelectModel",
+    "comment": [
+      {
+        "title": "Summary",
+        "content": [
+          [
+            "Object to enable and configure the selection feature for a grid or table in",
+            "the multiselect mode in an uncontrolled manner."
+          ]
+        ]
+      }
+    ],
+    "typeParams": [],
+    "definition": [
+      "export type UncontrolledMultiSelectModel = ",
+      {
+        "type": "reference",
+        "text": "BaseSelectModel",
+        "href": "base-select-model"
+      },
+      " & ",
+      {
+        "type": "reference",
+        "text": "UncontrolledMultiSelectInitState",
+        "href": "uncontrolled-multi-select-init-state"
+      },
+      ";"
+    ]
+  },
+  {
+    "type": "interface",
     "name": "UncontrolledPaginationInitState",
     "definition": ["export interface UncontrolledPaginationInitState "],
     "comment": [
@@ -5469,6 +5633,126 @@
         "type": "reference",
         "text": "UncontrolledPaginationInitState",
         "href": "uncontrolled-pagination-init-state"
+      },
+      ";"
+    ]
+  },
+  {
+    "type": "interface",
+    "name": "UncontrolledSingleSelectInitState",
+    "definition": ["export interface UncontrolledSingleSelectInitState "],
+    "comment": [
+      {
+        "title": "Summary",
+        "content": [
+          [
+            "Properties specific to the ",
+            {
+              "type": "reference",
+              "text": "UncontrolledSingleSelectModel",
+              "href": "uncontrolled-single-select-model"
+            },
+            "."
+          ]
+        ]
+      }
+    ],
+    "extends": [],
+    "typeParams": [],
+    "members": [
+      {
+        "name": "initialSelected",
+        "isOptional": true,
+        "definition": [
+          {
+            "type": "reference",
+            "text": "RowId",
+            "href": "row-id"
+          },
+          " | null",
+          ";"
+        ],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "The id of the row that is selected initially, or null if none is selected.",
+                "Changes to this value have no effect after the grid or table is mounted."
+              ]
+            ]
+          },
+          {
+            "title": "@defaultValue",
+            "content": [
+              [
+                " ",
+                {
+                  "type": "codeSpan",
+                  "text": "undefined"
+                },
+                " - no row is selected initially"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "stateType",
+        "isOptional": false,
+        "definition": ["\"uncontrolled\"", ";"],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [
+              [
+                "Discriminator that indicates that the selection is stored internally by the",
+                "grid or table."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "type",
+        "isOptional": false,
+        "definition": ["\"single\"", ";"],
+        "comment": [
+          {
+            "title": "Summary",
+            "content": [["A type discriminator."]]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "typeAlias",
+    "name": "UncontrolledSingleSelectModel",
+    "comment": [
+      {
+        "title": "Summary",
+        "content": [
+          [
+            "Object to enable and configure the selection feature for a grid or table in",
+            "the single select mode in an uncontrolled manner."
+          ]
+        ]
+      }
+    ],
+    "typeParams": [],
+    "definition": [
+      "export type UncontrolledSingleSelectModel = ",
+      {
+        "type": "reference",
+        "text": "BaseSelectModel",
+        "href": "base-select-model"
+      },
+      " & ",
+      {
+        "type": "reference",
+        "text": "UncontrolledSingleSelectInitState",
+        "href": "uncontrolled-single-select-init-state"
       },
       ";"
     ]

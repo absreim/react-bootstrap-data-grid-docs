@@ -22,8 +22,8 @@ The purpose of allowing the user to select rows in a table or grid component is 
 with the web application in a way that is _external to the component_. For example, the web application may allow the
 user to delete the selected rows or include data in the selected rows when submitting a form.
 
-In the future, row selection may interact with features of react-bootstrap-data-grid itself. For example, the
-[export](/docs/features/export) feature may be reworked allow the user to export only rows that are selected.
+Selection also works with the [export](/docs/features/export#row-scope) feature, which lets the user export only the rows
+that are selected.
 
 <Alert type="info">
 
@@ -48,6 +48,78 @@ unlimited number of rows (multi).
 
 Configure a component for _single_ or _multi_ selection by passing in an object containing the properties of
 [SingleSelectModel](/docs/ref/single-select-model) or [MultiSelectModel](/docs/ref/multi-select-model), respectively.
+Both also have an [uncontrolled](#uncontrolled) counterpart.
+
+### Controlled vs Uncontrolled
+
+Like several other features of react-bootstrap-data-grid, selection can be configured in _controlled_ or _uncontrolled_
+mode. The `stateType` property of the [SelectModel](/docs/ref/select-model) determines which mode is used. (Other
+features use the `type` property for this purpose, but for selection, `type` is already used to choose between _single_
+and _multi_.)
+
+#### Controlled
+
+In **controlled** mode, the parent component stores which rows are selected and passes the state and its setter function
+to the grid or table. Use this mode if your web application needs to know which rows are selected or needs to change the
+selection.
+
+Controlled mode is the default, so setting `stateType` to `"controlled"` is optional.
+
+```tsx
+const SelectionDemoGrid: FC = () => {
+  const [selected, setSelected] = useState<RowId[]>([]);
+
+  return (
+    <Grid
+      rows={rows}
+      cols={cols}
+      selectModel={{
+        type: "multi",
+        mode: "both",
+        selected,
+        setSelected,
+      }}
+    />
+  );
+};
+```
+
+#### Uncontrolled
+
+In **uncontrolled** mode, the grid or table itself stores which rows are selected, which reduces the amount of code
+needed. To use this mode, set `stateType` to `"uncontrolled"` by passing an
+[UncontrolledSingleSelectModel](/docs/ref/uncontrolled-single-select-model) or
+[UncontrolledMultiSelectModel](/docs/ref/uncontrolled-multi-select-model).
+
+```tsx
+const SelectionDemoGrid: FC = () => {
+  return (
+    <Grid
+      rows={rows}
+      cols={cols}
+      selectModel={{
+        type: "multi",
+        mode: "both",
+        stateType: "uncontrolled",
+      }}
+      allowExport
+    />
+  );
+};
+```
+
+To have rows selected from the start, set the optional `initialSelected` property to an array of row ids for _multi_
+selection or to a single row id for _single_ selection. Changing `initialSelected` after the grid or table is mounted has
+no effect.
+
+<Alert type="info">
+
+Code outside of the grid or table cannot read the selection in uncontrolled mode. Currently, the only use for uncontrolled
+selection is [exporting](/docs/features/export#row-scope) the selected rows. For any other purpose, use controlled mode.
+
+</Alert>
+
+See the [export example](/docs/features/export#example) for a live demo of uncontrolled selection.
 
 ### Interaction Modes
 
@@ -124,6 +196,9 @@ See the [selection counter example](#selection-counter-example) for a live demo.
 
 ## Examples
 
+Each example has a _Use Grid_ switch that changes whether a [Grid](/docs/ref/grid) or a [Table](/docs/ref/table) is
+displayed.
+
 ### Selection Counter Example
 
 In the following example, three rows are initially selected, but a filter on the _Category_ column hides two of them.
@@ -139,8 +214,8 @@ Change the filter or the selected rows to see the counter update.
 
 ### External Interaction
 
-To have your app act on selected elements, simply read the row indices from the state that is passed down in your
-parent component and do something with it.
+To have your app act on selected elements, use [controlled](#controlled) mode and simply read the row indices from the
+state that is passed down in your parent component and do something with it.
 
 #### Code
 
@@ -154,8 +229,8 @@ parent component and do something with it.
 
 ### Multiple and Single Selection Modes
 
-The following examples let you choose the interaction mode of a table in multiple selection mode and a table in single
-selection mode.
+The following examples let you choose the interaction mode of a component in multiple selection mode and a component in
+single selection mode.
 
 #### Multiple Selection Live Demo
 
@@ -167,7 +242,7 @@ selection mode.
 
 #### Code
 
-Each table is in a container component that holds the state for the interaction mode. Both containers use
+Each table or grid is in a container component that holds the state for the switch and the interaction mode. Both containers use
 `SelectModeSelector.tsx` to change it.
 
 <SelectModeTablesCode />

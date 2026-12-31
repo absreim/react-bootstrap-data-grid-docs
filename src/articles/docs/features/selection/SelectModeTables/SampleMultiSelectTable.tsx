@@ -7,10 +7,12 @@ import Table, {
   RowId,
   SelectMode,
 } from "@absreim/react-bootstrap-data-grid/table";
+import Grid from "@absreim/react-bootstrap-data-grid/grid";
 import { FC, useMemo, useState } from "react";
 
 export interface SampleMultiSelectGridProps {
   mode: SelectMode;
+  useGrid: boolean;
 }
 
 const cols: ColDef[] = [
@@ -18,16 +20,19 @@ const cols: ColDef[] = [
     name: "name",
     type: "string",
     label: "Name",
+    width: 150,
   },
   {
     name: "damage",
     type: "number",
     label: "Average Damage",
+    width: 150,
   },
   {
     name: "weight",
     type: "number",
     label: "Weight (lb)",
+    width: 125,
   },
   {
     name: "price",
@@ -91,7 +96,10 @@ const rows: RowDef<Data>[] = [
   },
 ];
 
-const SampleMultiSelectTable: FC<SampleMultiSelectGridProps> = ({ mode }) => {
+const SampleMultiSelectTable: FC<SampleMultiSelectGridProps> = ({
+  mode,
+  useGrid,
+}) => {
   const [selected, setSelected] = useState<RowId[]>([]);
   const selectModel: MultiSelectModel = useMemo(
     () => ({
@@ -103,7 +111,11 @@ const SampleMultiSelectTable: FC<SampleMultiSelectGridProps> = ({ mode }) => {
     [mode, selected],
   );
 
-  return <Table rows={rows} cols={cols} selectModel={selectModel} />;
+  return useGrid ? (
+    <Grid rows={rows} cols={cols} selectModel={selectModel} width="parent" />
+  ) : (
+    <Table rows={rows} cols={cols} selectModel={selectModel} />
+  );
 };
 
 export default SampleMultiSelectTable;

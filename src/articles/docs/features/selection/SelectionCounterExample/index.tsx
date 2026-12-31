@@ -9,6 +9,7 @@ import Grid, {
   RowDef,
   RowId,
 } from "@absreim/react-bootstrap-data-grid/grid";
+import Table from "@absreim/react-bootstrap-data-grid/table";
 import Form from "react-bootstrap/Form";
 
 const cols: ColDef[] = [
@@ -60,6 +61,7 @@ const pagination: PaginationModel = {
 };
 
 const SelectionCounterExample: FC = () => {
+  const [useGrid, setUseGrid] = useState(true);
   const [selected, setSelected] = useState<RowId[]>([
     "Short Bow",
     "Dagger",
@@ -81,20 +83,37 @@ const SelectionCounterExample: FC = () => {
     <>
       <Form.Check
         type="switch"
+        id="selection-counter-use-grid"
+        label="Use Grid"
+        checked={useGrid}
+        onChange={({ target }) => setUseGrid(target.checked)}
+      />
+      <Form.Check
+        type="switch"
         id="hideSelectionCounter"
         label="Hide selection counter"
         checked={hideSelectionCounter}
         onChange={({ target }) => setHideSelectionCounter(target.checked)}
         className="mb-2"
       />
-      <Grid
-        rows={rows}
-        cols={cols}
-        width="parent"
-        selectModel={selectModel}
-        filterModel={filterModel}
-        pagination={pagination}
-      />
+      {useGrid ? (
+        <Grid
+          rows={rows}
+          cols={cols}
+          width="parent"
+          selectModel={selectModel}
+          filterModel={filterModel}
+          pagination={pagination}
+        />
+      ) : (
+        <Table
+          rows={rows}
+          cols={cols}
+          selectModel={selectModel}
+          filterModel={filterModel}
+          pagination={pagination}
+        />
+      )}
     </>
   );
 };

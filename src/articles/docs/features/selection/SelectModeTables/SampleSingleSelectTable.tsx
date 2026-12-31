@@ -1,6 +1,7 @@
 "use client";
 
 import { FC, useMemo, useState } from "react";
+import Grid from "@absreim/react-bootstrap-data-grid/grid";
 import Table, {
   ColDef,
   RowDef,
@@ -11,6 +12,7 @@ import Table, {
 
 export interface SampleSingleSelectGridProps {
   mode: SelectMode;
+  useGrid: boolean;
 }
 
 const cols: ColDef[] = [
@@ -18,11 +20,13 @@ const cols: ColDef[] = [
     name: "name",
     type: "string",
     label: "Name",
+    width: 150,
   },
   {
     name: "school",
     type: "string",
     label: "School",
+    width: 150,
   },
 ];
 
@@ -83,7 +87,10 @@ const rows: RowDef<Data>[] = [
   },
 ];
 
-const SampleSingleSelectTable: FC<SampleSingleSelectGridProps> = ({ mode }) => {
+const SampleSingleSelectTable: FC<SampleSingleSelectGridProps> = ({
+  mode,
+  useGrid,
+}) => {
   const [selected, setSelected] = useState<RowId | null>(null);
   const selectModel: SingleSelectModel = useMemo(
     () => ({
@@ -96,7 +103,11 @@ const SampleSingleSelectTable: FC<SampleSingleSelectGridProps> = ({ mode }) => {
     [mode, selected],
   );
 
-  return <Table rows={rows} cols={cols} selectModel={selectModel} />;
+  return useGrid ? (
+    <Grid rows={rows} cols={cols} selectModel={selectModel} width="parent" />
+  ) : (
+    <Table rows={rows} cols={cols} selectModel={selectModel} />
+  );
 };
 
 export default SampleSingleSelectTable;
