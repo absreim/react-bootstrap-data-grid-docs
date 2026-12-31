@@ -17,7 +17,7 @@ by passing `true` as the [allowExport](/docs/ref/main-component-shared-props) pr
 
 ### Row Scope
 
-Depending on the features enabled in the table or grid, the user can choose between three sets of rows to export:
+Depending on the features enabled in the table or grid, the user can choose between four sets of rows to export:
 
 <dl>
   <dt>All rows</dt>
@@ -36,6 +36,14 @@ Depending on the features enabled in the table or grid, the user can choose betw
     The subset of rows remaining after filters are applied and only in the
     current page. This option is only available if pagination is enabled on the
     table or grid.
+  </dd>
+  <dt>Selected rows</dt>
+  <dd>
+
+    All rows that are selected, including those that are filtered out or on other pages. This option is only available if
+    [selection](/docs/features/selection) is enabled on the table or grid. It works for both
+    [controlled and uncontrolled](/docs/features/selection#controlled-vs-uncontrolled) selection.
+
   </dd>
 </dl>
 
@@ -72,6 +80,10 @@ Numbers are converted to strings in a manner equivalent to
 [Number.prototype.toString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toString).
 
 ## Example
+
+Use the switches to choose between a [Table](/docs/ref/table) and a [Grid](/docs/ref/grid) and to enable or disable the
+features that affect the export options. To try exporting only certain rows, select them, open the export form, and
+choose _Selected rows only_. Selection is configured in [uncontrolled](/docs/features/selection#uncontrolled) mode.
 
 ### Code
 

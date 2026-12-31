@@ -11,6 +11,16 @@ the minor version number, and backwards-compatible bug fixes should increment th
 
 ## Change Log
 
+### Version 4.10.0
+
+December 31, 2026
+
+- Added an [uncontrolled mode](/docs/features/selection#uncontrolled) for selection, in which the table or grid itself
+  stores which rows are selected. Enable it by setting the new `stateType` property of the
+  [SelectModel](/docs/ref/select-model) to `"uncontrolled"`. Existing select models continue to work without changes.
+- Added an option to [export](/docs/features/export#row-scope) only the selected rows, regardless of filters and
+  pagination. It works for both controlled and uncontrolled selection.
+
 ### Version 4.9.1
 
 December 29, 2026
